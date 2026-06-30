@@ -1,0 +1,77 @@
+{
+  "id": "BHhg-l9AZpM",
+  "title": "I Make $1.7M/Year In The Most Boring Niche Imaginable",
+  "url": "https://www.youtube.com/watch?v=BHhg-l9AZpM",
+  "business_name": "Savvy Nomad",
+  "founder_names": [
+    "Bo"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Tax / Finance (expat US taxes)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$140,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Co-founder is a software engineer / technical; team has complementary marketing and business strengths",
+  "tools_used": [
+    "Bubble",
+    "Framer",
+    "Ghost",
+    "ChatGPT",
+    "Claude",
+    "Ahrefs",
+    "Customer.io",
+    "Power BI",
+    "BigQuery",
+    "TurnKey",
+    "Stripe",
+    "SavvyCal"
+  ],
+  "summary": "Bo co-founded Savvy Nomad, a subscription service that helps US citizens living abroad pay less in US state taxes by productizing the state domicile change workflow. The business does $1.7M ARR ($140K MRR), serves over 1,400 customers, and runs with just six employees in a deliberately boring, low-competition niche.",
+  "idea_origin": "After the war in Ukraine, Bo rebuilt his life internationally and got pulled into international taxation, building a prior digital-nomad tax startup. He noticed Americans were the biggest, most underserved group. His co-founder met California surfers stuck paying state taxes while abroad and built an initial version; Bo joined as marketing/business co-founder.",
+  "what_it_does": "Runs the 'American infrastructure for people who don't live in America anymore.' Offers three subscription tiers (basic domicile, mid-tier most popular, premium domicile) that guide US expats through changing their state domicile to legally reduce US state taxes. Onboarding asks qualifying questions and shows potential tax savings, with most of the online process completed in under an hour.",
+  "customer_acquisition": {
+    "cold_start": "Not explicitly detailed; co-founder built an initial product version after spotting the problem (e.g., California surfers abroad still paying state taxes), and Bo joined to handle marketing/business to turn it into the company.",
+    "primary_channel": "Not explicitly stated, though SEO/content appears to be a core channel (Ghost for content, Ahrefs for SEO)",
+    "channels": [
+      {
+        "channel": "SEO / Content",
+        "what_they_did": "Use Ghost for content publishing and Ahrefs for SEO as part of their stack to attract US expats searching for tax solutions.",
+        "why_it_worked": "Real demand with very low competition; few talented founders chase unsexy tax problems",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Onboarding conversion (transactional value framing)",
+        "what_they_did": "The product onboarding asks qualifying questions and then shows the customer how much they could potentially save before presenting plans, making the buy decision a rational no-brainer.",
+        "why_it_worked": "The value is concrete and quantifiable: if projected savings exceed the service cost, it's a no-brainer purchase, so you need to sell less",
+        "results": "Adds 120-150 new customers every month",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Content published via Ghost; SEO optimized with Ahrefs (specifics on cadence not stated)",
+    "paid_vs_organic": null,
+    "referral_virality": null,
+    "timeline": "Adds 120-150 new customers per month; reached $1.7M ARR / 1,400+ customers (exact timeline not stated)",
+    "what_failed": null,
+    "lessons": "Pick a painful problem where people already overpay; evaluate competition relative to opportunity (in unsexy markets you get real demand, high willingness to pay, and few competitors); pick one workflow, productize it, and build a recurring layer on top. Sell the quantifiable financial benefit vs the cost."
+  },
+  "growth_tactics": "Focus on MRR and recurring subscriptions; charge customers up front; productize a single painful workflow (state domicile change) rather than building a broad platform; serve one customer across multiple revenue events/stages.",
+  "challenges": "Bo previously shut down a startup and felt defeated before this; operating in a niche most founders ignore.",
+  "outcome": "Doing $1.7M ARR ($140K MRR), 1,400+ customers, ~$10M saved in state taxes for customers, six employees, growing 120-150 customers/month.",
+  "key_lessons": "The best opportunities are often boring and ignored. Sell concrete, quantifiable value. Productize one painful workflow really well rather than building a platform. Persistence matters: the difference between a winner and loser is trying one more time.",
+  "notable_quotes": [
+    "We had real demand with almost no competition.",
+    "The difference between a winner and a loser is that the winner tried one more time.",
+    "I'd rather make $2 million a year in a boring business than $20,000 a year in a sexy AI app right now."
+  ],
+  "domain": "Finance",
+  "published": "2026-05-21",
+  "business_model_detail": "subscription"
+}

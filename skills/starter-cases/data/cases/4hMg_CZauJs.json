@@ -1,0 +1,74 @@
+{
+  "id": "4hMg_CZauJs",
+  "title": "I Built an App with Cursor and Made $100K on Launch Day",
+  "url": "https://www.youtube.com/watch?v=4hMg_CZauJs",
+  "business_name": "Creator Buddy",
+  "founder_names": [
+    "Alex Finn"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Content Creation / Social Media (AI)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$25,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "tech career (led technical consultants at MongoDB) but built the app with AI without much hands-on coding",
+  "tools_used": [
+    "Cursor",
+    "Windsurf",
+    "ChatGPT o3",
+    "Vercel",
+    "Next.js",
+    "Supabase",
+    "Claude",
+    "Resend",
+    "X API"
+  ],
+  "summary": "Alex Finn built Creator Buddy, an AI content app that pulls in your X/Twitter posts and coaches you to create better content, entirely with AI tools (Cursor/Windsurf) as a solo founder. After ~7-8 months of building and beta testing with his audience, his launch day did $100K ARR in 15 minutes and $300K ARR within two weeks. The growth engine was a large X audience built over 3 years, especially a viral thread on the open-sourced X algorithm.",
+  "idea_origin": "Alex was manually putting his tweets in a spreadsheet every night to analyze what worked, and decided to build software to automate collecting and reviewing his tweets — solving his own challenge, assuming others had it too.",
+  "what_it_does": "Creator Buddy automatically pulls in your tweets from X and runs an AI model over them to coach you on creating better content. Subscription-based (~500 active paid subscribers, $300K ARR).",
+  "customer_acquisition": {
+    "cold_start": "In December 2024 he opened beta testing to his X subscribers ('anyone subscribed to me on X can beta test Creator Buddy'), got ~150 beta testers, and met with each one to walk through it and gather feedback, iterating until launch. He had hundreds of people ready to buy at minute one of launch.",
+    "primary_channel": "Existing X / Twitter audience",
+    "channels": [
+      {
+        "channel": "Existing X / Twitter following",
+        "what_they_did": "Spent 3 years creating content on Twitter (built a system tracking tweets in spreadsheets). In March 2023 wrote a viral thread breaking down Elon Musk's open-sourced X algorithm code (how things go viral); Elon retweeted it and Mark Cuban engaged, gaining hundreds of thousands of followers. Used that audience to recruit beta testers and pre-sell, sharing his build journey for 6-7 months. Announced launch Jan 12 for Jan 24, went live on X Spaces talking about Creator Buddy all day.",
+        "why_it_worked": "Distribution is the moat — a large, engaged audience built over years means hundreds ready to buy at launch; even an identical competitor with 10 followers can't compete.",
+        "results": "$100K ARR in 15 minutes; $200K on day one (2 hours); $300K ARR within 2 weeks; ~500 active paid subscribers",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Beta program",
+        "what_they_did": "Recruited ~150 beta testers from his X subscribers, met each one individually to walk through the app, and used their actual usage/clicks/bottlenecks to drive improvements right up to the day before launch.",
+        "why_it_worked": "Real usage feedback produced the biggest product improvements and primed buyers.",
+        "results": "~150 beta testers",
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — a large X following (hundreds of thousands) built over 3 years of daily content (it 'took me 5 minutes a day to tweet'), catalyzed by a viral X-algorithm thread retweeted by Elon Musk.",
+    "content_strategy": "3 years of consistent X/Twitter content (~5 min/day to tweet); formed and expressed quick opinions on how the X algorithm/platform worked, building a community; shared the build journey publicly for 6-7 months before launch.",
+    "paid_vs_organic": "Entirely organic via audience; no paid acquisition mentioned.",
+    "referral_virality": null,
+    "timeline": "Started building August 2024; ~7-8 months building/iterating; beta from December 2024; launched January 24, 2025 — $100K ARR in 15 minutes, $300K ARR in 2 weeks.",
+    "what_failed": null,
+    "lessons": "Now that anyone can build any software, knowledge/product is no longer the moat — distribution is. Build an audience by creating content consistently (anyone can do it). Build products that solve your own challenges. Pre-sell and beta test with your audience before launch."
+  },
+  "growth_tactics": "Build a large audience over years via consistent content; build in public / share the journey for 6-7 months; large beta program with 1:1 onboarding; coordinated launch day (X Spaces, announced date) to a pre-sold audience; always put community first to maintain distribution.",
+  "challenges": "Launch day chaos — after going live he returned from a 45-minute walk to '10 trillion DMs' reporting breakages; expensive X API ($5,000/month) eats into margins (still ~80%).",
+  "outcome": "~$300K ARR (~$25K/month), ~500 active paid subscribers, ~80% margins (costs ~$5,300/month, mostly the X API), run entirely solo.",
+  "key_lessons": "Adopt a 'figure it out' mindset and use AI instead of hiring consultants — one person can run a business with no help. Distribution is the moat. Just take action: build/tweet something; you either learn what works or what doesn't.",
+  "notable_quotes": [
+    "On launch day, I made $100,000 in 15 minutes and $200,000 in 2 hours.",
+    "Now that anyone can build any software they want, knowledge and product is no longer the moat. The moat is your distribution.",
+    "The smaller you can break down your problems, your challenges, your requests, the better your results will be."
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2025-06-07",
+  "business_model_detail": "subscription"
+}

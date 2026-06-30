@@ -1,0 +1,76 @@
+{
+  "id": "uBGbvKScavk",
+  "title": "I Made $30M With My Side Project",
+  "url": "https://www.youtube.com/watch?v=uBGbvKScavk",
+  "business_name": "Epic Gardening",
+  "founder_names": [
+    "Kevin Espiritu"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Gardening",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": "$7.3 million",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Non-technical; self-taught blogger and content creator, no product development background",
+  "tools_used": [
+    "Shopify",
+    "Instagram",
+    "WordPress (blog)"
+  ],
+  "summary": "Kevin Espiritu turned a gardening hobby blog into Epic Gardening, the world's most followed gardening brand, bootstrapped to $7.3 million a year and now tens of millions in revenue. He grew a media/education audience first, then layered an e-commerce product line (raised garden beds, seeds) underneath it. The business roughly tripled revenue every year from 2017 onward.",
+  "idea_origin": "After college Kevin tried many hobbies; in 2013 he started gardening with his brother to get off the computer, fell in love with it, and registered a blog in 2016 as a hobby that began making money.",
+  "what_it_does": "Epic Gardening produces gardening education content (videos, blog, social) and sells its own gardening products including a corrugated metal raised bed and seed varieties directly to its audience.",
+  "customer_acquisition": {
+    "cold_start": "Kevin moved in with his mom's ex then a friend and wrote blog articles ~12 hours a day, researching gardening topics, commenting in forums, and dropping links to get traffic. The blog made ~$400/month at first, then $2-3K/month within 2-3 months, then $4-5K/month later in 2016.",
+    "primary_channel": "Organic content / audience built via blog and social media (later YouTube and Instagram)",
+    "channels": [
+      {
+        "channel": "Blog / SEO content",
+        "what_they_did": "Wrote gardening blog articles ~12 hours a day, researched topics, and participated in forums commenting and dropping links to drive traffic.",
+        "why_it_worked": "High-volume genuinely useful content built an audience and ad/affiliate revenue over time.",
+        "results": "Blog went from ~$400/month to $2-3K/month in 2-3 months, then $4-5K/month later in 2016",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Existing social following (Instagram)",
+        "what_they_did": "When launching the first product, he set up a crappy Shopify store and posted an Instagram story to his existing audience; sold out the inventory in 2 weeks.",
+        "why_it_worked": "He already had a large engaged audience asking about the exact product he was selling.",
+        "results": "Sold all initial inventory in 2 weeks; 2019 was ~$250K media revenue + ~$250K product revenue",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Brand deals / sponsorships",
+        "what_they_did": "As a creator, accepted product reviews and brand deals from media/product brands wanting exposure, which generated early revenue.",
+        "why_it_worked": "Audience attention was valuable to other brands; later he realized he could be his own sponsor and sell his own products.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes. He built a large gardening content audience first via blog and social media, then leveraged it to launch and instantly sell out his own product line.",
+    "content_strategy": "Daily/high-volume gardening education content across blog, YouTube, and Instagram, filmed at his San Diego homestead.",
+    "paid_vs_organic": "Entirely organic content-driven; bootstrapped with no outside investment mentioned for marketing.",
+    "referral_virality": null,
+    "timeline": "Blog registered ~2016; making accountant-level salary within ~6 months; first product sold out in 2 weeks (2019); ~$7.3M by 2021.",
+    "what_failed": "Spent years bouncing between hobbies and side projects before landing on gardening; over-consuming knowledge without action wasted cycles.",
+    "lessons": "You don't need to know as much as you think before starting; consume some knowledge then immediately put it into action instead of treading water learning."
+  },
+  "growth_tactics": "Built an education/media audience first, then sold products underneath it. Noticed a product (the metal raised bed) his audience kept asking about and offered it directly. Reinvested and roughly tripled revenue every year.",
+  "challenges": "Initial period of aimlessness trying many hobbies; no product development background, so he started by distributing an existing product not yet available in America; balancing CEO duties with actual gardening time.",
+  "outcome": "Bootstrapped to $7.3 million/year (2021) and now does tens of millions a year; world's most followed gardening brand.",
+  "key_lessons": "Curiosity is the entrepreneur's edge. The real business was hidden beneath the educational content he was already making. Take action fast rather than over-preparing.",
+  "notable_quotes": [
+    "bootstrap to $7.3 million a year and now do tens of millions a year in Revenue",
+    "I've been building the start of a business but the actual business is beneath the educational mat that I was putting out",
+    "you don't need to know as much as you think you need to know"
+  ],
+  "domain": "Other",
+  "published": "2024-03-10",
+  "business_model_detail": "Content/media revenue (brand deals, ads) plus e-commerce product sales"
+}

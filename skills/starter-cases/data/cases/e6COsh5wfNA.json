@@ -1,0 +1,69 @@
+{
+  "id": "e6COsh5wfNA",
+  "title": "They Built A $2M Business To Fund Their Dreams",
+  "url": "https://www.youtube.com/watch?v=e6COsh5wfNA",
+  "business_name": "Clip.co",
+  "founder_names": [
+    "Henry",
+    "Dylan"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Animation / Video / Content",
+  "business_model": "Service / Agency",
+  "revenue": {
+    "amount": "$2M",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Non-technical; creative founders (animation/video and content)",
+  "tools_used": [
+    "YouTube",
+    "Twitter",
+    "Email / newsletter"
+  ],
+  "summary": "Henry and Dylan, two roommates, built Clip.co, an animation studio doing ~$2M/year, and funnel the profits into their own animated short-form content (over 1 billion combined views and a fast-growing newsletter). They landed huge clients (My First Million, All-In, Will Smith, Ali Abdaal, Naval) via 'squatter/blitz marketing' — making free videos for targets until they got hired. Their viral formula is simple: tell a good story, because humans are wired to finish stories.",
+  "idea_origin": "They started a podcast (Smart Nonsense) and hired editors abroad in the Philippines to produce it, building a whole system. They realized other podcasters needed the same editing help, so they turned their podcast-production system into an agency.",
+  "what_it_does": "Clip.co is an animation/video studio that matches a pool of top animators and video editors with companies that have media to make but no one to execute it. Profits fund their own daily animated 60-second shorts ('South Park for nerds') and a 'Smart Nonsense' newsletter.",
+  "customer_acquisition": {
+    "cold_start": "They productized their own podcast-editing system, then won their first big clients by doing free work — they offered to do video for the My First Million podcast for free and 'forged plane tickets' showing up the next day, then beat targets over the head with free sample videos until they paid.",
+    "primary_channel": "'Squatter / blitz marketing' — making unsolicited free videos for dream clients until they hire you",
+    "channels": [
+      {
+        "channel": "Blitz / squatter marketing (free spec work for dream clients)",
+        "what_they_did": "Picked dream clients and made free videos for them as if already hired. For My First Million, they offered free video help when Sam Parr/Shaun Puri polled Twitter for video help and showed up the next day. For All-In, they made a first 'Blitz' video to wake them up, a second to intrigue, and by the third the client asked how to work with them. With celebrities (Will Smith, Ali Abdaal, Naval), they'd 'pretend like they hired us' and make videos for a year unpaid; because targets shared the work, everyone assumed they were official, bringing in clients from those networks.",
+        "why_it_worked": "Showing (not pitching) the exact work, plus association with big names sharing their content, created social proof: 'if Naval works with them, why wouldn't we.' They got all the clients from those networks.",
+        "results": "Landed My First Million, All-In (Jason Calacanis: 'I don't know what you want but you're hired'), Will Smith, Ali Abdaal, Naval; agency grew to ~$2M/year",
+        "cost": "free (spec work) / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Short-form content / YouTube (for their own brand)",
+        "what_they_did": "Produced highly-animated 60-second story-driven shorts ('South Park for nerds') aiming for one per day, repurposing each into an illustrated email newsletter (doubling the content).",
+        "why_it_worked": "Story-driven content: 'humans are wired to listen to stories' and the brain can't not finish a story, so a good 60-second story holds viewers ~55 seconds, plus their animation team brings stories to life.",
+        "results": "1 billion combined views; 0 to 1M subscribers on YouTube; 'Smart Nonsense' newsletter hit 10,000 subs in first month, ~20,000 three weeks later",
+        "cost": "paid (animation team ~$25-30K/month) / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leveraged the audiences/networks of the big-name clients they did free work for — those clients shared the videos, creating social proof that pulled in more clients from those networks.",
+    "content_strategy": "One highly-animated 60-second story-driven short per day, repurposed into an illustrated email newsletter. The core principle: lead with a great story because humans are wired to finish stories.",
+    "paid_vs_organic": "Organic — free spec work (blitz marketing) for client acquisition; organic story-driven shorts for audience. No paid ads mentioned.",
+    "referral_virality": "Clients sharing the free videos created a referral/social-proof loop ('if Naval works with them, why wouldn't we'); story-driven shorts drove viral reach (1B views).",
+    "timeline": "Met in college (2015); started podcast 2020 (14 views after 6 months); pivoted to agency; 2022 'year of making content' → 0 to 1M YouTube subs and 1B views; ~$2M/year agency in ~2 years.",
+    "what_failed": "Their original podcast, Smart Nonsense, flopped early — only 14 views after 6 months — forcing the pivot to a service business.",
+    "lessons": "Scratch your own itch — they needed podcast editing, built it, and others needed it too. Win clients by showing the exact work for free until they pay ('squatter marketing'). For content, lead with story because humans are wired to finish stories. Default to action and make money in '10 hours,' not '10 years.'"
+  },
+  "growth_tactics": "Squatter/blitz marketing (free spec videos for dream clients); productize your own internal system into a service; reinvest all agency profits into content (the 'Mr. Beast strategy'); hire 'better' than yourself (talent-dense team of ~50, mostly in the Philippines for cost-effective creative talent); repurpose each short into a newsletter.",
+  "challenges": "Their podcast got only 14 views in 6 months; running out of government unemployment money; carrying ~$40,000 of credit card debt for months when a client didn't pay on time; operating the content arm at a total loss (~$25-30K/month team cost vs. ~$5K/month from shorts).",
+  "outcome": "Clip.co does ~$1.8-2M/year (Top-line), funding a content operation with 1B+ combined views, 1M YouTube subs, and a newsletter at ~20,000 subs; they deliberately stay unprofitable to reinvest in content and chase their creative dreams.",
+  "key_lessons": "Build a cash-flowing service business to fund your real creative dreams (like Mr. Beast/Disney reinvestment). Don't over-complicate business — match an animator with a client for years and 'everything else goes to zero.' Optimize for fun and lifestyle; default to action; make money in 10 hours, not 10 years. Co-founder archetype: pair a visionary/seller with a perfectionist/builder.",
+  "notable_quotes": [
+    "we called it squatter marketing we're just going to pretend like they hired us and be the crazy person that like makes videos for them for a year straight just not getting paid",
+    "humans are wired to listen to stories so if your story is good on a 60-second clip you can get people to watch for 55 seconds",
+    "how do I make money 10 hours in the future how do I do something now make money today"
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2023-10-18",
+  "business_model_detail": "service agency (with content/newsletter monetization)"
+}

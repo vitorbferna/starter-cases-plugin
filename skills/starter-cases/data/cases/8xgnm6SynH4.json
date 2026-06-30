@@ -1,0 +1,87 @@
+{
+  "id": "8xgnm6SynH4",
+  "title": "I Spent 24 Hours With Roblox Millionaires",
+  "url": "https://www.youtube.com/watch?v=8xgnm6SynH4",
+  "business_name": "Or Die (Cole) / Bathe the Baby (Ian) / Vector 3 (Jake)",
+  "founder_names": [
+    "Cole",
+    "Ian",
+    "Jake"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Gaming / Roblox",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": "$70,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "mostly non-programmers (Cole does UI/building, has a programmer partner); Jake came from video production",
+  "tools_used": [
+    "Roblox Studio",
+    "Discord",
+    "LinkedIn",
+    "TikTok"
+  ],
+  "summary": "Three young founders living near each other in Austin make money from Roblox: Cole runs the game 'Or Die' (~1M daily active users, ~$45K-70K/month), his twin's friend Ian runs 'Bathe the Baby' (~150K DAU, ~$25K/month), and Jake runs Vector 3, a marketing agency making Roblox content for brands (~$36K/month). They explain the Roblox economy and how to build hit games.",
+  "idea_origin": "Cole grew up playing Roblox (since 2013) and started monetizing at 16, skipping college to go full-time. Ian made a viral game ('Bake the Baby') over winter break that earned enough to drop out. Jake bounced between creative skills and landed on video production, then built an agency for brands entering Roblox.",
+  "what_it_does": "Cole's 'Or Die' is a top-100 Roblox game monetized via Robux in-game purchases; Ian's 'Bathe the Baby' sells skins/abilities/coins; Jake's Vector 3 produces trailers, TikToks, and social campaigns for brands (e.g. Nicki Minaj, SpongeBob, Nike) launching on Roblox.",
+  "customer_acquisition": {
+    "cold_start": "Cole spent ~$300K and his high school years on a failed grand game, then made 'Or Die' with his programmer in 2 weeks with low expectations and it took off. Ian made 'Bake the Baby' over a winter break and it went viral. Jake built a LinkedIn presence with educational content to attract brand clients.",
+    "primary_channel": "Roblox platform organic discovery (for games) / LinkedIn (for the agency)",
+    "channels": [
+      {
+        "channel": "Roblox platform organic discovery",
+        "what_they_did": "Games are surfaced on Roblox's discovery page like YouTube — no ads. They focus on making games 'clickable' (dramatic/unique titles like 'Bake the Baby', 'Hide or Die'), social (playable with friends), and replayable (progression that builds curiosity).",
+        "why_it_worked": "Roblox algorithmically shows games to its 400M+ monthly users; clickable, social, replayable games get surfaced and retained — 'you don't really need to advertise'.",
+        "results": "Or Die: ~1M daily active users, 13,000 concurrent; Bathe the Baby: ~150K DAU (near top-200)",
+        "cost": "free (no ads)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Roblox YouTubers / influencers (virality)",
+        "what_they_did": "Ian's 'Bake the Baby' got played by big Roblox YouTubers and IShowSpeed, driving ~100M total views during release.",
+        "why_it_worked": "Big creators playing a clickable game amplify it massively.",
+        "results": "~100M total views during the game's release",
+        "cost": "free / earned",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "LinkedIn (agency)",
+        "what_they_did": "Jake built a LinkedIn account posting educational content plus the agency's work, so when brands needed Roblox strategy or video content, Vector 3 was top of mind. ~95% of clients come from LinkedIn; no cold outreach.",
+        "why_it_worked": "Consistent educational content built authority and inbound demand, removing the need for cold calls.",
+        "results": "~95% of clients from LinkedIn",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid consulting (agency lead gen)",
+        "what_they_did": "Jake does paid consulting calls; clients who need execution afterward hire the agency — 'I'm getting paid for the lead'.",
+        "why_it_worked": "Consulting clients self-qualify and convert into execution work while paying for the lead.",
+        "results": null,
+        "cost": "free (paid to him)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Jake leveraged a personal LinkedIn audience built via educational content; game makers leverage Roblox's massive built-in user base.",
+    "content_strategy": "For games: design clickable/social/replayable experiences; for the agency: post educational + portfolio content consistently on LinkedIn.",
+    "paid_vs_organic": "Games run no ads at all (pure platform organic, like YouTube); agency uses organic LinkedIn content and consulting, no cold outreach.",
+    "referral_virality": "Roblox's social, friend-based gameplay drives organic virality; viral titles spread via influencers.",
+    "timeline": "Cole launched 'Or Die' ~6 months ago after years of failures; Ian's game blew up over a single winter break.",
+    "what_failed": "Cole spent ~$300K and 3 years on an over-engineered grand game and a creator-hiring company that both failed and burned him out.",
+    "lessons": "Test first, then build — don't spend years building before validating; make games clickable, social, and replayable; it usually takes several attempts to get a hit; build skills as a freelancer until you find what you're good at."
+  },
+  "growth_tactics": "Make games quickly with low expectations and iterate; clickable/social/replayable formula; brand-deal sponsorships; agency uses LinkedIn authority and consulting funnel; templated 45-step content SOP system.",
+  "challenges": "Cole's earlier expensive failures and burnout; the difficulty and luck of getting a hit game (takes several attempts); building real (non-transactional) friendships and finding your circle online.",
+  "outcome": "Cole on track for ~$70K this month (Or Die ~$45K + dev splits), split 50/50 with his programmer; Ian ~$25K/month + ~$5K brand deals (split 50/50); Jake's Vector 3 ~$36,150/month (~$20-25K retainers), ~$10-15K costs. All in their late teens/early 20s, skipped/dropped out of college.",
+  "key_lessons": "Test first then build; make games clickable, social, replayable; create space to think to be a better entrepreneur; build genuine non-transactional relationships; pursue what interests you until you find your strength.",
+  "notable_quotes": [
+    "It taught me a valuable lesson about test first and then build. Don't build then test",
+    "I always focus on clickability. Is the game clickable? ... it needs to be clickable, social, and replayable",
+    "The way we get about 95% of our clients is LinkedIn. ... I don't do cold outreach. I don't do cold calls"
+  ],
+  "domain": "Gaming",
+  "published": "2025-04-23",
+  "business_model_detail": "in-game purchases (Robux) + brand deals; agency retainers/projects for Vector 3"
+}

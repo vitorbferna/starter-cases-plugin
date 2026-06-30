@@ -1,0 +1,66 @@
+{
+  "id": "vedkm3ZmHIE",
+  "title": "The $1.8M Solopreneur Playbook",
+  "url": "https://www.youtube.com/watch?v=vedkm3ZmHIE",
+  "business_name": "DesignJoy",
+  "founder_names": [
+    "Brett Williams"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Design",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1,800,000",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Graphic designer (landing pages, logos, brand designs)",
+  "tools_used": [
+    "Trello"
+  ],
+  "summary": "Brett Williams built DesignJoy, a productized unlimited-graphic-design subscription service, into a ~$1.8M/year business with zero employees or contractors, working ~6 hours a day. He started by grossly undercharging ($449/month) to get reps fast, then raised prices to $5,000-$8,000/month, enforced strict workflow boundaries, targeted high-value low-touch clients, and added scalable info products.",
+  "idea_origin": "While working a 9-to-5 as a graphic designer, Brett came across a subscription service offering 'unlimited graphic design' for a recurring flat fee (with a brick-and-mortar location and employees). He decided to copy the model but run it himself as a solo side project, letting clients purchase directly on his website instead of via sales calls.",
+  "what_it_does": "A productized design service: clients pay a flat monthly subscription for unlimited graphic design requests (websites, branding, landing pages). Clients submit requests asynchronously via a Trello board, one active request at a time, delivered in ~48 hours.",
+  "customer_acquisition": {
+    "cold_start": "Brett spent 12 hours and $29 to put up a simple landing page for DesignJoy, priced at $449/month for unlimited design requests, and got his first paying client in less than 24 hours.",
+    "primary_channel": "Demand-based pricing (grossly undercharging) to get first customers fast",
+    "channels": [
+      {
+        "channel": "Demand-based pricing / undercharging",
+        "what_they_did": "Launched with a too-good-to-be-true price ($449/month for unlimited design) to skip the hardest part (getting the first customer), prioritizing speed and momentum and thousands of reps over margin. As demand and skill grew, raised prices repeatedly: $449 to $1,000 to $3,000 to $5,000, and now up to $8,000/month per client.",
+        "why_it_worked": "An irresistible price gets the first customer almost instantly; the reps turn him into a world-class designer, demand rises, and he raises prices accordingly.",
+        "results": "First customer in under 24 hours; today needs only 16 clients at $5,000/month to make ~$1M/year",
+        "cost": "paid (low: $29 landing page)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Info products",
+        "what_they_did": "In 2019 spent 6 hours creating 'Scribbles,' a downloadable collection of design templates priced at $49 (downloaded 25,000+ times). Later created a course, 'Productize Yourself,' teaching others to start productized services, priced much higher.",
+        "why_it_worked": "Monetizes his accumulated knowledge once and sells forever, scaling dollars without scaling time; diversifies income.",
+        "results": "Scribbles downloaded 25,000+ times; info products make up 29% of his income",
+        "cost": "time investment (build once)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": null,
+    "paid_vs_organic": null,
+    "referral_virality": null,
+    "timeline": "First paying client in under 24 hours of launching the landing page",
+    "what_failed": null,
+    "lessons": "Undercharge at first to win the first customer and get reps; put your ego aside; speed and momentum beat waiting around for a high-paying client; raise prices as demand grows; target high-value, low-touch clients; build once, sell forever with info products."
+  },
+  "growth_tactics": "Demand-based pricing to win customers fast and then raise prices; strict workflow boundaries (async Trello requests, one at a time) to protect time; targeting $5,000 clients over $500 clients; picking a high-demand low-touch service; and scalable info products.",
+  "challenges": "As a one-man band he hit 16-hour days on the verge of burnout, which he solved with workflow boundaries rather than hiring.",
+  "outcome": "~$1.8M/year as a solopreneur with zero employees/contractors, working ~6 hours/day, 16+ clients, info products are 29% of income.",
+  "key_lessons": "Five-step playbook: demand-based pricing, boundaries, target $5,000 (not $500) clients, choose a high-demand low-touch product, and build once/sell forever; pick a service that is both high-impact (high revenue) and low-touch (low time cost).",
+  "notable_quotes": [
+    "12 hours in $29 later Brett puts up a simple landing page and calls it design joy in within 24 hours he gets his first paying client",
+    "he grossly undercharges for his service",
+    "Brett picked a service that is both high demand and low touch"
+  ],
+  "domain": "Design",
+  "published": "2024-01-13",
+  "business_model_detail": "productized service subscription (flat recurring fee for unlimited design) plus info products"
+}

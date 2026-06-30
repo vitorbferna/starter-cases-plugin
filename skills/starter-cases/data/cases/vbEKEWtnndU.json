@@ -1,0 +1,80 @@
+{
+  "id": "vbEKEWtnndU",
+  "title": "I Built A $30K/Month in 35 Days",
+  "url": "https://www.youtube.com/watch?v=vbEKEWtnndU",
+  "business_name": "Pep AI",
+  "founder_names": [
+    "Cedric Roberge"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Health / Fitness (peptides)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$11,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "college student, non-technical; builds via vibe coding with AI",
+  "tools_used": [
+    "Replit",
+    "Claude",
+    "RevenueCat",
+    "Resend",
+    "Firebase",
+    "ChatGPT",
+    "PubMed (data source)"
+  ],
+  "summary": "Cedric Roberge, a college student, built Pep AI — an app to track peptides safely — and hit $50K+ in total revenue (~$11K MRR) in about 7 weeks. He found the idea by spotting peptides trending on social media with no successful app yet, built it in ~2 weeks with Replit and Claude, and grew it via pre-launch influencer marketing, Reddit, a waitlist, and App Store organic search riding the trend.",
+  "idea_origin": "A roommate suggested taking peptides; a week later peptides appeared on his TikTok For You page. He researched, found peptides huge on social media with no successful app explaining them safely (a couple existed but none successful), and saw an opening. His failed first app (a University of Oregon student marketplace, 800 users, no revenue) taught him to target a specific niche.",
+  "what_it_does": "Pep AI helps people track peptides safely: a dosage calculator (vial amount, bacteriostatic water, desired dose → units to pull), dose logging with injection-site tracking, a Duolingo-style quiz feature, a research library (overviews, how it works, PubMed sources), and lifestyle features (meal scanning, nutrition/weight tracking, Apple Health, progress photos). Yearly $45 or monthly $10 with a 3-day free trial.",
+  "customer_acquisition": {
+    "cold_start": "Before launch, reached out to influencers in the peptide niche to post about the app, made Reddit posts, and built a waitlist of ~300 people — confirming demand before launch. At launch, rode the trend with App Store organic search plus influencer posts.",
+    "primary_channel": "Influencer marketing (pre-launch and launch) + App Store organic (trend-driven)",
+    "channels": [
+      {
+        "channel": "Influencer marketing",
+        "what_they_did": "Identified influencers/content creators in the peptide niche (whom he himself trusted and followed) and got them to post about the app before and at launch, positioning it as 'the tool I use'. One creator did a single Instagram story post, then a first feed post.",
+        "why_it_worked": "Audiences trust niche creators on a topic they're obsessed with; early-trend influencers may not realize how powerful their following is, so access is cheap/easy.",
+        "results": "One Instagram story post = $1,000 in revenue; the creator's first feed post got 50,000 views and ~$4,000 in revenue that day; estimated $10,000+ total from that one creator",
+        "cost": null,
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reddit + waitlist",
+        "what_they_did": "Made Reddit posts and built a pre-launch waitlist of ~300 people to gauge and confirm interest.",
+        "why_it_worked": "Validated demand before launch.",
+        "results": "~300 people on the waitlist before launch",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "App Store organic search",
+        "what_they_did": "Because peptides were trending, people searched the App Store directly and found Pep AI; it ranked as the top search even as copycat 'Peptide AI' apps appeared and a viral X post drove searches.",
+        "why_it_worked": "Building on a growing trend before it peaks brings free organic users/revenue; being first/top in search captured traffic from copycats' buzz.",
+        "results": "100% organic traction; ranks ~#3 for 'peptide tracker'; captured traffic when an X post about 'Peptide AI' blew up",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No personal audience; leveraged niche influencers' audiences and the trend's organic search demand.",
+    "content_strategy": "Pre-launch influencer posts, Reddit posts and a waitlist; relies on trend-driven App Store organic search rather than self-published content.",
+    "paid_vs_organic": "Almost entirely organic (influencer posts + App Store organic search); no paid ads mentioned.",
+    "referral_virality": null,
+    "timeline": "Built in ~2 weeks; ~1 week App Store approval (used expedited review to cut wait to ~2 hours); $50K+ total revenue in ~7 weeks.",
+    "what_failed": null,
+    "lessons": "Build on a growing trend before it peaks for free distribution. Live on social media to spot what everyone's suddenly talking about; if existing apps exist it validates demand (find ones nobody has marketed well). Go through competitor reviews (likes/dislikes/wishes) and feed them to Claude/ChatGPT to design a better app. Line up niche influencers to post before launch. Marketing/distribution matters more than the idea — 'if you don't have a vision for how you will market it, I wouldn't even build it.'"
+  },
+  "growth_tactics": "Spot a social trend with no successful app; mine competitor reviews via AI to build a better version; pre-launch influencer posts + Reddit + waitlist; ride App Store organic search by being top result during the trend.",
+  "challenges": "Apple rejected the app 'a million times' over medical-advice concerns until he matched how similar apps handle it; copycat 'Peptide AI' apps emerged quickly (but his stayed top in search).",
+  "outcome": "$50K-$51K total revenue (~$11K MRR, ~2,000 active subscriptions) in ~7 weeks; ranks ~#3 for 'peptide tracker'; aiming for $1M/month.",
+  "key_lessons": "Never give up and fully believe in yourself even when friends mock your ideas. First-time founders think about product; second-time founders think about distribution. Build on trends, move fast.",
+  "notable_quotes": [
+    "We launched just 7 weeks ago and we've already hit $50,000 in total revenue.",
+    "We had one guy that had made one story post and from that we did a thousand dollars in revenue.",
+    "If you don't have a vision for how you will market it and distribute it, then I just don't even think it's worth building."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2026-05-24",
+  "business_model_detail": "subscription"
+}

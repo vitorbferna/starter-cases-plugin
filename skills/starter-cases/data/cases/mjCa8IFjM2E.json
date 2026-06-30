@@ -1,0 +1,101 @@
+{
+  "id": "mjCa8IFjM2E",
+  "title": "How I Built It: $10K/Month AI Image Generator",
+  "url": "https://www.youtube.com/watch?v=mjCa8IFjM2E",
+  "business_name": "AI Crea (ArchiCrea / AICrea)",
+  "founder_names": [
+    "Pauline"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Real estate / AI interior design",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$8,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Learned to code in engineering school; data scientist at IBM before going full-time; technical founder building with a co-founder",
+  "tools_used": [
+    "Next.js",
+    "Python (AI models)",
+    "Supabase",
+    "Discord",
+    "Crisp",
+    "Twitter",
+    "LinkedIn",
+    "Buffer",
+    "Beehiiv",
+    "Brevo (marketing automation)",
+    "Product Hunt",
+    "Facebook"
+  ],
+  "summary": "Pauline built AI Crea, a service that uses AI to renovate/redecorate home interiors from a single uploaded photo, while working full time at IBM (which she left two months before the interview). It has 8,000+ users and makes ~$8,000/month (~$100K/year), sold via one-time photo packs and monthly subscriptions. Her growth comes from going where customers hang out - Facebook and physical events for AI Crea, Twitter for her other product.",
+  "idea_origin": "She finds ideas in problems she or friends encounter; for AI Crea she questioned real estate agent friends about how frequent the problem was and whether she could build and monetize a solution, then validated by showing an MVP to real estate agents she found online and in her network.",
+  "what_it_does": "Upload a photo of a room, select a style, and a few seconds later AI shows the space redecorated (e.g. modern or Scandinavian kitchen) - aimed at real estate agents and homeowners.",
+  "customer_acquisition": {
+    "cold_start": "Built a simple, rough-quality MVP in about a month and showed it to a few real estate agents found online and in her personal network; those who said 'that's awesome, I want to buy it now' actually paid, which validated the idea.",
+    "primary_channel": "Facebook (and physical events) for AI Crea because real estate is a human/relationship business",
+    "channels": [
+      {
+        "channel": "Facebook / communities",
+        "what_they_did": "Identified where customers hang out by searching social platforms (Facebook, LinkedIn, Reddit) for terms like 'real estate agent' to find relevant communities; her best marketing channel for AI Crea is Facebook plus physical events. Also launched AI Crea on Facebook.",
+        "why_it_worked": "Real estate agents are relationship-driven, so Facebook and in-person events reach them where they actually are.",
+        "results": null,
+        "cost": "free (organic) plus some paid ads and event costs",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Physical events",
+        "what_they_did": "Attended in-person/physical events to reach real estate agents directly.",
+        "why_it_worked": "Real estate is a human activity, so face-to-face reaches the target audience.",
+        "results": null,
+        "cost": "paid (travel/event costs)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Launches on Product Hunt mainly to get a high-quality SEO backlink (though visibility is lower than it used to be).",
+        "why_it_worked": "Product Hunt provides a very good backlink for SEO.",
+        "results": null,
+        "cost": "free",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Twitter (for her other product)",
+        "what_they_did": "For her separate product 'Nexts directory,' Twitter is the main channel because she has a big audience there of developers and indie hackers; also launched it on Product Hunt and Twitter.",
+        "why_it_worked": "Her pre-built Twitter audience of developers is a perfect fit for a developer product (though not for AI Crea).",
+        "results": "Has a big Twitter audience.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Runs ads sometimes as part of her ~3,000-4,000 EUR/month spend; currently choosing to invest rather than minimize cost.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Has a large pre-built Twitter audience of developers/indie hackers, which she leverages for her developer-focused product (Nexts directory) but not for AI Crea, whose audience is on Facebook.",
+    "content_strategy": "Shares her journey and AI news on Twitter and LinkedIn; uses Buffer to schedule tweets and Beehiiv for a newsletter (still on free trial).",
+    "paid_vs_organic": "Mix of organic (Facebook, Twitter, events, Product Hunt) and some paid ads; she currently prioritizes investing to grow over saving money.",
+    "referral_virality": null,
+    "timeline": "MVP built in ~1 month, then ~a year of improvement; the full-time leap from IBM happened two months before the interview.",
+    "what_failed": null,
+    "lessons": "Find customers by thinking about where they hang out and searching those platforms; build genuine connections with customers rather than spamming DMs/Reddit/Discord messages; match the channel to the product/audience."
+  },
+  "growth_tactics": "Reduced churn by adding a yearly plan (engages users for a year), adding a free trial (so people try before subscribing), and dramatically improving output quality; offers both subscription and one-time payment with an easy, clearly visible cancel button to build trust.",
+  "challenges": "High churn last year (reduced by yearly plan, free trial, and quality improvements); balancing a full-time job with building.",
+  "outcome": "8,000+ users, ~$8,000/month (~$100K/year); quit IBM two months before the interview to go full-time. Business costs ~3,000-4,000 EUR/month (servers, ads, freelancers, events).",
+  "key_lessons": "Don't wait for the perfect product - ship fast, launch at MVP, ask for lots of feedback, and be consistent. Invest in yourself since you're the common point of every project; build genuine customer connections.",
+  "notable_quotes": [
+    "To find customers online you have to think about where your clients are.",
+    "The sooner you ship the better.",
+    "Please don't wait for the perfect product, just start to do something."
+  ],
+  "domain": "Real Estate",
+  "published": "2024-10-15",
+  "business_model_detail": "freemium with both one-time payment (set number of photos) and monthly subscription (extra features)"
+}

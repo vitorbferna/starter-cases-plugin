@@ -1,0 +1,89 @@
+{
+  "id": "32vqaJa90kw",
+  "title": "My Two Apps Make $150K/Month Each",
+  "url": "https://www.youtube.com/watch?v=32vqaJa90kw",
+  "business_name": "Glamour (Glam Mob) and Sprout (formerly Prepear AI)",
+  "founder_names": [
+    "Nicole",
+    "Aaron"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Beauty / Career",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$150,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical; handles everything non-coding (design, distribution); co-founder Aaron handles tech",
+  "tools_used": [
+    "React Native",
+    "RevenueCat",
+    "Superwall",
+    "PostHog",
+    "Sideshift",
+    "Attio",
+    "Typeform"
+  ],
+  "summary": "Nicole has built four consumer apps in two years, including Glamour (1M users in 6 months, peak 150K MRR) and Sprout (~250K MRR in 8 months), each making over $150K/month. Her edge is a repeatable, systematized UGC/short-form distribution machine generating 400-500 million monthly views by sourcing, training (via a course), and managing hundreds of creators.",
+  "idea_origin": "Glamour came from being loosely inspired by UMAX (a looks-maxing app for guys) seen through her co-founder's accelerator network, plus noticing no makeup glow-up app for women existed on the App Store. Sprout came from wanting to pivot away from beauty toward college and post-college students who have higher purchasing power.",
+  "what_it_does": "Glam Mob: an AI beauty app where women upload a selfie to get color analysis, glow-up guides, makeup looks on their face, and product recommendations. Sprout: a job-search app for college and post-college students that shows tailored job postings; swipe right to auto-apply on the company website, plus tailored resumes.",
+  "customer_acquisition": {
+    "cold_start": "Designed the app to be innately viral for social media, then tested viral short-form formats (initially faceless UGC). For Glamour two years ago they did faceless UGC content on TikTok and Instagram; once a winning format hit they doubled down and scaled.",
+    "primary_channel": "Systematized UGC short-form content (TikTok, Instagram, YouTube Shorts)",
+    "channels": [
+      {
+        "channel": "TikTok & IG faceless content",
+        "what_they_did": "Created faceless content (slideshows, videos, different CTA variations). Try each viral strategy ~2-3 weeks and 'milk the hell out of it' — within one format (e.g., slideshows) test many variations, iterate until one wins, then double down.",
+        "why_it_worked": "Designing the app to be innately viral plus relentless testing of formats; once a winner is found, scaling it systematically removes reliance on luck.",
+        "results": "Glamour peak ~40-50M views/month on TikTok and ~200M/month on Instagram; Sprout averaged 100M monthly views with a 7-day period of 400M views; overall 400-500M monthly views across platforms",
+        "cost": "free / time investment (organic)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Face UGC creator system",
+        "what_they_did": "Built a full creator system: (1) Sourcing creators that fit the content strategy (talking heads who can yap, reaction creators good at facial expressions) via inbound (application forms in UGC group chats, Instagram, Reddit, Sizzle) and outbound (VAs doing outreach to micro-influencers). (2) Onboarding: interview/vibe-check them, then run them through a tailored creator course (Typeform + video modules + quizzes) — over 50% of creators completing the course go viral within 2 weeks. (3) Management via influencers, top creators promoted to manage others, or Discord chats with bi-weekly/monthly feedback calls. (4) Systematize/optimize with referral systems for creators and analytics dashboards. At peak managed ~200+ active creators simultaneously.",
+        "why_it_worked": "The education/training component (a tailored course) plus deep understanding of the app and content (deeper than the creators') turns one-off virality into a repeatable system and process, maximizing the 'surface area of luck.'",
+        "results": "Over 50% of course-completing creators go viral within 2 weeks; ~200+ active creators managed at peak; powering 400-500M monthly views",
+        "cost": "time investment / paid (VAs, creators)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reddit",
+        "what_they_did": "Listed as one of the viral distribution strategies to try (Reddit marketing).",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "free",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Paid ads / influencer marketing",
+        "what_they_did": "Noted as options if you have capital, beyond organic social.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Nicole previously went viral on a TikTok podcast (10K followers in 10 days) but didn't want to be an influencer; she leverages a creator network/system rather than a single personal audience.",
+    "content_strategy": "Treat app design as part of distribution (innately viral). Faceless content (slideshows/videos) and face UGC. Try strategies 2-3 weeks at a time, iterate variations, double down on winners. Turn virality into a system with sourcing, a creator course, management, and optimization.",
+    "paid_vs_organic": "Primarily organic social/UGC; paid ads and influencer marketing recommended only if you have capital.",
+    "referral_virality": "Can add a referral system for UGC creators once the system is large enough.",
+    "timeline": "Glamour: 1M users in first 6 months; Sprout: ~250K MRR in 8 months; two stealth apps reached ~200K MRR in ~3 months",
+    "what_failed": null,
+    "lessons": "Distribution is the future of building apps, not features or AI coding; design the app to be innately viral; try many viral strategies and double down on winners; build a repeatable UGC system with creator training; you must understand your app/content better than your creators; maximize the surface area of your luck."
+  },
+  "growth_tactics": "A repeatable consumer-app distribution system: innately viral app design, format testing (faceless/UGC), and an industrialized creator pipeline (source, train via course, manage, optimize) generating hundreds of millions of monthly views.",
+  "challenges": "Implied scale of operations (managing 200+ creators); pivoting from beauty to a higher-purchasing-power audience (Sprout). Reaching an 'insane' amount of people is required for a consumer app.",
+  "outcome": "Four apps built in two years; Glamour (2M downloads, peak 150K MRR), Sprout (~250K MRR), two stealth apps at ~200K MRR; 400-500M monthly views across platforms.",
+  "key_lessons": "Enjoy the journey instead of the results; there are always bigger numbers to chase, so stay present and enjoy being a builder. The real game is having a system, not posting one thing and hoping.",
+  "notable_quotes": [
+    "My app hit 3 million ARR in 8 months.",
+    "It might be lucky at the start to get like a viral video, but to maintain going viral, I don't really believe that it's luck... you can always maximize the surface area of your luck.",
+    "You need to think of the design of the app as part of your distribution."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2026-05-17",
+  "business_model_detail": "subscription (weekly or monthly, hard paywall)"
+}

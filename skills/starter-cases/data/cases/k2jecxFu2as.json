@@ -1,0 +1,80 @@
+{
+  "id": "k2jecxFu2as",
+  "title": "I shipped my app in 12 hours and now it makes $15K/month",
+  "url": "https://www.youtube.com/watch?v=k2jecxFu2as",
+  "business_name": "Audio Pen",
+  "founder_names": [
+    "Louis"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Productivity / AI writing",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$15,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "non-technical / no-code builder; works full-time in family business",
+  "tools_used": [
+    "Bubble",
+    "Xano",
+    "Draftbit",
+    "Loops",
+    "Plausible Analytics",
+    "Figma",
+    "Pinterest"
+  ],
+  "summary": "Louis, a solo part-time indie hacker from India, built Audio Pen — a voice-to-text AI tool — in about 12 hours during a 'Halfday Build' hackathon after failing with 15-20 prior no-code projects. It now has ~200,000 users, over 5,000 paying customers, and makes ~$15,000/month.",
+  "idea_origin": "Frustrated by a low success rate across many projects, he decided to build a bunch of tiny tools on his personal website and share them on Twitter. Audio Pen's MVP was one of four or five tools he built that week, and it got more love than expected, signaling demand.",
+  "what_it_does": "A B2C voice-to-text AI tool that listens to you, transcribes speech, and transforms it into a chosen writing style; works across languages, on mobile and desktop. Used for capturing ideas, meeting notes, and beating writer's block.",
+  "customer_acquisition": {
+    "cold_start": "During a 12-hour 'Halfday Build' hackathon he built ~5 tiny tools on his personal site and shared them on Twitter. Audio Pen got unexpected love, so he built a full version, launched a wait list ~10 hours in, and before the 12 hours were up started getting Stripe notifications from beta testers who paid without being asked to.",
+    "primary_channel": "Build in public on Twitter",
+    "channels": [
+      {
+        "channel": "Build in public (Twitter)",
+        "what_they_did": "Built tools openly and shared them on Twitter as he made them; had been building in public for months/years, building credibility. Launched a wait list and shared designs to gather signal.",
+        "why_it_worked": "Pre-built credibility on Twitter, manufactured hype before the product existed, and a supportive Halfday Build community who vouched for him — people buy when others they trust vouch.",
+        "results": "Beta testers paid via Stripe before being asked; grew to 200,000 users and 5,000+ paying customers",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Halfday Build community",
+        "what_they_did": "Participated in an online build-in-public hackathon (started on Twitter) where builders gathered in Slack/Discord one Sunday and raced from idea to MVP and revenue in 12 hours.",
+        "why_it_worked": "Community members cheered each other on, and social proof from peers helped drive purchase decisions.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Direct DMs (validation)",
+        "what_they_did": "DMed people who showed interest to learn their use cases, then designed the product around those use cases.",
+        "why_it_worked": "Direct conversations revealed real use cases to design for.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — had built a level of credibility and following on Twitter through months/years of building in public.",
+    "content_strategy": "Continuously shared builds, designs, and progress on Twitter; designed in Figma with Pinterest inspiration before building.",
+    "paid_vs_organic": "Entirely organic (Twitter build-in-public and community).",
+    "referral_virality": "Users appreciate being part of his builder journey, which fosters loyalty and word of mouth.",
+    "timeline": "MVP built in ~12 hours; first paying customers within that same 12-hour window; grew to $15K/month over time.",
+    "what_failed": "15-20 prior no-code tools mostly failed before Audio Pen succeeded.",
+    "lessons": "Build many small things for fun (cheap experiments); design before you build and share designs; build in public; launch the simplest version early and raise price as you refine; behave like an indie hacker, not a fake big company."
+  },
+  "growth_tactics": "Do one thing very well ('pointy features'); resisted expanding into adjacent markets; slow, consistent refinement; raise price as the product improves.",
+  "challenges": "Low success rate across many prior projects; temptation to expand into adjacent markets where other apps were doing well (resisted it).",
+  "outcome": "~200,000 users, 5,000+ paying customers, ~$15,000/month as a solo, part-time indie hacker (secondary income alongside a full-time family business job).",
+  "key_lessons": "Build a bunch of things for fun; you can't know what will work, so experiment cheaply and double down when one resonates; do one thing really well to differentiate; eventually something clicks and all your failures are forgotten.",
+  "notable_quotes": [
+    "I started building at noon and I wanted to know if I could take an idea all the way to revenue before midnight",
+    "the cost of experimentation is so low today that you might as well build a bunch of things and see what sticks and then double down on them",
+    "do one thing and do it really really well. I like this idea of pointy features"
+  ],
+  "domain": "Productivity",
+  "published": "2025-12-09",
+  "business_model_detail": "subscription (non-recurring annual: $99/year or $159/2 years, user-controlled renewal)"
+}

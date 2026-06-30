@@ -1,0 +1,74 @@
+{
+  "id": "4KfFB-dh71Y",
+  "title": "I Make $17K/Month With One Strategy",
+  "url": "https://www.youtube.com/watch?v=4KfFB-dh71Y",
+  "business_name": "Follow Buddy",
+  "founder_names": [
+    "Ben"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Instagram tools (unfollower tracker)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$20,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical founder (marketer); works with a full-time developer he employs",
+  "tools_used": [
+    "React",
+    "SendGrid",
+    "MongoDB",
+    "AWS",
+    "Keywords Everywhere",
+    "RevenueCat",
+    "Vid IQ",
+    "ChatGPT",
+    "YouTube"
+  ],
+  "summary": "Ben, who ran a marketing agency for 7 years, built Follow Buddy, a SaaS that safely finds who unfollowed you on Instagram, now making ~$17-20K/month with 82,000 users and ~3,128 paying users, spending $0 on ads. All traffic is organic and search-based, driven by his repeatable YouTube SEO playbook. The app uses Instagram's official data export so it doesn't violate terms of service.",
+  "idea_origin": "While growing his agency he made content helping people grow on Instagram; people kept asking him who unfollowed them and many got banned using unsafe apps that violated Instagram's TOS. He found a safe method ('compare lists' method), made a video that got ~1M+ views, and after 4 years built the app when dev costs dropped.",
+  "what_it_does": "Follow Buddy lets users safely find who unfollowed them on Instagram by uploading their official Instagram data export, then compares lists to detect unfollowers and non-followers without violating Instagram's terms of service.",
+  "customer_acquisition": {
+    "cold_start": "All traffic is organic search-based across platforms (especially YouTube search). His original safe-method video got ~1M+ views and seeded demand; he then built branded YouTube content ranking for high-intent keywords.",
+    "primary_channel": "YouTube search (SEO-driven high-intent search traffic)",
+    "channels": [
+      {
+        "channel": "YouTube search / SEO",
+        "what_they_did": "Maps the customer 'awareness ladder' and uses ChatGPT to find the questions buyers ask at each stage; uses Keywords Everywhere / Vid IQ to check YouTube search volume; prioritizes keywords by intent and volume; checks current ranking videos and makes a better (often shorter, higher-value) version; optimizes title (front-loaded keyword, written for humans), thumbnail (confirm they're in the right place), description (multiple keywords + app link), and highly relevant tags; confirms the click immediately in-video; monitors and remakes keyword variations across multiple channels until ranking.",
+        "why_it_worked": "Search traffic is high-intent (people already convinced, just sourcing a solution); low competition on YouTube because people prefer AI-generated SEO articles, so even a quick/crappy video can rank #1, and YouTube allows multiple high-ranking listings per query.",
+        "results": "82,000 users, 3,128 paying; 40,000 channel views in 28 days; a 20-minute video made 7 months ago has 25,000 views, ranks #1 for multiple keywords, and gets views every 48 hours; $0 spent on ads",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cross-platform search (TikTok, Instagram)",
+        "what_they_did": "Distributes search-based content across YouTube, TikTok, and Instagram (all organic, predominantly from search).",
+        "why_it_worked": "High-intent search traffic across platforms.",
+        "results": "Predominantly search across YouTube, TikTok, and Instagram",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built YouTube channels over 7 years using the same SEO method (he insists the audience is a result of the method, not a prerequisite).",
+    "content_strategy": "Make search-optimized YouTube videos targeting high-intent keywords along the awareness ladder; front-load keywords in titles/descriptions/tags written for humans; confirm the click immediately; remake variations until ranking; videos can be quick (some take ~20 minutes) and rank for years.",
+    "paid_vs_organic": "100% organic, $0 on ads; all search-based.",
+    "referral_virality": null,
+    "timeline": "Chewed on the idea for ~4 years; built the app ~2 years ago once dev costs dropped; videos rank for months/years driving ongoing revenue.",
+    "what_failed": "Early agency tried to 'offer everything to everyone' which he learned was a horrible way to run a business. Warns the limiting belief that you need an existing audience is wrong.",
+    "lessons": "Target high-intent search traffic where people already want a solution; don't obsess over getting customers before understanding who they are and their awareness stage. Talk to both the computer (keywords) and the human (compelling, clickable). Just move and validate fast; almost no creativity needed."
+  },
+  "growth_tactics": "Repeatable 4-step YouTube SEO playbook: (1) breakdown the awareness ladder and find/verify high-intent keywords; (2) record content confirming the click fast and guiding viewers to the next ladder step; (3) package and optimize title/thumbnail/description/tags; (4) monitor and keep remaking keyword variations across multiple channels until ranking. Exploits low YouTube search competition.",
+  "challenges": "Idea sat ~4 years until dev costs dropped; convincing himself he could build it; early agency mistake of being unfocused.",
+  "outcome": "Follow Buddy makes ~$17-20K/month, 82,000 users, 3,128 paying users (2,752-2,765 active subscriptions, 484 on trial), $0 ad spend, built with a full-time developer he employs.",
+  "key_lessons": "YouTube search is massively underrated and low-competition; high-intent search traffic converts because buyers are pre-convinced. Partner with the best people and give them skin in the game. Don't overcomplicate; move and validate fast — no creativity required.",
+  "notable_quotes": [
+    "We've spent $0 on ads. This is all organic traffic.",
+    "Why search traffic is so important is because it's high intent traffic. So I don't have to convince people of something. They've already convinced themselves.",
+    "you can make a crappy video and it can rank number one. There isn't that much competition on YouTube."
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2026-03-19",
+  "business_model_detail": "subscription (free trial converting to weekly/monthly/yearly; pushes yearly at $50/year)"
+}

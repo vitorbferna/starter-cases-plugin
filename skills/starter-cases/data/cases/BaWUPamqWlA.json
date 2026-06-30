@@ -1,0 +1,64 @@
+{
+  "id": "BaWUPamqWlA",
+  "title": "How I Used Reddit to Hit $17K MRR (With ZERO Audience)",
+  "url": "https://www.youtube.com/watch?v=BaWUPamqWlA",
+  "business_name": "App Alchemy",
+  "founder_names": [
+    "Diego"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Design / Developer Tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$17,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "technical, builds fast with AI (Cursor)",
+  "tools_used": [
+    "Cursor",
+    "Next.js",
+    "React",
+    "Firebase",
+    "Vercel",
+    "Chakra UI",
+    "Ant Design"
+  ],
+  "summary": "Diego built App Alchemy, an AI tool that designs mobile app UIs fast (like Cursor but for designing mobile apps), reaching about $17K/month in 4 months with fewer than 100 X followers. He drove over 1 million views and 20K+ signups purely through a free Reddit marketing playbook spending $0 on marketing.",
+  "idea_origin": "He wanted to build his own mobile app and paid an Upwork designer hundreds of dollars, with extra charges for every small change. He realized an AI tool around this could save people time and money.",
+  "what_it_does": "An AI SaaS that lets you build mobile app designs very fast using AI — described as 'like Cursor but for designing mobile apps.'",
+  "customer_acquisition": {
+    "cold_start": "Built a simple MVP in about 2 weeks and started marketing immediately on Reddit. Got his first $1K MRR (and more) purely off Reddit posts, with no existing audience (under 100 X followers, no YouTube/TikTok/Instagram presence).",
+    "primary_channel": "Reddit organic posts",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Followed a 5-step playbook: (1) Become an active daily Reddit user to warm up the account so posts aren't auto-filtered; (2) Build a large list of relevant subreddits using the Reddit Ads tool — create a campaign, go to the targeting/communities section, search a keyword (e.g. 'no code') and harvest recommended communities without paying for ads; (3) Write a 'killer organic post' with a catchy attention-grabbing headline that provides value first (e.g. a case study of a successful mobile app he found on Twitter and summarized) then plugs the product in the middle/end with a direct link; (4) Post the same proven post across many subreddits for volume; for strict no-link subreddits, plug a complementary product (e.g. a dev tool like Cursor) alongside to avoid bans; (5) Repeat, testing different formats (videos, case studies), posting 2-3 times per week.",
+        "why_it_worked": "Reddit gives large reach at no cost plus very precise targeting — there is a subreddit/community for nearly every niche, so he could target exactly the users interested in his product. Providing value first (not pushing the product) avoids the typical pushy-post failure and gets accepted even where links are restricted.",
+        "results": "Over 1 million views/eyes on the product, 20K+ signups, 1K+ paying customers, ~20K traffic per month — all from Reddit. Example post for App Alchemy did very well; estimates ~10K views per post across 10 subreddits = ~100K views.",
+        "cost": "free ($0 marketing spend)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience — explicitly had fewer than 100 X followers, no YouTube/TikTok, only friends and family on Instagram.",
+    "content_strategy": "Value-first Reddit posts: catchy headline, value/case study in the niche, then product plug. Test different post types (videos, case studies). Post 2-3 times per week to avoid bans.",
+    "paid_vs_organic": "100% organic; $0 spent on marketing. Recommends Reddit as the most underrated free channel.",
+    "referral_virality": null,
+    "timeline": "MVP built in ~2 weeks; started marketing immediately; first $1K MRR purely off Reddit; ~$17K MRR within 4 months.",
+    "what_failed": "Notes that most people fail on Reddit by making posts that feel pushy/all about their own product (announcing launches, leading with the product in the headline, linking Discord) — these get low engagement.",
+    "lessons": "Provide value first before plugging your product. Warm up your Reddit account before posting. Use the Reddit Ads tool to find target subreddits for free. Post on volume across many subreddits. Spend time on marketing/distribution from the start instead of adding features no one asked for."
+  },
+  "growth_tactics": "Repeat the Reddit playbook, test different post formats, post on volume across many subreddits to maximize chance of hitting the Reddit front page. Solve a problem in a growing market.",
+  "challenges": "Avoiding Reddit bans/removals for self-promotion; building credibility with zero audience.",
+  "outcome": "~$17K MRR, 1K+ paying customers, 70% margins after ~4 months as a solo founder.",
+  "key_lessons": "You don't need an audience to build a successful SaaS. Solve a problem in a growing market. Marketing and distribution are as important as the product. Speed is a solo founder's major advantage — ship a simple MVP and start marketing ASAP.",
+  "notable_quotes": [
+    "I built a 17K MR SAS with less than 100 followers on X.",
+    "I would say that Reddit is probably the most underrated marketing channels.",
+    "Right now is the best time to build. I would say that if you have an idea, get a simple MVP out there and start marketing it as soon as possible."
+  ],
+  "domain": "Developer Tools",
+  "published": "2025-07-09",
+  "business_model_detail": "subscription"
+}

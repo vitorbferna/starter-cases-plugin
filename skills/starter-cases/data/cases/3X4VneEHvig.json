@@ -1,0 +1,100 @@
+{
+  "id": "3X4VneEHvig",
+  "title": "How I Used Reddit To Build a $25K/Month Business",
+  "url": "https://www.youtube.com/watch?v=3X4VneEHvig",
+  "business_name": "SaveWise",
+  "founder_names": [
+    "Anish"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Finance / Deals & Rewards",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$25,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Technical — worked in tech at Microsoft, Instagram, Foursquare, Dropbox; built the app himself",
+  "tools_used": [
+    "Next.js",
+    "Vercel",
+    "Azure",
+    "Retool",
+    "Clerk",
+    "v0",
+    "PostHog",
+    "ChatGPT",
+    "Copilot",
+    "Cursor",
+    "Google Analytics"
+  ],
+  "summary": "Anish, a solopreneur and ex-big-tech engineer, built SaveWise — a platform that helps people earn credit card points and airline miles on online purchases they're already making. After failing with Product Hunt/Hacker News/influencer outreach, he cracked growth using a targeted Reddit + Facebook groups playbook, reaching $25K/month with 1,500 paying customers in ~15 months.",
+  "idea_origin": "Anish realized he was personally great at finding deals, stacking coupons/promo codes, and earning credit card points online — but it was an incredibly manual process with no existing product that fit. He built the thing he himself wanted.",
+  "what_it_does": "SaveWise helps people earn credit card points and airline miles for things they're already buying online (automating the manual process of stacking deals/offers).",
+  "customer_acquisition": {
+    "cold_start": "His first attempts failed: posting on Product Hunt, Hacker News, and Indie Hackers brought tons of traffic but ~95-96% bounce and no useful feedback; sending 300-400 emails/messages to influencers got a single reply. The breakthrough was a targeted approach — finding the specific communities his product was designed for on Reddit and Facebook groups (focused on using products, not building them).",
+    "primary_channel": "Reddit and Facebook groups (targeted community engagement)",
+    "channels": [
+      {
+        "channel": "Facebook groups",
+        "what_they_did": "Searched groups for interest keywords (e.g., 'Rakuten'), joined groups like 'Rakuten Stacks,' observed first, then wrote a SQL query against his product's data to produce a valuable list of stores/Rakuten/Amex offers and posted the sheet (which linked back to his website where the data came from).",
+        "why_it_worked": "Thousands of members were manually doing what his product automates with one query; providing a genuinely valuable, ready-made list naturally exposed his website.",
+        "results": "Over 1,500 people visited the website from posting that one spreadsheet",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reddit",
+        "what_they_did": "Used the 'Map of Reddit' tool to traverse from one subreddit (e.g., credit cards) to related communities; joined and monitored for weeks without posting; started in the weekly Q&A/comment threads posting the website and asking for feedback; built requested features over ~3.5 months; then got moderator approval for a top-level post.",
+        "why_it_worked": "Observing etiquette, being genuinely helpful, and starting low-risk in comments earned the right to post; the top-level post (with mod approval) reached far more people and blew up.",
+        "results": "Top-level post 'blew up'; built core functionality from community feedback",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Keyword alerts (F5Bot)",
+        "what_they_did": "Set up keyword alerts (similar to F5Bot) for his product/topic keywords to get real-time emails whenever people discuss them, then read the post and look for opportunities to help or get feedback.",
+        "why_it_worked": "Lets him jump into relevant conversations in real time to be helpful and gather feedback.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt / Hacker News / Indie Hackers",
+        "what_they_did": "Posted the product on Product Hunt, Hacker News, and Indie Hackers early on.",
+        "why_it_worked": "Wrong audience — these are builder communities, not the deal-seeking consumers his product targets.",
+        "results": "Tons of traffic but ~95-96% bounce rate and no useful feedback; none stuck",
+        "cost": "free / time investment",
+        "verdict": "failed"
+      },
+      {
+        "channel": "Influencer outreach",
+        "what_they_did": "Sent 300-400 emails/messages to influencers and creators with big audiences to push the product.",
+        "why_it_worked": "Influencers don't care about a product that isn't ready and is still seeking feedback.",
+        "results": "A single reply out of 300-400 messages",
+        "cost": "free / time investment",
+        "verdict": "failed"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; built distribution by deeply understanding his target customer and finding where they hang out online.",
+    "content_strategy": "Genuinely helpful comments/posts and ready-made valuable data lists (e.g., the SQL-generated offers sheet) in targeted communities.",
+    "paid_vs_organic": "Entirely organic, zero spent on marketing.",
+    "referral_virality": null,
+    "timeline": "$25K/month in just 15 months; Reddit top-level post came after ~3.5 months of observing/commenting/building in one community.",
+    "what_failed": "Product Hunt/Hacker News/Indie Hackers (high traffic, 95-96% bounce, no retained users) and influencer outreach (1 reply from 300-400 messages) — wrong audiences/too early.",
+    "lessons": "5-step playbook to get first users: (1) brainstorm 5-15 keywords/interests/demographics of your ideal user; (2) join relevant Reddit/Facebook communities and observe before posting; (3) define your goal for each community to guide what you post; (4) set keyword alerts (F5Bot) for your topics; (5) be as helpful as possible, which earns the right to mention your product. Start in comments before top-level posts and work with moderators."
+  },
+  "growth_tactics": "Targeting product-using (not product-building) communities; Map of Reddit to discover related subreddits; observe-then-engage; helpful value-first posts and data lists; lifetime plans (97% of revenue) since consumers hated subscriptions.",
+  "challenges": "Realizing his early launch channels (Product Hunt/HN/influencers) brought traffic but no retained users or feedback; learning consumers hate subscriptions (pivoted to lifetime plans).",
+  "outcome": "~$25,000/month, tens of thousands of users, ~1,500 paying customers, with ~97% of revenue from lifetime plans.",
+  "key_lessons": "Deeply understanding your target customer matters even more for marketing/distribution than for features — knowing exactly where they hang out online is the biggest unlock. Be genuinely helpful in the right communities before promoting.",
+  "notable_quotes": [
+    "started off really slow, but we're doing about $25,000 a month in revenue now",
+    "Nobody who has an audience or influence cares about a product that is not ready is still looking for feedback.",
+    "I had over 1,500 people visit the website just from posting this spreadsheet in this Facebook group."
+  ],
+  "domain": "Finance",
+  "published": "2025-08-09",
+  "business_model_detail": "subscription"
+}

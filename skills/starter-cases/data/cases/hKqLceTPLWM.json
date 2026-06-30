@@ -1,0 +1,84 @@
+{
+  "id": "hKqLceTPLWM",
+  "title": "The $1M Mobile App Playbook",
+  "url": "https://www.youtube.com/watch?v=hKqLceTPLWM",
+  "business_name": "PuffCount (and Posted)",
+  "founder_names": [
+    "Steven"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Health / Quit Vaping",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$44,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": null,
+  "tools_used": [
+    "TikTok",
+    "Instagram Reels",
+    "YouTube Shorts",
+    "Twitter",
+    "Meta Ads",
+    "TikTok Ads",
+    "Adjust",
+    "AppsFlyer",
+    "Superwall",
+    "RevenueCat",
+    "Posted"
+  ],
+  "summary": "Steven built PuffCount, a quit-vaping app, to $44,000 MRR (from $3K) and exited it to a European app studio, using a marketing-first three-phase framework: market research on viral TikTok content, post organic content at volume, then scale winners with paid ads. He grew the account to 120,000 followers and 50M+ views for $0 before profitably scaling paid ads at a ~3:1 LTV:CAC.",
+  "idea_origin": "Vaping was a problem he experienced personally — in college all his friends (and he) got addicted to vaping. He also saw quit-vaping content going mega-viral and controversial on TikTok, so it combined a painful problem, a large audience, and viral marketability.",
+  "what_it_does": "PuffCount is a mobile app that helps people quit vaping (a quit-vaping tracker/funnel app).",
+  "customer_acquisition": {
+    "cold_start": "Before posting a single video, Steven scrolled TikTok for 7 days straight, saving viral quit-vaping videos into a market-research spreadsheet and analyzing why each went viral (hook, storyline, call to action). He then recreated proven concepts (e.g., dunking a vape into a glass of water) on the PuffCount TikTok organically, growing followers and installs for $0.",
+    "primary_channel": "Organic short-form content (TikTok) validated, then scaled with paid ads",
+    "channels": [
+      {
+        "channel": "Market research + organic TikTok content",
+        "what_they_did": "Phase 1 — research: on TikTok type niche keywords, filter by 'most liked of all time,' and study viral videos; copy URLs into a spreadsheet and break down each by hook, storyline, and call to action (scrolled 7 days before posting). Phase 2 — creation: make content following hook → problem/story → solution/CTA, with attention to sound hooks and a quick 2-second product CTA that creates an engagement loop. Post consistently every day at high volume ('volume negates luck'), don't be a perfectionist, recreate winners as a repeated style, repost the same videos across TikTok, Instagram Reels, YouTube Shorts, and Twitter (rewrite the hook text natively per platform), and pin the highest-converting videos to the profile as a funnel.",
+        "why_it_worked": "Studying and recreating already-viral niche formats plus a sly, organic-feeling CTA; volume to find the first viral video, after which the platform's trust raises the view floor; the profile and each video act as a funnel to the App Store.",
+        "results": "120,000 followers, 50M+ views, hundreds of thousands of installs, all for $0; example videos: 5M views, 11.6M views (but near-zero installs due to no CTA/pain point)",
+        "cost": "free (organic)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Hiring creators (via Posted)",
+        "what_they_did": "Scale beyond yourself by working with creators. He built Posted, where you create a project brief (product, content rules, creator location, plus your market-research inspiration), and creators submit videos for free with bids; you approve/reject and only pay for ones you love, and you own the video and ad code to scale on paid ads. Examples: a 552K-follower creator made a video for $110 (30K views); a 768-follower creator's video got 53K views.",
+        "why_it_worked": "Removes the painful cold-outreach process (emailing thousands of creators for outrageous prices); you only pay for content you approve and own the rights to scale.",
+        "results": "Creators with 552K and 2.7M followers made videos for ~$110 each; a 768-follower creator's video got 53,000 views",
+        "cost": "paid (per approved video, e.g., $40-$110)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (TikTok & Meta)",
+        "what_they_did": "Phase 3 — scale winners: upload best-performing organic videos to paid ad platforms. Set up an MMP (Adjust or AppsFlyer) to feed events to the ad platforms; first campaigns optimize top-of-funnel (views, then clicks, then installs, then trials, then subscriptions) before optimizing for purchases. Lock down one platform first to feed it enough data. Treat everything as a funnel and track CAC, trial/subscription rates, retention, and LTV (north-star metric via Superwall/RevenueCat).",
+        "why_it_worked": "Having a library of organically validated content meant ads were profitable almost instantly; TikTok offers cheaper but lower-quality traffic, Meta more expensive but higher-quality; optimizing the funnel step-by-step and aiming for ~3:1 LTV:CAC makes a 'money printing machine.'",
+        "results": "Spent ~$82,000 on paid ads before exiting; cost-per-click as low as 3-9 cents; CAC ~$20-$24, LTV ~$55-$70 (so $1 in returned ~$2); scaled from $3K to $44K MRR",
+        "cost": "paid (~$82,000 total)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Marketing-first: research viral niche content (spreadsheet of hooks/storylines/CTAs), recreate winners following hook → problem → solution/CTA, post daily at volume, repost across all short-form platforms (including Twitter) with native hooks, pin highest-converting videos, then scale winners via creators and paid ads.",
+    "paid_vs_organic": "Validate everything organically first (free, found viral formats), then scale confidently with paid ads (TikTok and Meta) using the proven content library; lock down one paid platform first.",
+    "referral_virality": "A quick 2-second product CTA at the end of videos creates a rewatch/engagement loop.",
+    "timeline": "7 days of research before first post; grew to 50M+ views and $44K MRR before exiting; ~$82K total ad spend over the lifetime",
+    "what_failed": "Some videos drove massive views but near-zero installs (e.g., an 11.6M-view video with no CTA and no pain points) — good for reach/followers but bad for conversions.",
+    "lessons": "Approach every app marketing-first; if you can market it you'll make money, even with a mediocre product, but the best product with no marketing fails. Volume negates luck; don't be a perfectionist; recreate winners; repost everywhere (don't sleep on Twitter); track LTV as your north star; validate organically before spending on ads; aim for ~3:1 LTV:CAC."
+  },
+  "growth_tactics": "Three-phase framework: (1) market research of viral niche content in a spreadsheet, (2) high-volume organic posting recreating winners across all short-form platforms with engagement-loop CTAs, (3) scale validated winners via creators (Posted) and paid ads (TikTok/Meta) optimizing the funnel toward a 3:1 LTV:CAC.",
+  "challenges": "Getting out of '200 view jail' before the first viral hit; the painful process of cold-emailing thousands of creators (which he solved by building Posted); some viral videos not converting to installs.",
+  "outcome": "Scaled PuffCount from $3K to $44,000 MRR with 120,000 followers and 50M+ views, then exited/sold it to a larger European mobile app studio; he has built, scaled, and exited multiple apps.",
+  "key_lessons": "Marketing comes first; build a marketable product; volume negates luck; recreate viral formats; repost across all platforms; validate organically before paid ads; track and increase LTV so you can spend more to acquire; a 3:1 CAC-to-LTV ratio is a money printing machine.",
+  "notable_quotes": [
+    "What if I told you that success has nothing to do with coding?",
+    "Volume negates luck.",
+    "We knew that if we put $1 into paid ads, it would get $2, sometimes even more, out on the other end."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-09-20",
+  "business_model_detail": "subscription"
+}

@@ -1,0 +1,93 @@
+{
+  "id": "LWPN-PAhtLA",
+  "title": "My website makes $35K/month (built in 3 hours)",
+  "url": "https://www.youtube.com/watch?v=LWPN-PAhtLA",
+  "business_name": "Cursor Directory",
+  "founder_names": [
+    "Pontus",
+    "Victor"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Developer Tools",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": "$35,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Technical; experienced developers/designers who run a startup (Midday)",
+  "tools_used": [
+    "Next.js",
+    "TypeScript",
+    "shadcn/ui",
+    "Resend",
+    "OpenPanel",
+    "Vercel",
+    "Polar",
+    "Cursor",
+    "Notion",
+    "GitHub",
+    "Figma"
+  ],
+  "summary": "Pontus and his co-founder Victor built Cursor Directory, a directory of Cursor rules, in a single 3-hour weekend session and grew it to $35K/month with 99.8% margins working only ~3 hours a month. It reached 49,000 registered users and 2.2 million unique visitors, taking off via X (building in public) and a Hacker News front-page launch.",
+  "idea_origin": "On a 3-hour flight to move to France, Pontus downloaded Cursor-related videos and discovered the common pattern of 'rules,' realizing there was no single place to find them (only obscure GitHub gists and forums via Google). He called Victor the moment he landed to build a directory for Cursor rules.",
+  "what_it_does": "An open-source directory where Cursor developers explore and find Cursor rules to copy into their editor. Users can filter, see popular/official rules, register and post their own rules, upvote, find/post jobs (paid ads), find MCPs (searchable), and generate custom Cursor rules tailored to their project by uploading a package.json.",
+  "customer_acquisition": {
+    "cold_start": "Within the first week (his first week in France), Pontus posted Cursor Directory on X at launch (they build in public, sharing everything including code, fully open source) and posted on Hacker News, landing on the front page. YouTubers then started covering it.",
+    "primary_channel": "X (building in public) plus Hacker News launch",
+    "channels": [
+      {
+        "channel": "X / Twitter (building in public)",
+        "what_they_did": "Posted Cursor Directory on X at the initial release and shared everything they do, including the open-source code, as part of a build-in-public practice with their existing developer following.",
+        "why_it_worked": "Pre-existing developer following plus open-source/build-in-public transparency, a tech-heavy beautiful design, and timing with the Cursor wave made it highly shareable in the developer community.",
+        "results": "~1 million impressions on one of the posts; contributed to 2.2M unique visitors and 49,000 registered users",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Hacker News",
+        "what_they_did": "Posted the directory on Hacker News at launch.",
+        "why_it_worked": "Developer-focused community matched the product audience.",
+        "results": "Ended up on the front page",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube / press coverage",
+        "what_they_did": "After the launch buzz, many YouTubers covered Cursor Directory in their videos.",
+        "why_it_worked": "Organic coverage from the wave of attention and the product's usefulness to the Cursor community.",
+        "results": "A lot of coverage; steady growth",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product expansion (MCP feature)",
+        "what_they_did": "Some months after MCPs came along, they added a searchable way to find MCPs and extend the Cursor experience, which drove a second wave of adoption.",
+        "why_it_worked": "Riding a new trend (MCP) within an existing audience drove a fresh adoption wave.",
+        "results": "A second huge adoption spike ('made the site really really fly')",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — they had a developer following on X from the beginning (from building their main startup Midday and other open-source projects in public).",
+    "content_strategy": "Build in public on X, share everything including open-source code, and emphasize beautiful, tech-heavy design as a differentiator.",
+    "paid_vs_organic": "Entirely organic (X, Hacker News, YouTube coverage); no paid acquisition mentioned.",
+    "referral_virality": "Open-source community contributions (rules merged via GitHub) and upvoting; beautiful design encouraged sharing.",
+    "timeline": "Built in 3 hours; launched and got millions of visitors in the first week; later MCP feature drove a second adoption wave",
+    "what_failed": null,
+    "lessons": "Just start and ship fast; you create your own luck by constantly finding ways to move forward; design is a competitive advantage in an AI-generated-website world; directories still work in 2025 if you build for the right audience and catch the wave; stick with a tech stack you already know."
+  },
+  "growth_tactics": "Build in public on X with an existing developer following, open-source the project, launch on Hacker News, ride the Cursor (and later MCP) wave, and use standout design to drive shares.",
+  "challenges": "Skepticism that directories are 'dead' in 2025; it's their secondary project (main focus is their startup Midday) so they keep maintenance minimal (~3 hours/month).",
+  "outcome": "$34-35K/month, 99.8% gross margins, ~$500/month operating cost (total ~$525/month), 49,000 registered users, 2.2M unique visitors, only ~3 hours/month of maintenance.",
+  "key_lessons": "Start — when you commit and ship, you get dialed in and create your own luck; there's no such thing as failure, only learning; design will set you apart in the AI website era.",
+  "notable_quotes": [
+    "When I landed, I called Victor and said, \"We need to build this directory for cursor rules.\"",
+    "We posted a site on X and it instantly took off. I have never seen something like that before.",
+    "Start. It sounds simple, but here's the thing. When you start building and when you commit to something, you eventually getting dialed in."
+  ],
+  "domain": "Developer Tools",
+  "published": "2025-11-16",
+  "business_model_detail": "ads (paid job listings and featured listings)"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "VZ1XspToV1E",
+  "title": "I Built a $1M SaaS Using YouTube",
+  "url": "https://www.youtube.com/watch?v=VZ1XspToV1E",
+  "business_name": "Arvow",
+  "founder_names": [
+    "Vasco"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "SEO / Marketing (AI)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$70,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "SEO practitioner background (rank-and-rent, freelancing); previously built and sold an SEO marketplace",
+  "tools_used": [
+    "Loom",
+    "Miro",
+    "Camtasia",
+    "Shure SM7B"
+  ],
+  "summary": "Vasco built Arvow, an AI SEO tool, scaling it from zero to ~$70K MRR (~$1M/year) almost entirely organically via YouTube. His playbook: produce 'money-making' long-form videos, multiply himself by spinning up many YouTube channels with creators (including other languages), then scale winners with paid in-feed YouTube ads. He posted 20-30 minute videos daily for nearly a year.",
+  "idea_origin": "Around 2015-2016 Vasco saw an Alex Becker video about making $10K/month with rank-and-rent SEO and started doing local SEO. He sold SEO services on Fiverr/Upwork, then built his own SEO marketplace (Vetted) which he sold. After selling Vetted as the AI bubble began, he wanted to stay in SEO but apply AI, leading to an AI writer (Arvow).",
+  "what_it_does": "Arvow helps marketing agencies and business owners do SEO faster using AI, shortening the time to see results. Pricing from ~$99/month up to almost $700/month. ~600 paying clients.",
+  "customer_acquisition": {
+    "cold_start": "Most users come from YouTube. The first realization of YouTube's power came from an early evergreen tutorial video ('how to make a Wikipedia page') posted ~2 years ago that still gets ~300 views/day and 1.2M impressions, ranking on YouTube search, Google search, and now LLMs.",
+    "primary_channel": "YouTube (organic long-form content)",
+    "channels": [
+      {
+        "channel": "YouTube organic content",
+        "what_they_did": "Produce long-form 'money-making assets' in three buckets: (1) evergreen videos (e.g. 'best AI SEO writer') that keep getting views for years, (2) news-relevant videos (e.g. a new Google update) that spike for a few days and pull in subs/eyeballs, (3) viral/MrBeast-style videos for software. Recorded simply in a basement with just a Miro whiteboard. Moved CTAs from the end to the beginning/middle of videos and made specific interactive CTAs prompting an in-site action.",
+        "why_it_worked": "YouTube builds know-like-trust by showing your face and voice for long periods, which drives conversions; best ratio of effort to results. Videos rank on YouTube, Google and LLMs simultaneously.",
+        "results": "Zero to ~$70K MRR fully organic; example video: 1.2M impressions, ~300 views/day, 65% of its traffic from YouTube search, 20% from Google; moving CTA earlier increased signups 'by a lot'",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Multiple YouTube channels with creators",
+        "what_they_did": "Created many channels (Vasco SEO tips, Tim SEO guru, SEO news, etc.) to multiply himself beyond one person's capacity. Found 'creators-to-be' on Upwork by skimming profiles for people who had a video on their profile (a signal they're comfortable on camera), since established creators are expensive and ego-driven. Paid per-performance and per-video. Expanded into other languages (Portuguese, Spanish creators), MrBeast-style.",
+        "why_it_worked": "Hiring potential creators instead of established ones is cheaper; many channels and languages multiply reach far beyond a single founder.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (YouTube in-feed ads)",
+        "what_they_did": "Took videos that already performed (got views and sales then stagnated) and paid YouTube for in-feed ads (appear on the YouTube homepage and on the right-hand sidebar of videos), which look like organic content. Careful not to promote videos that don't generate sales.",
+        "why_it_worked": "Re-ignites distribution for proven sales-generating videos once organic views stagnate, without re-recording.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built audience from scratch on YouTube; no pre-existing large following described.",
+    "content_strategy": "Long-form YouTube videos (20-30 min) posted daily for almost a year; three buckets (evergreen, news, viral); simple production (Loom, Miro whiteboard, good mic/camera/lighting).",
+    "paid_vs_organic": "Grew zero to $70K MRR fully organic via YouTube, then layered in paid YouTube in-feed ads on proven videos to scale.",
+    "referral_virality": null,
+    "timeline": "Roughly 2 years from zero to ~$70K/month; one video a day.",
+    "what_failed": "Putting the call-to-action at the end of videos didn't work because most people don't watch all the way through; generic CTAs ('go check out the website') underperformed.",
+    "lessons": "Be consistent and do high volume — post a video every single day for 45 days. Don't over-polish; invest more in hardware (mic, camera, lighting) than software. Move CTAs to the beginning/middle and make them specific/interactive. Track YouTube via per-video UTMs, per-video coupon codes, and a signup questionnaire asking which creator/channel they came from."
+  },
+  "growth_tactics": "Three-step YouTube playbook (money-making assets → multiply via many channels/creators/languages → scale with paid in-feed ads); evergreen + news + viral content mix; attribution via UTMs, coupon codes and onboarding survey.",
+  "challenges": "As a single creator, capped on how many videos he could make (solved by hiring creators); YouTube ads are very hard to track (solved with UTMs, coupons, onboarding survey); video views stagnate over time killing sales.",
+  "outcome": "~$70K MRR (~$1M/year), ~600 paying clients, grown fully organically on YouTube then scaled with paid ads.",
+  "key_lessons": "This is very hard; to increase chances of success you must work very hard and do high volume consistently. To be in the 1%, do what the other 99% won't.",
+  "notable_quotes": [
+    "Most our users come from YouTube.",
+    "If any viewers is watching this and does a video on YouTube for 45 days, if they don't make at least $5,000, I'll just PayPal you $500.",
+    "To be in the 1%, you have to be willing to do what the other 99% of people aren't willing to do."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2025-10-04",
+  "business_model_detail": "subscription"
+}

@@ -1,0 +1,67 @@
+{
+  "id": "ptT0tfzeu8I",
+  "title": "I Hacked Reddit To Build A $1M Business",
+  "url": "https://www.youtube.com/watch?v=ptT0tfzeu8I",
+  "business_name": "Starter Story",
+  "founder_names": [
+    "Pat Walls"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Entrepreneurship / Business media",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1,000,000",
+    "period": "total",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": null,
+  "tools_used": [
+    "Reddit",
+    "Email (email list / signup box)"
+  ],
+  "summary": "Pat Walls launched Starter Story to silence (zero users) and discovered that the secret to traction was capturing attention through free channels. He 'hacked' Reddit by posting his content natively as self-posts (no link spam) with a small link at the end, drove thousands of visitors, and converted that attention into an email list of tens of thousands — building a $1M business.",
+  "idea_origin": "Working a 9-to-5 six-figure job in NYC but feeling numb, he vowed to become an entrepreneur and started Starter Story, believing it would set him free.",
+  "what_it_does": "Starter Story is a media/content business documenting how founders build their businesses (case studies and interviews).",
+  "customer_acquisition": {
+    "cold_start": "After launching to zero users, he studied how successful businesses got traction and realized they all leveraged attention via free channels (YouTube, Instagram, TikTok, Reddit). He went where his customers hung out — Reddit — and posted a link to his site, getting 10, 20, 100 users before mods removed it.",
+    "primary_channel": "Reddit (native self-posts)",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "After link posts got removed by mods (rule: no link posts, only self-posts), he stopped posting direct links and instead put all the content directly in a self-post (kept on-platform), with only a small link at the end for those who wanted more. He repeated this again and again, repeatedly hitting the front page.",
+        "why_it_worked": "Redditors hate spam/self-promotion links, but native on-platform content doesn't feel like spam, so it passed moderation and got upvotes — giving him product-market-fit-level engagement.",
+        "results": "Hundreds of upvotes, dozens of comments, thousands reading content, thousands of website visitors; eventually 'hundreds of thousands' visiting and 'millions' reading content",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email (list building / conversion)",
+        "what_they_did": "Optimized a signup box on the site to capture emails from the flood of Reddit visitors, converting borrowed Reddit attention into an owned email list.",
+        "why_it_worked": "An email list lets you own your audience and sell to them anytime without depending on Reddit (which eventually banned his posts).",
+        "results": "100 → 200 → 500 subscribers, eventually tens of thousands of subscribers",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Started with no audience; built one from scratch by leveraging Reddit's existing audience and converting it to email.",
+    "content_strategy": "Repurpose website content into native Reddit self-posts, meticulously formatted to comply with subreddit rules, posted repeatedly to hit the front page.",
+    "paid_vs_organic": "Entirely organic (free channels).",
+    "referral_virality": "Relied on Reddit's upvote/front-page mechanics rather than a built-in referral loop.",
+    "timeline": "Initial launch got zero users; after the Reddit hack, success came quickly (woke up to it working overnight) before mods eventually banned his posts.",
+    "what_failed": "Spending months making the launch 'perfect' (perfect landing page, design, font) resulted in zero users — nobody cared. Direct link posts on Reddit got removed by moderators.",
+    "lessons": "Nobody cares about you or what you launched — you must figure out how to get in front of your customers. The secret nobody talks about is attention: go to where your customers are, create content for them, capture that attention onto an owned channel (email)."
+  },
+  "growth_tactics": "Capture attention via free channels by creating native content where customers already are (Reddit), then convert borrowed attention into an owned email list. Find 'hacks/cracks in the algorithm' to build on.",
+  "challenges": "Zero users at launch despite a 'perfect' product; Reddit mods removed link posts; the hack was a 'ticking time bomb' as mods caught on and redditors petitioned to ban Starter Story posts.",
+  "outcome": "Built an email list of tens of thousands of subscribers, quit his job to go all-in, and grew Starter Story into a $1M business.",
+  "key_lessons": "Build a product, then obsess over getting in front of customers — don't just hope people show up. Distribution is the secret sauce. Own your audience (email) so you're not dependent on a single platform.",
+  "notable_quotes": [
+    "Nobody gives a f about me or the thing that I launched.",
+    "The smartest companies in the world started by leveraging one thing and one thing only attention and they did it using free channels.",
+    "I knew I needed to convert this attention into my own email list. An email list would allow me to own my audience."
+  ],
+  "domain": "Entrepreneurship & Media",
+  "published": "2024-06-01",
+  "business_model_detail": "subscription / media (email list monetization)"
+}

@@ -1,0 +1,74 @@
+{
+  "id": "rPguT9z6kRQ",
+  "title": "How I Finally Built a $10K/Month SaaS (30 Failures)",
+  "url": "https://www.youtube.com/watch?v=rPguT9z6kRQ",
+  "business_name": "Uneed",
+  "founder_names": [
+    "Thomas"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Maker / Launch Platform",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$10,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Technical — developer/indie hacker who has built and abandoned 30+ projects",
+  "tools_used": [
+    "Next.js",
+    "Supabase",
+    "Bento",
+    "Hetzner",
+    "Coolify",
+    "Plausible",
+    "Fernand",
+    "Typefully",
+    "Polar"
+  ],
+  "summary": "Thomas, an indie hacker who failed at 30+ projects, built Uneed — a Product Hunt alternative / launch platform for tech products. After pivoting from a simple tool directory and capitalizing on timing/drama around Product Hunt, it reached ~$8K-$10K/month with 40K users, driven largely by his Twitter distribution.",
+  "idea_origin": "Uneed started as a simple directory for front-end tools (peaked at ~$200/month). Thomas pivoted it to a launch platform, taking advantage of drama and timing around Product Hunt — indie hackers were complaining Product Hunt only favored big products and big audiences.",
+  "what_it_does": "Uneed is a launch platform where you can showcase your tech product (a Product Hunt alternative); it redirects traffic/clicks to listed products.",
+  "customer_acquisition": {
+    "cold_start": null,
+    "primary_channel": "Twitter (build-in-public distribution channel)",
+    "channels": [
+      {
+        "channel": "Twitter / build in public",
+        "what_they_did": "Consistently posts about the product to build momentum — every post puts his name and product in people's feeds so they remember and recognize it. His Twitter account became his main distribution channel.",
+        "why_it_worked": "Consistent build-in-public posting creates momentum and recognition; stopping for weeks loses that momentum. Knowing how to sell via a strong distribution channel makes the idea a good one.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Timing / riding competitor drama",
+        "what_they_did": "Pivoted to a launch platform exactly when indie hackers were publicly complaining on social media about Product Hunt favoring big products/audiences, positioning Uneed as the alternative.",
+        "why_it_worked": "The right timing (community frustration with Product Hunt) created demand for an alternative; doing it a year earlier could have failed.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built a Twitter audience over years of building in public, which became his main distribution channel and a key reason Uneed (unlike his failed projects) could be sold.",
+    "content_strategy": "Consistent build-in-public posting on Twitter/social media to sustain momentum.",
+    "paid_vs_organic": "Organic — relies on social media momentum and his Twitter audience; revenue is irregular and tied to marketing ideas and social-media success.",
+    "referral_virality": null,
+    "timeline": "30+ failed projects over many years; Uneed grew step by step after the pivot to a launch platform.",
+    "what_failed": "30+ prior projects failed (e.g., Gum Affiliates marketplace made ~$500 then abandoned after 2 years; Frisbee feedback platform never published; many abandoned GitHub repos) — largely due to giving up too early, unclear purpose, loss of momentum, 'build it and they will come' thinking, and bad timing.",
+    "lessons": "An idea is only good if you know how to sell it (market knowledge, distribution channel, or marketing idea). Don't stop posting or you lose momentum. 'Build it and they will come' is wrong — you must market. Have competitors (no competitors means no market). Stay consistent; timing matters and varies."
+  },
+  "growth_tactics": "Pivoting the product based on timing and community sentiment; consistent social-media momentum; redirecting traffic to listed products as the core value (10,000 clicks to listed sites last month).",
+  "challenges": "30+ failures; the scary revenue drop right after pivoting from directory to launch platform; irregular revenue with big ups and downs tied to social-media success; maintaining sustainable work-life balance.",
+  "outcome": "Revenue oscillating between $8,000 and $10,000/month; ~40,000 users, ~2,000 paying customers, ~30,000 unique visitors/month, 10,000 redirect clicks to listed products last month.",
+  "key_lessons": "Don't give up too early — projects rarely work overnight; iterate and learn from mistakes. Make your headline/purpose instantly clear. Build a sellable idea (you know how to sell it, in a market with competitors). Treat it as a marathon, not a sprint, and protect your personal life.",
+  "notable_quotes": [
+    "I failed way more often than I ever succeeded.",
+    "The better thing that make an idea a good one is that you know how to sell it.",
+    "Not having competitors means that there's no market."
+  ],
+  "domain": "Other",
+  "published": "2025-08-23",
+  "business_model_detail": "subscription"
+}

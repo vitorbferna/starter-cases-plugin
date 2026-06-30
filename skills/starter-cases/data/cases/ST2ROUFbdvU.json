@@ -1,0 +1,80 @@
+{
+  "id": "ST2ROUFbdvU",
+  "title": "How We Grew Our App to $30K/Month",
+  "url": "https://www.youtube.com/watch?v=ST2ROUFbdvU",
+  "business_name": "Push School",
+  "founder_names": [
+    "Alejandro",
+    "Mario"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Health / Fitness / Productivity",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$30,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "technical — one was a software engineer, the other studied computer science",
+  "tools_used": [
+    "Compose Multiplatform",
+    "Supabase",
+    "Superwall",
+    "Amplitude",
+    "Sentry",
+    "Claude Code Max"
+  ],
+  "summary": "Alejandro and Mario built Push School (also called Push Scroll), an app that makes you do push-ups before you can doom scroll on social media. They validated the idea with a viral TikTok using fake footage before building anything, then grew to $30,000/month via organic short-form content.",
+  "idea_origin": "Alejandro deliberately designed the most visual, novel app idea with viral potential to fight doom scrolling; after months of daily TikTok uploads, one video about the push-up concept blew up, validating the idea. He then met Mario via YC co-founder matching.",
+  "what_it_does": "An app that blocks social media (TikTok, Instagram) until you do a short workout — each push-up/squat/plank earns screen time — hijacking your social-media dopamine to retrain your brain to crave movement. Includes difficulties, a Duolingo-style journey tab, and workouts.",
+  "customer_acquisition": {
+    "cold_start": "Validated before building: made a TikTok 'product demo' using fake footage (an AI push-up detection video found on YouTube) showing the concept, which got 80K views and ~500 comments begging them to build it. They built a 3-screen MVP in ~2 weeks, then launched with another TikTok offering the app free to anyone who downloaded within the first week, getting ~20-30K downloads.",
+    "primary_channel": "Organic short-form content (TikTok)",
+    "channels": [
+      {
+        "channel": "TikTok / organic short-form (content-first validation)",
+        "what_they_did": "Content-first playbook: (1) warm up a new TikTok account by watching, commenting, saving, sharing, following creators in the niche; (2) come up with viral ideas — app must have one visually heavy element, be explainable in three words, and solve a fundamental human desire; (3) post daily videos validating ideas until one takes off, using a strong hook with a curiosity gap (e.g. 'what if you could stop your doom scrolling addiction by doing 20 push-ups') and visualizing the value (used an AI push-up detection clip from YouTube since the app didn't exist) plus a CTA asking whether to build it; (4) build a waitlist/Discord community; (5) keep posting organic content yourself until ~5-10K MRR to learn what sells; (6) then scale.",
+        "why_it_worked": "Validating distribution before building means a viral video proves demand; a strong hook + curiosity gap + visualized value makes people beg for the app. Doom scrolling is a growing, painful, relatable problem and the solution also makes you fit.",
+        "results": "Validation video 80K views, ~500 comments begging for it; launch video drove ~20-30K downloads; one video hit 6 million views converting to ~10K MRR; ~300,000 downloads total, ~4,000 paying customers.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "After scaling organic, started scaling with paid ads (and UGC/influencer collabs).",
+        "why_it_worked": null,
+        "results": "Seeing extremely good results.",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Community (Discord) / waitlist",
+        "what_they_did": "Created a Discord community/waitlist to keep early interested people updated and convert them into users before the app existed.",
+        "why_it_worked": "Maintains traction and a captive audience for launch since there's no app yet.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No prior audience; built distribution from scratch by warming a new TikTok account and going viral before building the product.",
+    "content_strategy": "Daily TikTok uploads in the self-improvement niche; hook-driven, visually heavy, three-words-explainable videos; experiment with formats daily until one repeatedly goes viral.",
+    "paid_vs_organic": "All early revenue came from organic content; later scaled with UGC/influencers and paid ads.",
+    "referral_virality": "Inherent shareability of the novel, visual concept drove organic virality (multiple videos hitting hundreds of thousands to millions of views).",
+    "timeline": "Validation video before building; MVP built in ~2 weeks; launched ~4 months ago; $30,000/month within 4 months.",
+    "what_failed": "Alejandro previously spent months making TikToks for another app without knowing his audience and hit a distribution wall; Mario's past startups failed because he ignored distribution.",
+    "lessons": "Build consumer products with distribution in mind first. Validate with content/virality before writing code. Make the app visually heavy and explainable in three words solving a fundamental human desire. Make an embarrassingly simple MVP, give it free to first users behind a hard paywall for the rest. Don't be afraid to invest money (paying for advice has huge ROI)."
+  },
+  "growth_tactics": "Content-first virality on TikTok (one video hit 6M views → 10K MRR), scaling via UGC/influencers and paid ads, building a Discord community/waitlist, optimizing the funnel.",
+  "challenges": "Both founders previously failed by ignoring distribution; building an MVP fast enough to capitalize on viral demand; the bureaucracy/weeks-long app launch process.",
+  "outcome": "$30,000/month revenue within ~4 months, ~300,000 downloads across App Store and Play Store, ~4,000 paying customers (hard paywall, ~$30/year); now scaling with ads.",
+  "key_lessons": "Content first, product later — validate distribution before building. Hook, curiosity gap, and visualized value drive virality. Build a dead-simple MVP. Build consumer products with distribution in mind first; it makes everything 10x easier. Invest money, not just time.",
+  "notable_quotes": [
+    "I basically made a fake product demo and it got 80K views.",
+    "This one video got 500 comments begging me to build this app.",
+    "Build your consumer product with distribution in mind first and foremost."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-12-20",
+  "business_model_detail": "subscription"
+}

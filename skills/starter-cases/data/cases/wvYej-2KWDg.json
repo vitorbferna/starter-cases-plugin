@@ -1,0 +1,69 @@
+{
+  "id": "wvYej-2KWDg",
+  "title": "How he makes $250K per month from a simple app (Letterly Breakdown)",
+  "url": "https://www.youtube.com/watch?v=wvYej-2KWDg",
+  "business_name": "Letterly",
+  "founder_names": [
+    "Anton"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Productivity / AI Transcription",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$250,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "experienced founder/builder; 15 years building startups; tech stack built in-house (Swift, Python)",
+  "tools_used": [
+    "Swift",
+    "Python",
+    "ChatGPT (AI/transcription)",
+    "React Native (initially)"
+  ],
+  "summary": "Anton built Letterly, a speech-to-well-written-text app making $250,000/month, after 15 years and six or seven failed startups. The differentiator isn't a marketing channel or feature set - it's obsessive simplicity and user experience, treating UX as a separate, expensive feature requiring constant iteration. Letterly has 30K monthly active users, 20K paid subscribers and 150K downloads over two years, and spends ~$200K/month on advertising.",
+  "idea_origin": "While building another startup, Anton and team saw apps that combined ChatGPT and OpenAI transcription (talk, then transform to text) but found them all poorly implemented prototypes. He needed the tool himself, so they stopped the other startup and focused on building it well.",
+  "what_it_does": "Letterly turns your speech into well-written text usable for notes, messages, emails and social posts; it can record meetings and create notes, offers many one-click rewrites, and emphasizes instant/real-time transcription with minimal friction.",
+  "customer_acquisition": {
+    "cold_start": null,
+    "primary_channel": "Paid advertising (with word-of-mouth driven by superior UX)",
+    "channels": [
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Spends about $200,000/month on advertising to grow and acquire users.",
+        "why_it_worked": "Reinvests heavily to grow while maintaining the best possible user experience; not detailed beyond spend level.",
+        "results": "Helped reach 250K/month revenue, 30K MAU, 20K paid subscribers, 150K downloads over 2 years.",
+        "cost": "paid (~$200K/month)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth (via UX)",
+        "what_they_did": "Built such a simple, low-friction experience that users recommend it to others.",
+        "why_it_worked": "Great UX is a multiplier - it improves onboarding, retention, conversion, and drives organic recommendations.",
+        "results": "Users recommend the app; UX cited as the core reason for success and low friction to convert.",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": null,
+    "paid_vs_organic": "Heavy paid advertising (~$200K/month) combined with organic word-of-mouth driven by superior UX.",
+    "referral_virality": "Organic recommendations driven by ease of use ('others start recommending you'), though no formal referral program is described.",
+    "timeline": "Launched ~2 years before filming; grew to $250K/month with 150K downloads over those 2 years.",
+    "what_failed": "His six or seven previous startups over 15 years all failed; in the past he tried to build unique things people didn't really need.",
+    "lessons": "Don't try to build something completely novel - pick a validated idea and make it much simpler and better. Treat simplicity/UX as a separate, expensive feature and iterate relentlessly (prototypes, pre-release, post-release feedback). Eliminate every point of friction because friction kills revenue."
+  },
+  "growth_tactics": "Obsessive simplicity and UX as a competitive moat and growth multiplier; heavy paid advertising reinvestment; constant iteration on prototypes and released features; choosing a validated-but-better idea; one-click actions (copy, share to Google Docs/Notion).",
+  "challenges": "Six or seven failed startups over 15 years; the difficulty and expense of making a product truly simple (thousands of hours, many prototypes/versions); high costs (~$30K/month salaries for team of 10, ~$5K/month AI, ~$200K/month ads).",
+  "outcome": "Letterly makes $250,000/month with 30K monthly active users, 20K paid subscribers, 150K downloads over two years; team of 10.",
+  "key_lessons": "Work with co-founders from day one. Build something you can launch in 1-2 months. Choose a novel-but-validated idea instead of spending money/time validating something brand new. When you see traction/revenue, go all in and quit your job. Build something that can generate money from day one. Simplicity is the secret sauce.",
+  "notable_quotes": [
+    "My name is Anton and my app makes $250,000 a month.",
+    "Every point of friction kills your revenue.",
+    "it's better to find something that is already working and that can be done better"
+  ],
+  "domain": "Productivity",
+  "published": "2025-11-24",
+  "business_model_detail": "subscription (paid app with free trial)"
+}

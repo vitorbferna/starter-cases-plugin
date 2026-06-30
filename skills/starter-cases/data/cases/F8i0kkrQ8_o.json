@@ -1,0 +1,76 @@
+{
+  "id": "F8i0kkrQ8_o",
+  "title": "How We Built It: $900K Open Source SaaS",
+  "url": "https://www.youtube.com/watch?v=F8i0kkrQ8_o",
+  "business_name": "Papermark",
+  "founder_names": [
+    "Marc",
+    "Julia"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Document Sharing / Analytics",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$75,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "mixed — one co-founder did not know how to code and learned by building on open source",
+  "tools_used": [
+    "Next.js",
+    "TypeScript",
+    "GitHub",
+    "Cursor",
+    "Vercel",
+    "PlanetScale",
+    "Postgres",
+    "Trigger.dev",
+    "Resend",
+    "Stripe"
+  ],
+  "summary": "Husband-and-wife duo Marc and Julia bootstrapped Papermark, an open-source alternative to DocSend for secure document sharing and analytics, to $75K MRR (~$900K ARR) in about 1.5 years. It started as a single tweet announcing the open-source project and grew via building in public.",
+  "idea_origin": "Marc tweeted that he would build an open-source alternative to DocSend; the tweet went viral (~40K views in a couple hours) with many people wanting it, so he built the MVP over a weekend.",
+  "what_it_does": "A document analytics and sharing platform — turn a document into a link you can share, password-protect, and watermark, then get detailed analytics (who viewed, how long on each slide). An open-source alternative to DocSend and data-room providers.",
+  "customer_acquisition": {
+    "cold_start": "Marc posted a tweet saying he'd build an open-source alternative to DocSend, which got ~40,000 views in a couple hours with lots of people asking for it. He built the first usable MVP over the weekend and posted a launch tweet Monday that got ~100,000 views; first customers came soon after, proactively asking to pay for a hosted version.",
+    "primary_channel": "Building in public / open source on Twitter & LinkedIn",
+    "channels": [
+      {
+        "channel": "Twitter / building in public",
+        "what_they_did": "Announced the open-source project via a tweet (40K views), built the MVP over a weekend, posted a launch tweet (100K views). Continuously shared small progress and shipped features publicly on Twitter and LinkedIn, even when incomplete.",
+        "why_it_worked": "Building in public is natural for open source — nothing to hide, no downside to sharing progress; a community forms and converts to paying hosted customers.",
+        "results": "First tweet ~40K views; launch tweet ~100K views; first customers came soon after asking to pay.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Open source community / GitHub",
+        "what_they_did": "Made the core product open source and self-hostable so any developer could view, contribute, or self-host; community contributes features, finds and fixes issues, and many convert to the hosted paid version. Participated in the month-long Hacktoberfest open-source hackathon.",
+        "why_it_worked": "Zero barrier to entry and community-driven R&D velocity; developers contribute to advance their careers; trust from auditable code; non-technical users convert to hosted to avoid self-hosting overhead.",
+        "results": "60 contributors, 7,000 GitHub stars, ~30,000 users (many free), thousands of paying customers, 800,000 document views.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Marc had enough of a Twitter following that his initial tweet quickly hit ~40K views; leveraged that to launch.",
+    "content_strategy": "Build in public — continuously share progress and ship features publicly on Twitter and LinkedIn even when incomplete.",
+    "paid_vs_organic": "Organic via building in public and open source; ~15% of spend on marketing/growth experiments.",
+    "referral_virality": "Open-source nature creates a self-sustaining community/contributor flywheel; 800K shared document views expose the product widely.",
+    "timeline": "Tweet → weekend MVP → Monday launch; 20K MRR in first year; 75K MRR by middle of the second year (~1.5 years to near $900K ARR).",
+    "what_failed": null,
+    "lessons": "Open source is highly defensible, scalable, community-driven, and high-trust. To win as an open-source alternative you must reach feature parity then out-ship the incumbent and convert excitement into paying customers/users. Build in public from the start; just jump in and be part of the community."
+  },
+  "growth_tactics": "Open-source/build-in-public flywheel; out-shipping slow incumbents to reach and exceed feature parity; community contributions; Hacktoberfest participation.",
+  "challenges": "Reaching feature parity with established incumbents (DocSend has 10+ years); converting free/self-host users into paying customers; one founder learning to code.",
+  "outcome": "$75,000 MRR (~$900K ARR), approaching first $1M; ~30,000 users, thousands of paying customers, 60 contributors, 7,000 stars, 800,000 document views in ~1.5 years.",
+  "key_lessons": "Open source can be a genius, defensible business model. Look for big complex incumbents to build simpler open-source/niche alternatives to. Build in public — no downside. Reach feature parity then out-ship incumbents and become the clear successor, converting excitement into revenue.",
+  "notable_quotes": [
+    "Papermark started as a tweet.",
+    "I pushed out a tweet and I basically said like I'm going to build an open source alternative to Docsend and it went just like crazy.",
+    "You need to reach at least feature parody with the existing tools in the market and then you need to out ship them."
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2025-08-16",
+  "business_model_detail": "open-core (subscription + self-host + enterprise license)"
+}

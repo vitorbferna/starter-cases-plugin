@@ -1,0 +1,118 @@
+{
+  "id": "RPM4ImzcIFc",
+  "title": "How I Built It: $17K/Month Open Source SaaS",
+  "url": "https://www.youtube.com/watch?v=RPM4ImzcIFc",
+  "business_name": "Postiz",
+  "founder_names": [
+    "Nevo"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Social media management / Marketing tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$17,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Developer for many years; worked at an open-source notifications infrastructure company (Novu), then did open-source consulting",
+  "tools_used": [
+    "Next.js",
+    "Railway",
+    "Vercel",
+    "Semrush",
+    "Ahrefs",
+    "Resend",
+    "Cloudflare R2",
+    "Dub.co",
+    "Plausible",
+    "OpenAI",
+    "Kie",
+    "FAL",
+    "Transloadit (translated)",
+    "Outranking (Outrrench)",
+    "Cursor",
+    "WebStorm",
+    "Beehiiv",
+    "Discord",
+    "GitHub Copilot",
+    "Sentry",
+    "GitHub Actions"
+  ],
+  "summary": "Nevo built Postiz, the biggest open-source social media scheduling tool, supporting posting to 25 platforms with AI help, making $17,000 MRR with ~80% margins. Open source is the core growth engine - it gives free distribution to millions of developers who build brand, word of mouth, SEO, and contributions. He shares a detailed weekly open-source launch playbook (GitHub as landing page, HackerNews, Reddit r/selfhosted, Lemmy, Dev.to/Medium/Hackernoon) to hit GitHub trending.",
+  "idea_origin": "After working at an open-source notifications company (growing it 0 to 32,000 GitHub stars) and a year of niche open-source consulting that burned him out, he wanted to return to building products - and built everything, including Postiz, as open source.",
+  "what_it_does": "Postiz is an open-source social media scheduling tool that lets you schedule posts to 25 social platforms with AI assistance (AI text, images, video), a calendar view, per-platform content editing, and a public API for automation (e.g. via n8n); fully self-hostable with the same features as the cloud version.",
+  "customer_acquisition": {
+    "cold_start": "Used open source as the entry point - making the GitHub repo a strong 'landing page,' positioning Postiz as an open-source alternative to existing tools, and driving developers to discover and self-host it, which built brand and word of mouth that converted into paying SaaS/enterprise customers.",
+    "primary_channel": "Open source distribution via GitHub trending, driven by a multi-channel weekly launch playbook",
+    "channels": [
+      {
+        "channel": "Open Source / GitHub",
+        "what_they_did": "Treat the GitHub repo as the main marketing landing page (better than the website): clearly explain what it is, position as 'open-source alternative to X' for fast context, add a license (MIT, Apache 2, or AGPL3), create GitHub issues for features so contributors can self-assign, open a Discord server, and provide great docs plus a Docker image so deployment is easy (or developers churn).",
+        "why_it_worked": "Open source introduces the project to millions of developers, providing free distribution, brand building, word of mouth, user-generated content, contributions/feedback, SEO from blog posts and high-authority directory listings, credibility (active commits visible), and enterprise self-hosting/support revenue. Competitors who copy it are always a step behind the original brand and tend to abandon their forks.",
+        "results": "Built Postiz to $17K MRR; previously grew a different open-source project from 0 to 32,000 GitHub stars. App has been downloaded 5 million times.",
+        "cost": "free (time investment)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "HackerNews",
+        "what_they_did": "Register ~2 weeks beforehand; create a 'Show HN' post linking to the GitHub repo (not the main website).",
+        "why_it_worked": "HackerNews loves open-source projects, so an open-source 'Show HN' has a high chance of hitting the main feed.",
+        "results": "Can expect almost ~10,000 views when it hits the main feed.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reddit",
+        "what_they_did": "Build up karma beforehand, then post on r/selfhosted (where self-promotion of open-source projects is welcomed), reposting each new version with the feature list; ask for a star, be humble, use 'I' not 'we', and post monthly. Crosspost to r/webdev, r/programming, and for AI projects r/localllama, r/AI_agents, r/langchain.",
+        "why_it_worked": "Open-source projects on r/selfhosted are welcomed (not filtered/banned as self-promo), and the community wants to see each new version.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Lemmy",
+        "what_they_did": "Post open-source content on Lemmy, a self-hosted Reddit alternative.",
+        "why_it_worked": "Lemmy is great specifically for open-source marketing.",
+        "results": "Every post gets at least 100 upvotes.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Content (Dev.to / Medium / Hackernoon)",
+        "what_they_did": "Write articles about how you built something in your open source or that you just launched, plus listicles ('top 10 open source projects to check in 2026'); invest in title and cover image for the Google Discover feed.",
+        "why_it_worked": "These provide SEO plus direct traffic; the Google Discover feed is the main traffic source for his articles, and stars/trending follow.",
+        "results": "Tons of traffic from Google Discover feed.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Owned channels (X / LinkedIn / newsletter)",
+        "what_they_did": "Drive any X, LinkedIn, and newsletter audience to the GitHub repo, doing all launch steps in the same week to hit GitHub trending.",
+        "why_it_worked": "Concentrating all traffic in one week pushes the repo into the GitHub trending feed, compounding star growth, Discord joins, issues, PRs, and forks.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leveraged prior open-source reputation/expertise (from growing a project to 32K stars and consulting) rather than a large personal social following.",
+    "content_strategy": "Constant content: one SEO article per day (via Outranking), articles/listicles on Dev.to/Medium/Hackernoon optimized for Google Discover, and repeated open-source launch posts; user-generated content and third-party blog posts/reviews from the open-source community.",
+    "paid_vs_organic": "Entirely organic via open-source community channels and SEO; no paid ads mentioned.",
+    "referral_virality": "Open source creates word-of-mouth and user-generated content (developers post about/sell Postiz daily) plus contributions; an affiliate program runs via Dub.co.",
+    "timeline": "Since August 2025, 3,830 trials with a 21% trial-to-conversion rate; currently 472 subscribers at $17K MRR.",
+    "what_failed": "Competitors copying and self-hosting Postiz as separate solutions consistently abandon their forks because they lack the brand - so copying is not a real threat.",
+    "lessons": "Go open source to get free distribution and brand in a flooded market; make the GitHub repo your landing page; provide easy Docker deployment and great docs or developers churn; run the full launch playbook in one week to hit GitHub trending; the real money is in self-hosting enterprise support."
+  },
+  "growth_tactics": "Weekly open-source launch playbook to repeatedly hit GitHub trending; daily SEO articles; high-authority directory listings; Discord community; enterprise self-hosting/support as the high-value revenue path. Trying to reduce a high 19% churn.",
+  "challenges": "High churn (~19%, working to reduce it); initial stress over competitors copying the open-source product (which proved unfounded).",
+  "outcome": "$17,000 MRR, 472 subscribers, ~80% margins; 21% trial-to-conversion; downloaded 5 million times.",
+  "key_lessons": "Differentiate via open source rather than reinventing the wheel; distribution and brand beat code in an AI era. Spend half your time learning (books like Traction, Alex Hormozi's $100M offers/leads, Russell Brunson) and half building; consider B2B over B2C if your distribution is weak.",
+  "notable_quotes": [
+    "Open source is a way to introduce your project to millions of developers.",
+    "Today the only thing that is winning usually is brand.",
+    "Developers will not pay you but here is what they will do for you. They will help to build your brand."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2026-01-28",
+  "business_model_detail": "subscription SaaS (standard, team, pro, ultimate tiers) plus open-source self-hosting and enterprise support"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "9sJ2R0rM3CA",
+  "title": "I Make $150K/Month From 20 Tiny Apps",
+  "url": "https://www.youtube.com/watch?v=9sJ2R0rM3CA",
+  "business_name": "Barn2",
+  "founder_names": [
+    "Katie Keith"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "WordPress / WooCommerce plugins",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$150,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Marketer; runs a remote development team (not primarily a developer herself)",
+  "tools_used": [
+    "ClickUp",
+    "GitHub",
+    "Zapier",
+    "WordPress",
+    "Easy Digital Downloads"
+  ],
+  "summary": "Katie Keith built Barn2, a remote team that created 20 apps (19 WordPress plugins + 1 Shopify app) turning over $1.8 million/year (~$150K/month average). Most customers come from organic search, driven by helpful unique content; growth is amplified by cross-promotion and bundles across closely related plugins. Over the lifetime they've sold $9.8M of plugins across 90,000+ sites.",
+  "idea_origin": "The first plugin idea came from the WooCommerce Ideas Forum where they picked a heavily-voted idea (WooCommerce Protected Categories). Later ideas came organically from client projects and customer feature requests.",
+  "what_it_does": "Sells WordPress/WooCommerce plugins that add specific functionality (e.g., Document Library Pro, Post Table Pro, product tables, protected categories) plus a new Shopify app.",
+  "customer_acquisition": {
+    "cold_start": "For their first plugin (WooCommerce Protected Categories), it was the only plugin doing that. As a marketer she published blog posts and tutorials on how to password-protect categories; because it was unique they got to the top of Google straight away and got first sales within a few days.",
+    "primary_channel": "Organic search (SEO content)",
+    "channels": [
+      {
+        "channel": "SEO / content marketing",
+        "what_they_did": "Found a gap in the market via a forum, built a unique plugin, then published genuinely helpful unique blog posts and tutorials about the use cases (e.g., how to password protect categories in WooCommerce) to rank on Google.",
+        "why_it_worked": "Being unique with no competition got them to the top of Google straight away; consistently producing helpful unique content across many use cases.",
+        "results": "First sales within a few days; most customers have always come from organic search; 90,000+ sites use their premium plugins",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cross-promotion / bundles to existing customers",
+        "what_they_did": "Offers plugin bundles; for each product picks a closely related plugin to upsell; sends an email 3 days after purchase offering 50% off the next plugin; runs Black Friday email campaigns segmented for potential vs existing customers; uses banners on settings pages reminding customers of complementary products.",
+        "why_it_worked": "Closely related products to the same customer plus segmentation maximizes likelihood of repeat purchase.",
+        "results": "Multiple sales from the same customer; lifetime deals are ~15% of revenue",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leverages existing customer base of one plugin to cross-sell closely related plugins via email, bundles, and on-site banners.",
+    "content_strategy": "Genuinely helpful, unique blog posts and tutorials about a wide range of use cases relating to the plugins, to rank in organic search.",
+    "paid_vs_organic": "Predominantly organic search; no paid acquisition emphasized.",
+    "referral_virality": null,
+    "timeline": "Business started ~10 years ago; first plugin got first sales within a few days of publishing content.",
+    "what_failed": "Building random apps for different customers (the wrong way) vs the right way of building closely related products for the same customer.",
+    "lessons": "Get a product out there and listen to users' feature requests for new ideas. Prioritize ideas with overlapping markets for cross-promotion. Launch products one at a time and give each marketing attention; don't spread too thin."
+  },
+  "growth_tactics": "Portfolio of closely related plugins enabling cross-promotion (bundles, post-purchase discount emails, segmented Black Friday campaigns, settings-page banners); SEO content for each use case; build one product at a time.",
+  "challenges": "Finding unique ideas is harder 10 years later; running many products historically meant risk of many bugs (mitigated now by AI lowering build cost).",
+  "outcome": "$1.8M/year (~$150K/month average), 17,000 active subscriptions, $9.8M lifetime plugin sales, 90,000+ sites using premium plugins; additional revenue from affiliates and dev services.",
+  "key_lessons": "Build in an area you know; start a long list of ideas, validate, pick a handful with overlapping markets; build the highest-potential one first as your only product, then add products with advanced cross-promotion. Just do it and launch.",
+  "notable_quotes": [
+    "Most of our customers have always come from organic search.",
+    "because it was unique, we got to the top of Google straight away, and we got our first sales within a few days",
+    "after 3 days following the purchase, we send an email offering them 50% off their next plugin"
+  ],
+  "domain": "Developer Tools",
+  "published": "2026-02-08",
+  "business_model_detail": "subscription and lifetime deals (plugin licensing: annual subscription or lifetime, plans for 1/5/20 sites)"
+}

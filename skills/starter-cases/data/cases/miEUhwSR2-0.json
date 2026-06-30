@@ -1,0 +1,95 @@
+{
+  "id": "miEUhwSR2-0",
+  "title": "My AI App Makes $100K/Month",
+  "url": "https://www.youtube.com/watch?v=miEUhwSR2-0",
+  "business_name": "Neural Frames",
+  "founder_names": [
+    "Nico"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI music video generation / Creative tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$100,000",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "team",
+  "technical_background": "Former physicist (PhD), worked at a deep tech startup in computer vision + physics; first full-stack project ever was Neural Frames",
+  "tools_used": [
+    "Cursor",
+    "Python",
+    "Next.js",
+    "RunPod",
+    "fal",
+    "PostHog",
+    "Slack",
+    "Linear",
+    "Notion",
+    "Ahrefs",
+    "Intercom",
+    "Email Octopus",
+    "ChatGPT",
+    "Telegram bot"
+  ],
+  "summary": "Nico, a former physicist, left academia to build Neural Frames, an AI music video generator for musicians. Starting solo in late 2022, he grew it to a team of five doing $100,000/month, ~1,500 customers, and ~100,000 monthly active users.",
+  "idea_origin": "Nico combined two of his interests — computer vision (from his deep tech career) and music (he's a musician) — which met in the field of AI animation for music videos. He also uses SEO keyword research (Ahrefs) to spot ideas with search volume and low difficulty.",
+  "what_it_does": "An AI music video generator. Musicians (hobby, indie, professional, and AI-music creators) use it to produce the visual content they need for their songs.",
+  "customer_acquisition": {
+    "cold_start": "Posted on Hacker News about a week after going live; the rough, non-commercial look resonated with the nerdy HN crowd and reached top 6 on a Sunday, blowing up his phone (350 people on the site in 30 minutes) — first internet money, backlinks, and initial customers.",
+    "primary_channel": "SEO (dedicated landing pages and free tools)",
+    "channels": [
+      {
+        "channel": "Hacker News (Show HN / community launch)",
+        "what_they_did": "Posted on Hacker News ~a week after launching; the terrible-looking, non-commercial product resonated with the technical crowd and hit top 6 on a Sunday.",
+        "why_it_worked": "HN crowd is nerdy and the rough, indie look felt authentic rather than commercial.",
+        "results": "Top 6 on a Sunday; 350 people on the site in 30 minutes; first internet money, lots of backlinks.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "Used SEO early on with dedicated landing pages and free tools that still rank well on Google; uses Ahrefs to find keywords with volume and low difficulty.",
+        "why_it_worked": "Dedicated landing pages and free tools rank and convert on Google; backlinks from the HN launch helped.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Personal brand / indie-hacker positioning",
+        "what_they_did": "Played the indie/solopreneur card aggressively — footer said 'no VC money, just a tiny company in love with text-to-video,' his photo everywhere, recorded the YouTube tutorials himself.",
+        "why_it_worked": "People buy from people, not companies; the personal connection built a flywheel of word of mouth and recognition.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Outreach / partnerships",
+        "what_they_did": "Kept reaching out to AI people and improving the product over time.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "time investment",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "Built a personal brand around being a solo indie hacker, used heavily on the site (photo, footer copy, YouTube tutorials).",
+    "content_strategy": "Recorded YouTube tutorials personally; dedicated SEO landing pages and free tools.",
+    "paid_vs_organic": "Primarily organic (HN, SEO, personal brand); no mention of paid ads.",
+    "referral_virality": null,
+    "timeline": "Started building late 2022; first internet money from HN about a week after launch; solo for the first year; now a team of five at $100K/month.",
+    "what_failed": "Original positioning 'text to video for everyone' was too broad; niching down to musicians was a huge unlock.",
+    "lessons": "Niche down to one clear use case so the user instantly feels at home and tells friends. Use SEO keyword research (volume + low difficulty) to validate ideas. People buy from people — lean into a personal brand."
+  },
+  "growth_tactics": "Niching down to musicians; SEO landing pages and free tools; personal brand flywheel; continual product improvement.",
+  "challenges": "First full-stack project; GPUs/infra costs (~$45K/month for GPUs and text-video APIs, almost half of revenue); broad positioning early on.",
+  "outcome": "$100,000/month, ~1,500 customers, ~100,000 MAU, 1.5 million videos generated; team of five; thin profit due to high GPU costs.",
+  "key_lessons": "Niching down is a huge unlock. Bootstrapped companies are freer than VC-backed ones — you can target smaller markets. Focus on solving a problem; people pay for problems solved, not the tech.",
+  "notable_quotes": [
+    "Niching down was a huge unlock for us actually.",
+    "I think people buy from people and not from companies.",
+    "Somebody pays for a problem solved. They don't pay for the tech around it."
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2025-07-30",
+  "business_model_detail": "subscription"
+}

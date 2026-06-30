@@ -1,0 +1,104 @@
+{
+  "id": "67zh8_yiPh4",
+  "title": "I Built 3 SaaS Apps to $200K MRR: Here's My Exact Playbook",
+  "url": "https://www.youtube.com/watch?v=67zh8_yiPh4",
+  "business_name": "Curator.io, Thrill.co, Juno.co, Fluke.co, Smile.co (holding company)",
+  "founder_names": [
+    "Mike"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Productivity / B2B SaaS tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$200,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "technical; Mike is a former Flash developer who ran a digital advertising agency; builds with 4 co-founders (front-end dev, back-end dev, designer, plus generalist)",
+  "tools_used": [
+    "PHP",
+    "Laravel",
+    "Vue",
+    "React",
+    "Willow Voice",
+    "Granola",
+    "Slack",
+    "Framer",
+    "Vyo",
+    "Figma",
+    "AppSumo",
+    "Reddit",
+    "Quora",
+    "Trustpilot",
+    "G2"
+  ],
+  "summary": "Mike, a founder from Australia, runs a bootstrapped holding company with three (soon five) B2B SaaS apps doing a combined $200K/month MRR. Every app follows the same repeatable 10-step 'can't-fail' playbook built around copying proven ideas, lifetime deals, content, and AppSumo. Each app is built by four equal co-founders to minimize founder fallout.",
+  "idea_origin": "Pick ideas that have already been done before so demand is proven; find products doing well despite bad UX and build a better-designed version.",
+  "what_it_does": "Five SaaS products: Curator.io (social media aggregator for websites/events), Thrill.co (customer feedback / roadmap / changelog tool), Juno.co (digital signage for cafes/gyms/schools/shops), Fluke.co (no-code onboarding tours/tooltips/pop-ups for SaaS), and Smile.co (group e-cards for B2B, launching soon).",
+  "customer_acquisition": {
+    "cold_start": "Launch a private lifetime deal (LTD): give away the product for a single one-time payment (e.g. $59-$100) and do as much work as possible to sell it in Reddit groups, private Facebook groups, and X where the customers live. For Thrill, the private LTD raised about $30K.",
+    "primary_channel": "Lifetime deals (private LTDs + AppSumo marketplace)",
+    "channels": [
+      {
+        "channel": "Private lifetime deals (LTD groups, Reddit, Facebook, X)",
+        "what_they_did": "Sell a private lifetime deal early by working LTD groups, private Facebook groups, Reddit groups, and X to find where customers live; later run a final 'last ever' private LTD with raised prices to a mailing list to create scarcity.",
+        "why_it_worked": "Charging (never free) means people actually use it and give feedback; LTD buyers become early ambassadors who want you to succeed; scarcity of a closing deal drives purchases.",
+        "results": "Thrill's private LTD raised ~$30K; goal is to close LTD with ~$100K in pocket",
+        "cost": "free (time investment in communities)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "AppSumo (marketplace + select offering)",
+        "what_they_did": "Launch on AppSumo — either the marketplace (lower fee) or working with their sales team on the 'select' offering — to reach AppSumo's huge database via their email blasts.",
+        "why_it_worked": "AppSumo has huge reach and a large database they mail to, driving many users and capital.",
+        "results": "Aim to close LTD with ~$100K total to fund 1-2 years of content",
+        "cost": "paid (marketplace/select fees)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO / Content marketing",
+        "what_they_did": "Start writing content as early as possible: landing pages, blog posts, competitor pages, and 'alternative to' pages, funded by LTD money, so Google and ChatGPT index it and send traffic over time.",
+        "why_it_worked": "The longer content is up, the more it gets indexed by Google and surfaced by ChatGPT, compounding organic traffic.",
+        "results": null,
+        "cost": "paid (uses LTD capital to fund content) / time",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reviews (Trustpilot, G2)",
+        "what_they_did": "Get current LTD customers to write honest reviews on Trustpilot, G2, etc.",
+        "why_it_worked": "Boosts domain ranking and provides social proof; the LTD community is willing because they're early ambassadors who want you to succeed.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reddit (and formerly Quora) Q&A",
+        "what_they_did": "Scan Reddit for people asking about competitors, find subreddits where customers hang out, and answer honestly/authentically (previously did this on Quora).",
+        "why_it_worked": "Authentic answers to people actively seeking a competitor's solution capture intent-driven users.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Write content as early as possible — landing pages, blog posts, competitor and 'alternative to' pages — to build long-term SEO and AI-search indexing, funded with LTD revenue.",
+    "paid_vs_organic": "Heavily organic/community-driven (LTDs, content, Reddit); they deliberately don't reinvest much into advertising to keep profits flowing to founders.",
+    "referral_virality": "LTD buyers act as early ambassadors who leave reviews and spread the word.",
+    "timeline": null,
+    "what_failed": null,
+    "lessons": "Never give away accounts for free — if people pay, they use it and give feedback. Charge from day one, sell LTDs to fund content, then transition to MRR before the LTD capital runs out."
+  },
+  "growth_tactics": "A 10-step repeatable playbook: (1) pick a proven idea, (2) define a good-enough MVP, (3) offer a lifetime deal, (4) never give it away free, (5) sell a private LTD in communities, (6) start writing content early, (7) launch on AppSumo, (8) do one last private LTD with scarcity, (9) collect reviews on Trustpilot/G2 and answer on Reddit, (10) transition to MRR before capital runs out.",
+  "challenges": "Avoiding founder fallout (solved with 4 equal co-founders); avoiding platform/API risk (refuses to build AI-dependent businesses); transitioning from LTD cash to recurring MRR before money runs out.",
+  "outcome": "Three SaaS apps doing a combined $200K/month MRR, fully bootstrapped, with two more apps in the pipeline; goal of $1M MRR in five years with the smallest team possible and no outside capital.",
+  "key_lessons": "Minimize risk by copying proven ideas and prioritizing design; build with people you enjoy working with; chase boring businesses over shiny AI ideas; avoid platform/API risk you don't control; create something you love building, not just what customers want.",
+  "notable_quotes": [
+    "I like to build ideas that can't fail.",
+    "pick an idea that's been done before. New ideas are risky. New ideas need validation. If you pick an idea that's been done before, you know that people want it.",
+    "We will never go after an AI-focused business. Too many times you have an idea that relies on something, an API that you do not control"
+  ],
+  "domain": "Productivity",
+  "published": "2025-11-02",
+  "business_model_detail": "subscription (plus lifetime deals / LTDs early on)"
+}

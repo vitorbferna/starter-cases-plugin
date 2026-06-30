@@ -1,0 +1,84 @@
+{
+  "id": "KcCnqLBhvXY",
+  "title": "The $10M AI SaaS Playbook",
+  "url": "https://www.youtube.com/watch?v=KcCnqLBhvXY",
+  "business_name": "Jenny AI",
+  "founder_names": [
+    "David Park"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "EdTech / AI Writing",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$10,000,000",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": null,
+  "tools_used": [
+    "TikTok",
+    "Instagram",
+    "YouTube Shorts"
+  ],
+  "summary": "David Park grew Jenny AI, a collection of EdTech AI writing/research tools, to over $10M/year and 5M+ users in two years, mostly via a low-budget short-form video and influencer playbook. The playbook is a three-step process — gather ingredients (research users/influencers), explore (test influencers, hooks, accounts, formats), and squeeze (turn winners into reposted series across many accounts and languages).",
+  "idea_origin": null,
+  "what_it_does": "Jenny AI is a collection of EdTech tools that help researchers research, write, and everything in between with an AI assistant.",
+  "customer_acquisition": {
+    "cold_start": null,
+    "primary_channel": "Short-form video via influencer marketing and in-house UGC (TikTok, Instagram Reels, YouTube Shorts)",
+    "channels": [
+      {
+        "channel": "Influencer marketing",
+        "what_they_did": "Research which influencers your ideal users follow (even ask users for their Instagram handles), then use Instagram/TikTok 'suggest similar accounts' and hashtags to build a list of hot leads. Reach out via both email AND DMs (DMs have a higher response rate; influencers aren't business people who check email daily), be a genuine fan, keep messages concise and tailored, follow up after a few days. Vet influencers on their ceiling (do they have 1-2 videos with millions of views) not their floor, and check whether their sponsored videos flop. Structure deals to align incentives: avoid paying fully upfront, tie part of payment to conversions (coupon codes/UTM links) or view/click bonuses, buy in bundles (e.g., 3 videos for $1,200 instead of $500 each), and add cross-posting (also post on TikTok/YouTube for ~30% more). Don't pay based on follower count — only 'will their audience convert?'",
+        "why_it_worked": "Algorithm-sourced influencers are organically served to people; incentive-aligned, bundled deals lower cost per video and build relationships; extra effort/creativity means less competition and more impressed influencers.",
+        "results": "Part of the playbook that drove $0 to $10M/year and 5M+ users; series have done hundreds of millions of views",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "In-house UGC creators",
+        "what_they_did": "Hire UGC creators to post ~20-30 videos/month on branded or no-follower accounts using a provided playbook (one video/day, ~20-30 min each). Pay a base (~$2,000/month, creators usually end up making ~$3,000 with incentives; influencer-turned-UGC creators $3,000-$5,000/month) plus incentives (coupon redemptions, % of LTV, or view bonuses). Always include incentives so creators don't phone it in.",
+        "why_it_worked": "Stable, high-volume output means it's fine if most videos flop as long as a few hit; incentives keep quality up.",
+        "results": "Enabled high-volume posting; part of the $10M growth",
+        "cost": "paid (~$2,000-$5,000/month per creator)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Viral series + multi-account strategy",
+        "what_they_did": "Once a video goes viral, turn it into a series — repost the same video with subtle variations multiple times a week. Then run it across multiple accounts (e.g., Jenny AI USA, Germany, Australia) and translate it with creators in different languages (e.g., a fully Mandarin account). Rewrite the hook text natively per platform and avoid watermarks. Prolong fading winners by paying meme/aggregate pages ($50-$100) to repost. Example: a 'point of view: an essay due' series posted ~2x/week for ~half a year.",
+        "why_it_worked": "People are creatures of habit and like seeing the same thing; series remove the need to restart the testing loop; multiple accounts hit different pockets/communities; accounts with tens of followers can outperform the 55K main account.",
+        "results": "The 'essay due' series did hundreds of millions of views, tens of thousands of paid users, and probably over $500,000; at peak 5 accounts across 3 platforms = 15 videos/day; a 48-follower account sometimes beat the 55K main account",
+        "cost": "paid / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Transition winning organic content types into paid ads as part of the 'squeeze the value' step.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Created a dedicated Instagram account to have the algorithm continuously surface new influencers to sponsor or hire; built and owned many branded accounts.",
+    "content_strategy": "Three-step process: (1) ingredients — deeply research users and the influencers they follow; (2) explore — test influencers, hooks, accounts, editing styles, lighting, formats; (3) squeeze — turn winners into reposted series across multiple accounts, languages, and paid ads. Post at least one video daily, rewrite hooks natively per platform, track everything in a spreadsheet.",
+    "paid_vs_organic": "Heavily organic short-form at scale (influencers and in-house UGC), with winning content transitioned to paid ads.",
+    "referral_virality": null,
+    "timeline": "Vast majority of growth in the last two years; the 'essay due' series ran ~2x/week for ~half a year",
+    "what_failed": "Sponsored influencer videos sometimes flop or do worse than the influencer's average; some content formats drive views but no conversions; accounts can get stuck in '100-300 view hell.'",
+    "lessons": "Focus only on distribution (one of three pillars: distribution, conversion, retention). True virality is infecting the people who love your product, not raw views. Influencer marketing rewards extra effort and creativity; expect rejection and 50%+ non-responses; align incentives; you only need one great influencer to make up for 10 losses; milk every winning video into series across accounts and languages."
+  },
+  "growth_tactics": "A systematic short-form distribution machine: research-driven influencer sourcing, incentive-aligned bundled deals, in-house UGC at volume, and turning viral videos into reposted multi-account, multi-language series, then scaling winners into paid ads.",
+  "challenges": "Accounts stuck in '100-300 view hell'; influencer rejection and flopped sponsored posts; the tedium of restarting the viral-finding cycle.",
+  "outcome": "Jenny AI does over $10M/year, is profitable, and has 5M+ users, with the vast majority of growth in the last two years from this short-form playbook.",
+  "key_lessons": "Distribution is the lever to focus on; put in extra effort and creativity influencer outreach (most founders don't); align incentives; expect early failures that compound into skill; one viral series milked across accounts and languages can do hundreds of millions of views.",
+  "notable_quotes": [
+    "he built an AI app to $10 million a year in 2 years how lowbudget videos on Tik Tok and Instagram",
+    "you could go from Z to 1 million with just one viral series",
+    "the account with 48 followers will get more views than our main account with 55k followers even when posting identical videos"
+  ],
+  "domain": "Education",
+  "published": "2025-03-18",
+  "business_model_detail": "subscription (free trial then paid)"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "E_sPvPHwpuk",
+  "title": "How I Built A $1M Business in 117 Days",
+  "url": "https://www.youtube.com/watch?v=E_sPvPHwpuk",
+  "business_name": "Chatbase",
+  "founder_names": [
+    "Yasser"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI / Customer support (chatbots)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$6.8M",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "Technical founder; did internships at FANG companies; launched as a solopreneur in his final year of university",
+  "tools_used": [
+    "Vercel",
+    "Vercel AI SDK",
+    "Supabase",
+    "OpenAI",
+    "Anthropic",
+    "Cohere",
+    "Google Gemini",
+    "Grok",
+    "Stripe",
+    "Dub (affiliates)",
+    "Mintlify (docs)",
+    "LangChain",
+    "Pinecone"
+  ],
+  "summary": "Yasser built Chatbase, a tool to create a ChatGPT-style assistant trained on your own data (e.g. upload a PDF and chat with it), launching to just 16 Twitter followers as a solo founder. A viral launch tweet and a relentless build-in-public plus creative-launch strategy took it from 0 to $1M ARR in 117 days, now at $6.8M ARR with 10,000+ paying customers. He emphasizes product-led growth and shipping a strong single-feature MVP.",
+  "idea_origin": "He followed the bootstrapping/indie-hacker movement on X (Peter Levels, Danny Postma) and saw demos of building a 'ChatGPT for your data' during the AI wave, but no one was building a product around it. He didn't validate; he just figured 'if I don't do this someone else will.'",
+  "what_it_does": "Chatbase lets you build an AI chatbot trained on your own data; the simple core use case is uploading a PDF and talking with it. Users can choose between multiple AI models via a dropdown.",
+  "customer_acquisition": {
+    "cold_start": "Launched Chatbase to his 16 Twitter followers via what was only his third tweet ever. The tweet went viral and produced the first sales (two or three sales every day), which convinced him to drop out of university.",
+    "primary_channel": "Build-in-public on X (Twitter) with repeated viral launches",
+    "channels": [
+      {
+        "channel": "X (Twitter) / build in public",
+        "what_they_did": "Posted a launch demo tweet (his 3rd ever) showing a familiar ChatGPT-style streaming chat interface, minimizing seconds to the 'aha moment' (a simple demo showing capability in the first ~20 seconds) and mentioning the AI tools used (LangChain, Pinecone). Then framed every new feature release as a brand-new 'launch' written to make sense to people who don't know him or Chatbase. Build-in-public daily: share what you're doing, show your face, post videos, tell a personal story, have controversial takes.",
+        "why_it_worked": "The familiar streaming interface and fast aha moment made the demo instantly compelling. Mentioning new AI tools triggered those tool companies (with no customers yet) to amplify/promote the tweet to showcase real builders, creating a viral loop. Reframing each launch captured new audiences each time.",
+        "results": "Launch tweet went viral; two to three sales per day early on; most initial traction came from that loop. 0 to $1M ARR in 117 days.",
+        "cost": "free (time investment)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Communities (Reddit / niche)",
+        "what_they_did": "Went into subreddits of books and built a free ChatGPT for each book; did the same for influencers (Paul Graham, Naval). He lost money doing this purely to get his domain opened by many people for domain authority and to expose the landing page where people could pay.",
+        "why_it_worked": "Got the domain in front of large relevant audiences for free/cheap, building authority and funneling some clicks to the paid landing page.",
+        "results": null,
+        "cost": "paid (he was losing money on the free chatbots)",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Paid ads / sponsored posts",
+        "what_they_did": "On days he wasn't launching a feature, he ran sponsored posts with big pages; e.g. one with a large LinkedIn page.",
+        "why_it_worked": "Well-structured sponsored posts on big pages get the product in front of large audiences.",
+        "results": "One LinkedIn sponsored post day did $4,000.",
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience - he started with only 16 Twitter followers; he built the audience through build-in-public.",
+    "content_strategy": "Daily build-in-public on X: share progress, show face, post videos, personal story, controversial takes; reframe every feature as a fresh launch.",
+    "paid_vs_organic": "Mostly organic (viral tweets, build in public, free community chatbots) supplemented by paid sponsored posts; he prioritized creative ways to go viral without spending money.",
+    "referral_virality": "A viral loop where AI tool companies he mentioned amplified his launch tweet to their own audiences; affiliates handled via Dub.",
+    "timeline": "0 to $1M ARR in 117 days (under half a year); now $6.8M ARR with 10,000+ paying customers and ~600,000 registered users.",
+    "what_failed": "First two to three months of build-in-public typically get no views while you practice what works; one tweet won't do it.",
+    "lessons": "You don't need an audience to start (he had 16 followers). Find something you can't quite build yet where the only bottleneck is model intelligence, build it, and bet the next model will unlock it - giving you a year head start. Use product-led growth: simple landing page, Stripe button, one strong core feature, good UI, no bugs; balance launching fast vs launching garbage."
+  },
+  "growth_tactics": "Repeated reframed launches for each feature; free book/influencer chatbots for domain authority; sponsored posts; product-led growth with a Stripe self-serve funnel; riding AI news cycles (launched a tweet within 48 hours of the ChatGPT API launch which also went viral).",
+  "challenges": "Doubters calling it 'just a ChatGPT wrapper' got into his head; he wasn't thinking big or aggressive enough early on and was too reserved about what he was building.",
+  "outcome": "$6.8M ARR, growing fast, 10,000+ paying customers ($40-$500/mo) and ~600,000 registered users; no funding.",
+  "key_lessons": "Aim higher and move faster - don't be shy about what you're building; advice from others is mostly irrelevant because no one knows your situation, so trust your gut. Build ahead of model capability to gain a head start.",
+  "notable_quotes": [
+    "When I launched, I only had 16 followers.",
+    "Find the balance between launching fast and not launching garbage.",
+    "I wasn't thinking big enough in the beginning... why not shoot for the stars?"
+  ],
+  "domain": "AI Tools",
+  "published": "2025-07-02",
+  "business_model_detail": "subscription (product-led growth, $40-$500/month per customer)"
+}

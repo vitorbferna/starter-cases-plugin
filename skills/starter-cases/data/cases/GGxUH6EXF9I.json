@@ -1,0 +1,68 @@
+{
+  "id": "GGxUH6EXF9I",
+  "title": "The Underdog: From Dead Broke to $30,000,000",
+  "url": "https://www.youtube.com/watch?v=GGxUH6EXF9I",
+  "business_name": "Qalo",
+  "founder_names": [
+    "Casey Holiday",
+    "Ted"
+  ],
+  "product_type": "E-commerce",
+  "niche": "Wedding Rings / Accessories",
+  "business_model": "One-time / Product sales",
+  "revenue": {
+    "amount": "$30 million",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Non-technical; former restaurant bartender/waiter and aspiring actor",
+  "tools_used": [
+    "Shopify",
+    "Facebook"
+  ],
+  "summary": "Casey Holiday and his business partner Ted, two broke restaurant workers, built Qalo, a silicone wedding ring brand, from Casey's mom's living room to selling over $100 million worth of rings. They bootstrapped by emptying their savings on a first (defective) batch they hand-trimmed with eyebrow scissors, then got their breakthrough by gifting a ring to NFL QB Andy Dalton, who wore it on HBO's Hard Knocks. The company grew to $30M/year with ~100 employees at a 20% profit margin.",
+  "idea_origin": "Both Casey and Ted got married around the same time while working at a Beverly Hills restaurant and found that traditional metal wedding rings were a pain to wear during workouts, golf, and active life. They searched for a functional alternative, found none existed, and decided to make one.",
+  "what_it_does": "Qalo designs and sells silicone wedding rings — comfortable, functional rings people can wear during workouts, sports, and active/manual activities without removing or losing their traditional ring.",
+  "customer_acquisition": {
+    "cold_start": "After launching their Shopify site to silence (no visitors, no sales), they did influencer seeding before influencers were a thing: Casey Facebook-messaged the wife (Jordan) of NFL quarterback Andy Dalton — whom he knew from TCU — congratulating her on marriage and offering a ring as a wedding gift. Months later Andy wore the ring on HBO's Hard Knocks and explained its meaning on-air, which tripled or quadrupled sales the next day.",
+    "primary_channel": "Influencer/athlete seeding → earned media (Andy Dalton on Hard Knocks)",
+    "channels": [
+      {
+        "channel": "Influencer / athlete seeding (free product gifting)",
+        "what_they_did": "Identified 'people of influence' (pre-influencer era) they could send product to for exposure. Casey leveraged a personal connection — messaged Andy Dalton's wife on Facebook and gifted Andy a ring. Andy then wore it on HBO's Hard Knocks and, in an interview, articulated exactly Qalo's positioning (commitment + functionality for his job).",
+        "why_it_worked": "A credible athlete organically wearing and endorsing the ring on a major TV show validated the product to a huge audience; 'we could not have sent him a script that was a better way of articulating exactly what our positioning was.'",
+        "results": "Sales tripled or quadrupled (3-4x) the next day; orders went 'all the way to the end of the house'",
+        "cost": "free (gifted product)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Shopify website (initial launch)",
+        "what_they_did": "Built a Shopify store (agonizing over whether to buy a $99 theme) and hit publish. Expected customers to find it.",
+        "why_it_worked": "It didn't on its own — 'turns out people won't magically find the site you've built.'",
+        "results": "Near-zero traffic and sales at launch",
+        "cost": "paid (~$99 theme + Shopify)",
+        "verdict": "failed"
+      }
+    ],
+    "audience_leverage": "No pre-built audience. They leveraged a single personal relationship (Casey knew Andy Dalton's wife from TCU) to seed the product to an influential athlete.",
+    "content_strategy": null,
+    "paid_vs_organic": "Organic/earned — they had close to $0 for ads, so growth came from free product seeding and earned media, not paid advertising.",
+    "referral_virality": null,
+    "timeline": "Months of prep and a failed launch; the Andy Dalton/Hard Knocks moment was the inflection point that proved the concept; grew to $30M/year with ~100 employees over the following years.",
+    "what_failed": "Simply launching the website and expecting customers to find it — it got near-zero traffic and sales until they actively drove attention via seeding.",
+    "lessons": "Building it doesn't make customers come — you must actively get attention. A single moment of attention (like Andy Dalton) is just validation; what matters most is what you do between moments to manufacture the next one. Get the product to customers even if imperfect, then talk to as many customers as possible to improve it."
+  },
+  "growth_tactics": "First-mover advantage in the silicone ring category — move fast before better-funded competitors copy you. After the Hard Knocks spike, focus on engaging the attention and building a real company (hiring 2-3 people/month, building systems, culture, and customer knowledge).",
+  "challenges": "Both founders dead broke (Casey moved in with his mom, his wife slept in their car between restaurant shifts); emptied savings on a first batch of 50,000 rings that arrived defective/unsellable — they hand-trimmed them with eyebrow scissors while watching all six seasons of Lost; a silent launch with no traffic; the costlier mistakes that come with fast scaling.",
+  "outcome": "Qalo grew to ~$30M/year revenue, close to 100 employees, ~20% profit margin, and has sold over $100 million worth of silicone rings.",
+  "key_lessons": "Start from a painful problem you personally have, then build the product to solve it. Don't perfect the product before getting it to customers — even terrible first rings, hand-trimmed, were enough to start. People aren't thinking about you, so launch despite fear of judgment. You're being selfish by NOT solving a problem you know people have.",
+  "notable_quotes": [
+    "turns out people won't magically find the site you've built",
+    "we could not have sent him a script that was a better way of articulating exactly what our positioning was as a company",
+    "it's really freeing to realize that people actually aren't thinking about you at all"
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2024-03-03",
+  "business_model_detail": "one-time (direct-to-consumer product sales)"
+}

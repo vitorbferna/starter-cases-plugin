@@ -1,0 +1,82 @@
+{
+  "id": "CwHD6Fg-Mjs",
+  "title": "I vibe coded a $20K/month mobile app in 14 days",
+  "url": "https://www.youtube.com/watch?v=CwHD6Fg-Mjs",
+  "business_name": "Payout",
+  "founder_names": [
+    "Connor"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Finance / Legal (class action lawsuits)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$20,000",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "solo",
+  "technical_background": "Non-technical, no computer science background; self-taught via YouTube; builds 100% with AI (vibe coding)",
+  "tools_used": [
+    "Figma",
+    "Mixpanel",
+    "Claude Code",
+    "Next.js",
+    "TypeScript",
+    "Vercel",
+    "GitHub",
+    "Expo",
+    "RevenueCat"
+  ],
+  "summary": "Connor, a 23-year-old self-taught founder, built Payout, a class action lawsuit discovery app, in under two weeks using AI. He scaled it to $20,000/month and 12,000+ downloads in about 50 days, winning first place in the RevenueCat Shipaton hackathon (55,000+ entrants, $65,000 grand prize). His apps have collectively done over $1M in revenue.",
+  "idea_origin": "Connor builds apps that tap into core human desires (health, money, attractiveness). Payout plays into 'people want to make more money' — it helps people find and claim class action settlements they're owed.",
+  "what_it_does": "A class action lawsuit discovery app that lets users find lawsuits they're applicable for, fill out claim forms, prepare a PDF to mail in, and track applications via wallet and forms tabs.",
+  "customer_acquisition": {
+    "cold_start": "Launched as part of the RevenueCat Shipaton hackathon in early August. Used influencer/UGC campaigns from the start to get the app off the ground.",
+    "primary_channel": "Influencer / UGC campaigns leading into paid ads",
+    "channels": [
+      {
+        "channel": "Influencer partnerships / UGC",
+        "what_they_did": "Partnered with a content creator already in the app's niche to promote the app to their existing audience; created relatable, viral content about the app that comes off as natural and unprocessed. Once a video performed well, replicated that format with other creators.",
+        "why_it_worked": "People already trust the influencer, so they're more likely to act on the recommendation; native-feeling content converts better than ads.",
+        "results": "His partnered creator's videos drove 'like thousands of downloads.' App reached 12,000+ downloads and 300+ new subscriptions.",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (Facebook)",
+        "what_they_did": "Used the library of UGC content created by creators to run paid ads, knowing relative performance from how the content did organically. Goal is always to get the app to the point where paid ads can run, balancing entertaining video (cheaper distribution) with conversion-driving product messaging.",
+        "why_it_worked": "Facebook's algorithm rewards entertaining videos with cheaper distribution; reusing proven organic UGC reduces ad risk.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt / Hackathon (RevenueCat Shipaton)",
+        "what_they_did": "Launched the app into the RevenueCat Shipaton hackathon, a competition where people release new apps to the App Store; won first place for the Build and Grow award based on most growth over a two-month period.",
+        "why_it_worked": "The hackathon provided a built-in growth deadline and visibility plus prize money.",
+        "results": "Won first place; $65,000 grand prize; 55,000+ entrants in the competition.",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Relatable, viral, natural-feeling UGC videos created with niche creators; repeat formats that work across multiple creators.",
+    "paid_vs_organic": "Start with organic influencer/UGC content to find what works, then build a library of ads and graduate to paid ads as 'the most consistent way to drive revenue growth.'",
+    "referral_virality": null,
+    "timeline": "0 to $20,000/month in about 50 days; app built in under 2 weeks.",
+    "what_failed": "His first app, Hotspot Events (a social app), took 6-8 months and failed — he learned social apps are hard to scale solo, moved to utilities/tools.",
+    "lessons": "Create native, entertaining content with niche creators; repeat winning formats; build a UGC library to feed paid ads; the goal is always to reach profitable paid ads."
+  },
+  "growth_tactics": "Extensive, emotion-invoking onboarding designed to convert (90% of users only see the onboarding); paywall prioritizing the yearly option for highest LTV; building apps around core human desires (money).",
+  "challenges": "First app (social) took 6-8 months and failed; learned to focus on utilities/tools that scale solo.",
+  "outcome": "Payout at $20,000/month, 12,000+ downloads, 300+ subscriptions; won the Shipaton; apps total over $1M in revenue.",
+  "key_lessons": "Build something simple with a great onboarding — a simple app with 1-3 good features can make lots of money, and the onboarding pulls most of the weight. Validate via modifying existing app ideas or checking TikTok/Instagram comments for demand.",
+  "notable_quotes": [
+    "The apps that I build are designed to make money from day one.",
+    "My number one piece of advice would be to build something simple with a great onboarding. A simple app can make lots of money.",
+    "Realistically, 90% of users will probably only ever see your onboarding."
+  ],
+  "domain": "Finance",
+  "published": "2025-10-26",
+  "business_model_detail": "subscription (weekly and yearly)"
+}

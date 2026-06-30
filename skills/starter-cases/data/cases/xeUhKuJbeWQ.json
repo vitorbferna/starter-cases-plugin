@@ -1,0 +1,104 @@
+{
+  "id": "xeUhKuJbeWQ",
+  "title": "I Built 4 SaaS Apps to $100K MRR: Here's My Exact Playbook",
+  "url": "https://www.youtube.com/watch?v=xeUhKuJbeWQ",
+  "business_name": "Rabbit.ai, AlfRank (Alfronk), Super X, Post Sinker, Feather (and Outrank, mentioned)",
+  "founder_names": [
+    "Tibo",
+    "Thibault"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Marketing / Social media / SEO tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$700,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "technical; Tibo is a developer (built and exited Tweet Hunter / Taplio for an $8B-related acquisition); also builds MVPs with no-code (Bubble.io)",
+  "tools_used": [
+    "Bubble.io",
+    "Product Hunt",
+    "X / Twitter",
+    "SEO",
+    "ads",
+    "affiliate programs"
+  ],
+  "summary": "Tibo, a developer from France, built and exited Tweet Hunter/Taplio and now runs five SaaS products earning roughly $700K/month combined (50K paying customers), with four of them passing $100K/month each. He follows a 12-step playbook centered on talking to users daily, achieving stickiness before scaling, then going broad on acquisition and doubling down on what works. He deliberately runs a portfolio of products to be resilient against AI disruption.",
+  "idea_origin": "Builds in spaces he uses himself (especially social media tools); validates by compressing MVP cycles and talking to 5-10 highly relevant target users.",
+  "what_it_does": "Rabbit.ai (AI video maker, ~$400K/month), AlfRank (started as blog post generator, becoming all-in-one SEO SaaS, ~$200K/month), Super X (grow an audience on X, ~$13K/month), Post Sinker (multi-platform social posting, ~$1.5K/month), Feather (turns Notion pages into a blog, ~$10K/month, acquired for $250K).",
+  "customer_acquisition": {
+    "cold_start": "Build an MVP in days/weeks (using no-code, boilerplate, shortcuts), then find 5-10 highly relevant target users and reach out via tweets, subreddits, or email; build a real relationship and talk to them every single day until you have stickiness.",
+    "primary_channel": "Product Hunt + building in public on socials (early); then SEO/ads/affiliation (scale)",
+    "channels": [
+      {
+        "channel": "Direct user outreach / talking to users daily",
+        "what_they_did": "Find 5-10 relevant users, reach out via tweets/subreddits/email, build true relationships, talk to them every day; until each product hits $10K/month the support link points to his Twitter DMs to create a daily flow of users.",
+        "why_it_worked": "Routing support to his DMs created daily contact; fixing issues in 5-10 minutes turned users into lifelong customers and advocates.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Launch on Product Hunt as a free early acquisition channel until ~$10K/month.",
+        "why_it_worked": "Free launch exposure good enough to reach the $1-3K/month needed to sustain and reinvest.",
+        "results": "Helps reach $1-3K/month early",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Building in public on socials (X)",
+        "what_they_did": "Talk about the software on socials and build in public, maintaining a constant relationship with users who request features daily.",
+        "why_it_worked": "Constant social presence keeps a feedback loop and free distribution; e.g. Outrank grew 0 to $20K/month just by building in public.",
+        "results": "Outrank grew from $0 to $20K/month via building in public alone",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "Once SEO works for a niche (e.g. social media questions), double down — find new keywords/queries; for Outrank they hired someone dedicated to SEO.",
+        "why_it_worked": "SEO is a sustainable channel you can set once and scale; lots of compounding work once it works.",
+        "results": "Part of growing Outrank from $20K to $200K/month",
+        "cost": "time / paid (dedicated hire)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Run ads once they work at $1K/month budget, then keep optimizing and scale budget to $10K or $100K.",
+        "why_it_worked": "A working ad set can be scaled by keeping optimization running.",
+        "results": "Part of growing Outrank from $20K to $200K/month",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Affiliation / affiliate program",
+        "what_they_did": "Ramp up an affiliate program, making it super easy for affiliates to recommend the product (e.g. Outrank).",
+        "why_it_worked": "Sustainable, scalable channel that compounds.",
+        "results": "Part of growing Outrank from $20K to $200K/month",
+        "cost": "paid (commissions)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Has an existing audience/following on X from his Tweet Hunter/Taplio success, used to maintain constant communication and distribution.",
+    "content_strategy": "At a certain point a company must become a media company — build a pipeline to ship content (via socials, SEO, or cold email), testimonials, and case studies to fuel everything.",
+    "paid_vs_organic": "Start organic and free (Product Hunt, building in public) until ~$10K/month, then layer in sustainable scalable channels (SEO, ads, affiliation); growth ultimately comes down to one or two channels per product.",
+    "referral_virality": "Fast feature-fixes turn users into first advocates who talk about the product; affiliate program drives referrals.",
+    "timeline": "MVPs shipped in days/weeks; aim to ship a new project weekly to compress the ~90% failure rate.",
+    "what_failed": "Going broad on acquisition too early (before retention/stickiness) wastes energy because ~99% of acquired users flow away after trying a non-sticky product.",
+    "lessons": "Don't scale acquisition until users 'cannot live without' the product (stickiness/retention). Go broad to find the one or two channels that work, then go all-in on them and kill the rest. Maintain a constant communication channel with users and be a user of your own product."
+  },
+  "growth_tactics": "12-step playbook: build MVP fast, find 5-10 relevant users, build relationships, talk daily, understand their ultimate goal, fix their problems not yours, iterate, repeat until stickiness, then go broad on acquisition, become a media company, do sustainable scalable channels (SEO/ads/affiliation), and scale what works while killing what doesn't.",
+  "challenges": "~90% of products fail; fear of AI disruption killing a single product (e.g. Elon's X takeover nearly killed Tweet Hunter at $200K/month); the discomfort of talking to users daily.",
+  "outcome": "Five products earning ~$700K/month combined with 50K paying customers; total monthly revenue growing ~20%/month consistently for over six months; four apps above $100K/month each.",
+  "key_lessons": "Deeply understand the core need of your user by maintaining a constant communication channel and talking to them daily; be a user of your own product to become an expert on the problem. Build a portfolio of products for resilience against fast-moving AI disruption.",
+  "notable_quotes": [
+    "everyone is just building new stuff, adding features ... what they do not do is what's hard for them, which is talking to people",
+    "until each product is making 10 K per month in revenue, the supports link on each software is directing people to my Twitter DMs",
+    "scale what works and kill what doesn't"
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2025-12-07",
+  "business_model_detail": "subscription"
+}

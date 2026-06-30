@@ -1,0 +1,89 @@
+{
+  "id": "w3zxMrwWrt0",
+  "title": "This app replaced my 9-5 ($150K/year)",
+  "url": "https://www.youtube.com/watch?v=w3zxMrwWrt0",
+  "business_name": "Wishlist",
+  "founder_names": [
+    "Chris"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Productivity / Lifestyle (wish lists)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$150,000",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "technical; self-taught app developer (learned to build apps to land developer jobs)",
+  "tools_used": [
+    "Flutter",
+    "Cursor",
+    "ChatGPT",
+    "Firebase",
+    "RevenueCat",
+    "Thrillshare (user feedback)",
+    "OneLink (deep links)",
+    "sevDesk (accounting)"
+  ],
+  "summary": "Wishlist is a simple wish-list app (a prettier alternative to using a notes app or Excel for Christmas wishes) built solo by Chris over six years as a side project. It reached ~$150K/year (averaging ~$6K/month in low season), 1.1 million registered users, and ~4K+ paying customers — with essentially zero traditional marketing. Two months before the interview he quit his 9-5.",
+  "idea_origin": "He wanted to break into app development for cool startups and got rejected from a working-student app developer role, which motivated him to learn. The standard first project is a to-do app, but there were 2 million already, so he built a wish list app instead — because he was personally using an Excel sheet for his own wish list and thought no nice, pretty wish list app existed.",
+  "what_it_does": "A nicer version of a notes app for storing your wishes (e.g., for Christmas) and sharing them with family. You create wish lists, add wishes manually or auto-import from sites like Amazon, set visibility, and share.",
+  "customer_acquisition": {
+    "cold_start": "He did no standard marketing and had no money for it. At the beginning he asked everyone he knew — friends and family — for reviews (awkward at first), because reviews are critical to rank on the App Store.",
+    "primary_channel": "App Store ranking driven by user reviews (ASO via reviews) and organic word of mouth",
+    "channels": [
+      {
+        "channel": "Friends & family reviews",
+        "what_they_did": "At the start, asked everyone he knew for app reviews to seed App Store ranking.",
+        "why_it_worked": "Reviews are super important for ranking an app at the top of the App Store.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "In-app review prompts (timed)",
+        "what_they_did": "Shows in-app review requests at an appropriate, well-timed moment — only after the user accomplishes something (e.g., added a wish or fulfilled a wish), when they feel good.",
+        "why_it_worked": "Asking when the user feels good after a win yields more positive reviews, which boost ranking.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Support-driven reviews (relationship loop)",
+        "what_they_did": "Integrated an easy support system early; saved all feature requests and emails. Every time he shipped a feature or fixed a bug for a specific user, he texted them ('Hi John, I just fixed your issue / implemented the feature you requested — could you let me know how you feel about it?'), always asking a question so they reply; only after a positive reply did he ask them to review the app.",
+        "why_it_worked": "Personal follow-up creates goodwill and positive replies, which convert into positive reviews on request.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth",
+        "what_they_did": "Always built for users — if they like it, they share it and leave good reviews.",
+        "why_it_worked": "A genuinely liked product drives organic sharing.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; he leaned on personal friends and family for the very first reviews.",
+    "content_strategy": null,
+    "paid_vs_organic": "Essentially 100% organic — no paid marketing (no money for it and making money wasn't the initial goal).",
+    "referral_virality": "Wish lists are inherently shareable with family, supporting organic word of mouth.",
+    "timeline": "Started building 2019; first version 2020; relaunched as Wishlist 2.0 end of Oct 2023, hitting 100K registered users; quit job July 2025 (~6-year journey).",
+    "what_failed": null,
+    "lessons": "Build for users — if they like it, they'll share it and leave good reviews. Prioritize users first, monetization later. Get reviews: ask friends/family early, prompt for in-app reviews right after a user accomplishes something, and turn good support interactions into review requests. Set correct (small) goals — first goal was a single stranger downloading the app, not $150K/year."
+  },
+  "growth_tactics": "Generated App Store ranking almost entirely through reviews — friends/family seeding, well-timed in-app prompts after user wins, and converting positive support interactions into reviews. Monetizes via premium in-app purchases and affiliate links (auto-converting added wishes like Amazon links).",
+  "challenges": "Naturally bad at marketing as a developer; no money for marketing; building over six years while a full-time student then full-time employee; first codebase was a mess, forcing a 2.0 rebuild; hard to motivate himself to code after a full day of work, especially in summer.",
+  "outcome": "~$150K/year (avg ~$6K/month low season, up to 5x in high season), 1.1 million registered users, ~4K+ paying customers, 110K monthly active users, ~99% margin (only server costs). Negotiated a 4-day week in early 2025, then quit fully in July 2025.",
+  "key_lessons": "Don't overcomplicate things — you don't need VC funding or to build the next Facebook. Find a real problem you or someone else has and just try it, even if it's just a prettier version of an existing app. It's a marathon, not a sprint (6 years, not a vibe-coding weekend). Set small correct goals; users first, monetization later; keep it fun.",
+  "notable_quotes": [
+    "I turned a really simple wishless app into a 150k a year business without a team, without funding, with zero marketing.",
+    "the number one thing for me was I always build for users cuz if they like it, they will share it and they will also leave good reviews.",
+    "Nowadays, everyone would just vibe coded on a weekend, but for me, it took 6 years."
+  ],
+  "domain": "Productivity",
+  "published": "2025-09-24",
+  "business_model_detail": "freemium (in-app purchases / premium membership) plus affiliate links"
+}

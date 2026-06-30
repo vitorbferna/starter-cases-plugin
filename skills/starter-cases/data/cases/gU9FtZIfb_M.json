@@ -1,0 +1,72 @@
+{
+  "id": "gU9FtZIfb_M",
+  "title": "I Quit My Job & Accidentally Built A $10M Business",
+  "url": "https://www.youtube.com/watch?v=gU9FtZIfb_M",
+  "business_name": "Oceans",
+  "founder_names": [
+    "Ian Meiers"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Offshoring / Outsourcing / Staffing",
+  "business_model": "Service / Agency",
+  "revenue": {
+    "amount": "$15M",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "non-technical; former finance/VC, ex-PhD candidate in international/security policy",
+  "tools_used": [
+    "Google Sheets",
+    "Google Suite",
+    "Google Classroom",
+    "Stripe",
+    "Notion",
+    "tl;dv",
+    "HubSpot"
+  ],
+  "summary": "Ian Meiers, after careers in academia, finance/VC, and a venture-backed app, built Oceans, a high-skill offshore staffing service placing talent (mostly in Sri Lanka and South Africa) full-time with clients. It went from $650K in year one (2022) to ~$15M in revenue with millions in profit, grown almost entirely through referrals/word of mouth at $0 marketing cost.",
+  "idea_origin": "Working in finance/VC he saw entrepreneurs excited about their businesses and wanted that for himself. After a venture-backed app he disliked, he wanted a profitable services business that fit his desired lifestyle. COVID normalized remote work, opening offshoring to smaller companies, so he decided to enter the existing offshoring market with a better product.",
+  "what_it_does": "Hires skilled people globally (mostly Sri Lanka, some South Africa) and matches them full-time (40 hrs/week, long-term) to clients as embedded team members (EAs, financial controllers, etc.), charging ~$3-4K/month per headcount and pocketing the margin after wages and benefits.",
+  "customer_acquisition": {
+    "cold_start": "He built a training course (hired a 10-year EA to make it), then ran a first cohort of just three people he'd connected with from his time in Sri Lanka. He pitched friends and gave heavily reduced pricing (made no money on first three customers) just to put it in someone's hands and see what happened.",
+    "primary_channel": "Referrals / word of mouth",
+    "channels": [
+      {
+        "channel": "Personal network",
+        "what_they_did": "Pitched the service to friends at much-reduced pricing to get the first three customers and validate that someone would pay.",
+        "why_it_worked": "Selling to people who know and like you lowers the barrier for the first sale.",
+        "results": "First 3 customers (at reduced/no-profit pricing)",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Referrals / word of mouth",
+        "what_they_did": "From the beginning bet that referrals would drive growth; focused on delivering excellent service so existing customers recommend it. Put customers 'in the position to be a hero to their friends' by recommending the service.",
+        "why_it_worked": "Great service businesses grow by word of mouth; their customer base (business owners) constantly talk about hiring and how they're growing, creating built-in referral conversations.",
+        "results": "Grew from $650K (2022) to ~$15M; millions in profit; hiring 30-40 people/month",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; leveraged personal network from his time in Sri Lanka and finance/VC for the first customers.",
+    "content_strategy": null,
+    "paid_vs_organic": "Essentially all organic — he explicitly did almost no marketing; advises against buying Facebook ads to sell to strangers early on.",
+    "referral_virality": "Built-in word of mouth among business owners who constantly discuss hiring and growth; tired/overworked customers prompt peers to recommend Oceans.",
+    "timeline": "Idea late 2021, first contract Feb 2022; $650K in 2022, ~$15M last year (within ~3 years).",
+    "what_failed": null,
+    "lessons": "Build something you can sell to someone you know within days of launching, not to a stranger via ads; ensure the service is genuinely great (nobody recommends something that sucks); for the first 20-50 customers, lean in hard, pick up the phone, deliver exceptional experiences."
+  },
+  "growth_tactics": "Specialize in a narrow vertical to stand out in a commoditized space; obsess over service quality (fast responses, comping service for issues); systematize knowledge out of founders' heads into processes to scale; hire from non-traditional backgrounds and train them.",
+  "challenges": "Anxiety about whether it was a real business once he tapped out his network; the painful gap from 5-8 people doing everything to needing documented processes — 'everything breaks' when scaling; getting knowledge out of people's heads.",
+  "outcome": "Profitable ~$15M/year business with millions in profit; hires 30-40 people/month; runs on ~10 hours of his work with a strong team; he moved to New Hampshire for the lifestyle he wanted.",
+  "key_lessons": "Design the business around the life you want; enter a market people already want and do it better/differently; great service businesses grow on word of mouth; hire for transferable operational skills not titles; don't make decisions from fear of the wrong path.",
+  "notable_quotes": [
+    "from the beginning knew that referrals were going to be the secret to our growth",
+    "go find something that people already want and do it differently or better and there's your equation for a successful business",
+    "put your customers in the position to be a hero to their friends by recommending your service and you'll succeed"
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2025-03-08",
+  "business_model_detail": "service retainer (per-headcount monthly fee, ~$3-4K/month/headcount)"
+}

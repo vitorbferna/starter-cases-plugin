@@ -1,0 +1,88 @@
+{
+  "id": "7vz6b_Ohdl0",
+  "title": "I Built a Niche App to $9K MRR",
+  "url": "https://www.youtube.com/watch?v=7vz6b_Ohdl0",
+  "business_name": "ChartBrew (ChartDB)",
+  "founder_names": [
+    "Jonathan Fishner"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Developer Tools (database visualization)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$9,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "developer (technical founder)",
+  "tools_used": [
+    "React",
+    "Vite",
+    "Node.js",
+    "Tailwind",
+    "React Flow",
+    "Claude Code",
+    "Trycomp (compliance)",
+    "ChatGPT API",
+    "Resend",
+    "AWS",
+    "ChartMogul",
+    "Framer",
+    "Stripe",
+    "Crisp",
+    "Ahrefs"
+  ],
+  "summary": "Jonathan Fishner, a developer, built ChartBrew/ChartDB, an open-source database-visualization tool for developers, monetized via a paid hosted cloud version, reaching ~$9K MRR in about 16 months. He launched on Hacker News (Show HN) to hit the front page and get thousands of developers in a day, and grew where developers already are (GitHub, Hacker News, Reddit). The free open-source tool (21K+ GitHub stars, 250K developers) funnels users into the paid cloud plan.",
+  "idea_origin": "They first tried an AI-incubated database client, but adoption failed because it required credentials/database access and local installation without established trust. They pivoted to something visual and low-friction: take your database and turn it into a chart/ERD — easy to see value instantly with no signup or credentials.",
+  "what_it_does": "Open-source, self-hosted tool that visualizes a database as charts/ERDs (run a smart query in your DB client, paste the JSON, import, and see all tables and relationships). The paid hosted cloud version (ChartBrew) is where they monetize, adding things like real-time team collaboration. Free for developers via GitHub; upgrade to paid plans as workflows streamline.",
+  "customer_acquisition": {
+    "cold_start": "After ~3 weeks of development, they prepared and launched ChartDB as a 'Show HN' on Hacker News on a chosen day; it worked, blew up to the Hacker News front page, and brought thousands of engineers landing on the product the same day.",
+    "primary_channel": "Hacker News (Show HN launch)",
+    "channels": [
+      {
+        "channel": "Hacker News (Show HN)",
+        "what_they_did": "Prepared for ~3 weeks, then posted as a Show HN on a chosen day; offered something open-source and genuinely unique (a 'wedge') that developers had never seen, earning upvotes that carried it to the front page.",
+        "why_it_worked": "Developers appreciate open source they can test with no signup; a unique wedge earns upvotes, and the HN homepage is where masses of developers check launches daily.",
+        "results": "Reached the front page; thousands of engineers landed on the product the same day",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "GitHub (open source)",
+        "what_they_did": "Released the tool open-source on GitHub with no signup, no sales calls, no credentials needed; developers discover it, use it free, and upgrade to the paid cloud over time.",
+        "why_it_worked": "Open source builds trust and removes friction; free download/try model gets massive distribution among developers.",
+        "results": "21,000+ GitHub stars; ~250,000 developers used the product in a year",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reddit / self-hosted communities",
+        "what_they_did": "Marketed where developers already are — Reddit and self-hosted subreddits, plus internal teams sharing among themselves.",
+        "why_it_worked": "Distribution feels natural when you go to where the ICP already lives.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No personal media audience; leveraged developer communities (Hacker News, GitHub, Reddit).",
+    "content_strategy": "Distribution through developer channels (GitHub, Hacker News, Reddit) and word-of-mouth team sharing; SEO via Ahrefs for organic keywords. No regular content publishing cadence described.",
+    "paid_vs_organic": "Entirely organic; no paid channels mentioned.",
+    "referral_virality": "Internal teams sharing the tool among themselves drives organic spread; collaboration features increase team adoption.",
+    "timeline": "~3 weeks of development before the Hacker News launch; ~$9K MRR about 16 months after launching open source.",
+    "what_failed": "The original idea — an AI-incubated database client — failed to get adoption because it required database credentials and local installation without established trust/credibility.",
+    "lessons": "Be the user / build for yourself. Design for constraints, not the ideal (developers want self-hosted, no signup wall, no credentials). Start with a wedge, not the full vision. Let usage lead what you monetize (don't guess — they only monetized once users asked for team collaboration). Market where your ICP already lives. Pick one core value and defend it aggressively; remove friction relentlessly."
+  },
+  "growth_tactics": "Open-source-led growth funneling free users into a paid cloud version; Show HN launch to the front page; remove all friction (no signup/credentials/install for cloud demo); monetize based on observed usage patterns (team collaboration); SEO via Ahrefs.",
+  "challenges": "First product (AI database client) failed due to trust/credential/installation friction; standing out among millions of unused repos requires a unique wedge.",
+  "outcome": "~$9,000-$9,400 MRR, 21,000+ GitHub stars, ~250,000 developers using the product in a year; growing, with plans for more products.",
+  "key_lessons": "Pick one core value and double down on it (database visualization), ignoring everything else. You can build a real business from one tiny, niche idea done extremely well. Reduce friction aggressively for your persona.",
+  "notable_quotes": [
+    "This one post got us thousands of users in one day.",
+    "Pick the persona and remove aggressively all the friction as much as possible and be obsessed with one core value until you really see the adoption and it feel effortless.",
+    "Developers really appreciate open source because they can test it with no really sign up."
+  ],
+  "domain": "Developer Tools",
+  "published": "2026-02-25",
+  "business_model_detail": "open-source + paid cloud (subscription / freemium)"
+}

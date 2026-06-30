@@ -1,0 +1,85 @@
+{
+  "id": "zPijWd9uk-I",
+  "title": "I Locked Myself In A Room, Made 17 Apps, & Sold 2 for $265,000",
+  "url": "https://www.youtube.com/watch?v=zPijWd9uk-I",
+  "business_name": "MakeLogo.ai / Tor Notes (Talk Notes)",
+  "founder_names": [
+    "Nico"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI tools (logo generation, voice-to-text notes)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$265,000",
+    "period": "total (combined sale of 2 apps)",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Self-taught; locked himself in a hotel room for 2 months to learn to code with no prior coding background. Came from e-commerce/dropshipping and Facebook ads.",
+  "tools_used": [
+    "Next.js",
+    "NextUI",
+    "Cursor",
+    "v0",
+    "Ahrefs",
+    "Typeform (Tally)",
+    "Figma",
+    "Dribbble",
+    "Acquire.com",
+    "feedbackwidget (self-built)",
+    "AB testing tool (self-built)",
+    "Facebook/Meta Ads"
+  ],
+  "summary": "Nico taught himself to code in 2 months by locking himself in a hotel room, then built 17 apps in a year and sold two of them for a combined $265,000. MakeLogo.ai (AI logo generator) sold for $65K, and Tor Notes / Talk Notes (voice-note-to-formatted-text) sold for $200K. He grew apps with basic Facebook ads when people said it wouldn't work.",
+  "idea_origin": "Successful ideas came organically — he built tools he needed for himself. MakeLogo came from being early to AI-generated logos; Talk Notes served people who need to brainstorm and write down ideas. He filters ideas by personal value, market scale, his own skills, and distribution.",
+  "what_it_does": "MakeLogo.ai generates logos using AI (one-time payment for a pack of 5/10/15 options with customization). Tor Notes (Talk Notes) turns any voice note into properly formatted text (started one-time/one-year pass, switched to subscription at $60/year or $12/month, ~10,000 users).",
+  "customer_acquisition": {
+    "cold_start": "For MakeLogo, he didn't want to spend on ads (low savings) and relied on being one of the first to offer AI-generated logos — people were naturally curious. For Talk Notes, he validated organically first and got to ~$1,500 MRR before starting ads.",
+    "primary_channel": "Paid ads (Facebook/Meta)",
+    "channels": [
+      {
+        "channel": "Organic / Novelty curiosity (MakeLogo)",
+        "what_they_did": "Leveraged being first to offer AI-generated logos when the tech was new; people were naturally curious, so early traction came without ad spend.",
+        "why_it_worked": "First-mover novelty in AI logo generation created organic interest.",
+        "results": "MakeLogo generated $26,000 in sales",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Organic validation (Talk Notes)",
+        "what_they_did": "Validated Talk Notes organically before any ad spend, reaching ~$1,500 MRR, which confirmed the idea had potential.",
+        "why_it_worked": "Proved demand before investing in paid acquisition.",
+        "results": "~$1,500 MRR from organic before ads",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (Facebook/Meta)",
+        "what_they_did": "Once validated, ran ads — started with basic static ads (image + headline), then made dedicated landing pages for specific audiences with matching ads. Also used organic-looking video ads (paid a guy to record himself reading a script in his office) that focus on the problem and don't mention the app name until late, ending with a CTA. Budget $20-$100/day for Talk Notes.",
+        "why_it_worked": "Organic-looking ads don't feel like ads, so people watch longer; problem-focused storytelling holds attention until the CTA; audience-specific landing pages improved conversion.",
+        "results": "Grew apps from 0 to ~$7,000 MRR with Facebook ads; one Talk Notes ad 'worked really well'",
+        "cost": "paid ($20-$100/day)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Organic-looking, problem-focused video ad creatives (UGC style) plus static image-and-headline ads, with audience-specific landing pages.",
+    "paid_vs_organic": "Validate organically first; once proven, scale with Facebook ads. Ad budget depends on resources (limited creative/support capacity meant modest spend).",
+    "referral_virality": null,
+    "timeline": "Learned to code in 2 months; built 17 apps in a year. MakeLogo: built ~Nov, sold in March (~6 months). Talk Notes: validated organically to ~$1,500 MRR before ads.",
+    "what_failed": "A brand of ties (pre-coding) failed (no one wears ties), and his e-commerce/dropshipping brand made sales but very little profit — though it taught him Facebook ads. Most of his 17 apps failed.",
+    "lessons": "Validate organically before spending on ads. Make ads look organic and lead with the problem, not the product name. Make technical prototypes quickly and talk to users ASAP; don't get emotionally attached to products; aim for your first dollar before chasing scale."
+  },
+  "growth_tactics": "Ship a high volume of apps, validate organically, then scale winners with Facebook ads using organic-looking problem-first creatives and audience-specific landing pages. Sell via Acquire.com with a landing-page-style listing.",
+  "challenges": "Learning to code from scratch was hard; limited savings constrained ad spend and creative production; most of 17 apps failed.",
+  "outcome": "Sold 2 apps for $265K combined: MakeLogo ($26K sales + sold for $65K = ~$85K total) and Talk Notes ($77K sales + sold for $200K). Now living in Bali. Grew apps 0 to ~$7K MRR with Facebook ads.",
+  "key_lessons": "Don't get emotionally attached to products; build technical prototypes quickly and talk to users early. Don't try to make $10K-$100K on your first project — just make your first dollar online and compound small wins. List apps for sale as a polished product/landing page and enterprise/anchor the negotiation.",
+  "notable_quotes": [
+    "I grew my apps from 0 to 7,000 of monthly recurring revenue with Facebook ads when everyone said it wouldn't work.",
+    "The name of the app like Talk Notes is not mentioned until way after... you just keep giving them reason to watch to watch to watch until the end of the ad where you have the call to action.",
+    "Don't get emotionally attached to the products... just try to make your first dollar online first and forget about scalability."
+  ],
+  "domain": "Design",
+  "published": "2025-03-31",
+  "business_model_detail": "one-time payment then subscription (build-to-sell)"
+}

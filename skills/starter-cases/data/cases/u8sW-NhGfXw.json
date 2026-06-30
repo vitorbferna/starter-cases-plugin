@@ -1,0 +1,88 @@
+{
+  "id": "u8sW-NhGfXw",
+  "title": "I Built A $1M App In 5 Hours",
+  "url": "https://www.youtube.com/watch?v=u8sW-NhGfXw",
+  "business_name": "Earnifi (Earni.fi)",
+  "founder_names": [
+    "Dawson"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Crypto / Web3 / Finance",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1 million",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "solo",
+  "technical_background": "technical; solopreneur software engineer (ex-Uber), builds full-stack with TypeScript",
+  "tools_used": [
+    "TypeScript",
+    "Node.js",
+    "React",
+    "Next.js",
+    "VS Code",
+    "Twitter / X",
+    "Farcaster"
+  ],
+  "summary": "Dawson, a solo software engineer, built Earnifi (a crypto app that helps Ethereum users find and claim airdrops they didn't know they had) in about 4-5 hours during a hackathon. A single intentional viral tweet drove 10,000 organic signups in 48 hours. He monetized with an 'anti-email' strategy (only emailing when users had money to claim) and paywalled airdrop claims, scaling to over $1M ARR before selling to Bankless.",
+  "idea_origin": "As an active Ethereum user competing in a month-long hackathon, Dawson knew the community's pain points; he let the idea bounce around for weeks until he had conviction, then built the solution he needed.",
+  "what_it_does": "Earnifi lets Ethereum users enter their wallet address and instantly see unclaimed airdrops (free money/coupon-like rewards) they qualify for; the average user found ~$750 over the life of the site.",
+  "customer_acquisition": {
+    "cold_start": "Shipped the website to a public URL during the hackathon and published one intentionally crafted viral tweet with a video of the search finding a wallet with tons of airdrops; got 10,000 organic signups in 48 hours.",
+    "primary_channel": "Viral Twitter/X (one crafted tweet)",
+    "channels": [
+      {
+        "channel": "Viral tweet (Twitter / X)",
+        "what_they_did": "Crafted one intentional tweet with a teasing video showing the search working on an address with lots of airdrops; optimized the landing page for sign-up CTAs (header + a massive above-the-fold button with drop shadows/borders to draw the eye).",
+        "why_it_worked": "A charitable feeling ('help others find money they didn't know they had') made retweeting easy; the teaser video showed what was possible; adding genuine value let him 'rise to the top' without already being big.",
+        "results": "10,000 organic signups in 48 hours",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Twitter campaigns / public call-outs ('25 Days of Christmas')",
+        "what_they_did": "Ran kitschy, fun campaigns — e.g. '25 Days of Christmas': every day for 25 days he publicly tagged someone on Twitter with a screenshot of how much they had unclaimed, creating healthy community pressure.",
+        "why_it_worked": "Public tagging created social/community pressure ('you're an idiot if you don't claim this') and made onlookers wish they had the same to claim.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "In-person conferences / events",
+        "what_they_did": "Became 'a fiend' for showing up in person at crypto conferences to tell people about what he was building.",
+        "why_it_worked": "Face-to-face presence in the crypto community drove more signups and built reputation/trust.",
+        "results": "Led to more signups",
+        "cost": "time investment / paid (travel)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email (anti-email strategy)",
+        "what_they_did": "Never sent spam — only emailed users when they had a specific amount of money matched/available to claim.",
+        "why_it_worked": "Scarcity and genuine value made open rates 'through the roof' since every email meant money to claim.",
+        "results": "Open rate 'through the roof'",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No major pre-built audience initially ('thought you had to be at the top to get eyes'); built reputation via quality and Twitter presence.",
+    "content_strategy": "Viral Twitter content and recurring public-tagging campaigns; later building/publishing in public again on Twitter and Farcaster.",
+    "paid_vs_organic": "Entirely organic (viral tweet, campaigns, conferences, value-driven email).",
+    "referral_virality": "Built-in virality via easy retweets and a charitable 'help others find their money' impulse; public tagging spread awareness.",
+    "timeline": "Built in ~4-5 hours; 10,000 signups in 48 hours; grew over ~2 years to $1M ARR before acquisition.",
+    "what_failed": "Initially the 10,000 free signups didn't pay a single dollar (monetization came later via paywall).",
+    "lessons": "You don't have to already be at the top to get eyes on your work — add a lot of value and you can rise. Optimize the landing page for sign-up CTAs. Use an anti-spam email approach so every email is high-value. Differentiate through obsessive quality and trust (critical in crypto)."
+  },
+  "growth_tactics": "One intentional viral tweet (with teaser video and CTA-optimized landing page), recurring public Twitter tagging campaigns ('25 Days of Christmas'), in-person conference presence, and an anti-email strategy that only emails when users have money to claim.",
+  "challenges": "10,000 free signups initially paid nothing; building solo can be lonely and risks echo-chamber thinking; standing out in a crowded crypto space; post-exit loss of meaning/purpose.",
+  "outcome": "Grew to 250,000+ free users, 5,000 paid users, and over $1M ARR as a solo developer; acquired by Bankless after ~2 years; founder now lives van life consulting and doing open-source.",
+  "key_lessons": "One person can build a million-dollar business in a few hours given the right problem. Add genuine value to rise without an existing audience; differentiate via obsessive quality and trust; being early helps. Enjoy the process and don't carry so much anxiety — it works out.",
+  "notable_quotes": [
+    "I basically went and start to finish I think four or 5 hours total",
+    "I had 10,000 organic signups at the end of that 48 hours",
+    "I came up with this idea of an anti- email strategy ... I just never sent an email unless the email was you have matched this amount of money"
+  ],
+  "domain": "Finance",
+  "published": "2024-04-06",
+  "business_model_detail": "subscription / paywall (pay to claim airdrop info)"
+}

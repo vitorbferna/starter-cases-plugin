@@ -1,0 +1,62 @@
+{
+  "id": "NPpky92ZfjA",
+  "title": "I Built A $1M SaaS In A Hidden Niche",
+  "url": "https://www.youtube.com/watch?v=NPpky92ZfjA",
+  "business_name": "Hero Analytics",
+  "founder_names": [
+    "Zach",
+    "Brendan"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Analytics / Marketing (agency reporting)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$96,200",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "no deep technical/app experience, but oddly specific background in ETL/data; non-technical to app development",
+  "tools_used": [
+    "AWS",
+    "Snowflake",
+    "Retool",
+    "Claude Code"
+  ],
+  "summary": "Zach and his partner Brendan built Hero Analytics, an analytics and reporting platform for email/SMS marketing agencies, going from zero to over $1M ARR (~$96K MRR) in about 19 months. The key insight is selling to agencies instead of individual brands, so one sale brings dozens of brands and seats onto the platform. Churn is extremely low and they add ~$10K MRR every month.",
+  "idea_origin": "Zach and Brendan previously ran an email-marketing agency for ~6 years with ~30 clients (their ICP). Brendan was fed up with the friction points agencies experience and decided to build something to solve them.",
+  "what_it_does": "Hero is an analytics and reporting platform focused on automation for email and SMS marketing agencies (those running Klaviyo, Postscript, Attentive, Omnisend on behalf of clients). Agencies pull data across all clients in one place, see team pacing vs goals, and automate client reporting. Subscription priced by client count (e.g. 10 clients ~$500/mo, 20 ~$600/mo, large agencies a few thousand), with a 30-day free trial; also sells per-seat.",
+  "customer_acquisition": {
+    "cold_start": "They had specific industry experience from running their own email-marketing agency for ~6 years with ~30 clients who were exactly the ICP for the app, so they knew the platforms, players and pain points and could sell into that known network/segment.",
+    "primary_channel": "Selling to agencies (agency layer / partner directories)",
+    "channels": [
+      {
+        "channel": "Agency partner directories",
+        "what_they_did": "Find agencies via platform partner/agency directories (e.g. Shopify agency partner page, Klaviyo partner directory) which provide a force-ranked list of agencies by size and influence; sell one agency to onboard 10-30 of its brands and many user seats at once.",
+        "why_it_worked": "Agencies are easy to find and are publicly documented in these directories; because they all use the same platform you can safely assume they share the same problem, so ~99% of features launched are relevant to every user. One sale = many brands + seats.",
+        "results": "~$96.2K MRR, $1M+ ARR in ~19 months; adding ~$10K MRR/month; extremely low churn",
+        "cost": null,
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Not a media audience, but a strong industry network and ICP knowledge from running an email-marketing agency for ~6 years with ~30 clients.",
+    "content_strategy": null,
+    "paid_vs_organic": null,
+    "referral_virality": "Land-and-expand within an agency: each agency brings 10-30 brands and gives seats to strategists and customers, multiplying users per customer (e.g. 10 strategists at $10/mo + 20 customers wanting seats = +$200/mo).",
+    "timeline": "Zero to $1M ARR in ~19 months (launched October 2024); though they note it really took ~10 years of compounding experience.",
+    "what_failed": null,
+    "lessons": "Look for an 'agency layer' in whatever industry you know — sell to the agency, not the end brand. Find agencies via platform partner/agency directories. Agencies all share the same problems (take on more clients without hiring; save time), so hit those points to be taken seriously."
+  },
+  "growth_tactics": "Sell to agencies for built-in expansion (multiple brands and seats per customer); connect to multiple platforms (Klaviyo, Postscript, Attentive, Omnisend) to stay defensible; keep churn extremely low.",
+  "challenges": "No deep app/AWS experience early on led to crazy-high early AWS and Snowflake bills; risk that Klaviyo or agencies build their own version (mitigated by being multi-platform and too small to matter to a public company).",
+  "outcome": "Over $1M ARR (~$96K MRR) with just a couple of people, growing ~$10K MRR/month with the best churn rate Starter Story has seen; founders left their agency to focus on Hero full-time.",
+  "key_lessons": "The path to a working business is never linear; ~10 years of varied experiences (data-viz startup, Amazon, failed newsletter, agency) all fed into Hero. Don't discount any experience. Focus on unsexy B2B niches to grow fast.",
+  "notable_quotes": [
+    "Agencies are really easy to find.",
+    "In effect, I'm getting 30 brands onto the platform by going through one agency.",
+    "If you really want to make money, if you want to build something and grow as fast as they did, I would focus on unsexy niches."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2026-06-10",
+  "business_model_detail": "subscription"
+}

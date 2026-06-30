@@ -1,0 +1,83 @@
+{
+  "id": "loXc0Tyi4R4",
+  "title": "How I Built It: $40K/Month iPhone App",
+  "url": "https://www.youtube.com/watch?v=loXc0Tyi4R4",
+  "business_name": "Puff Count",
+  "founder_names": [
+    "Steven Creada"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Health / Quit Vaping",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$40,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical — does not design or develop; comes up with ideas and assembles teams, outsourcing design/development",
+  "tools_used": [
+    "Upwork",
+    "99designs",
+    "Superwall",
+    "RevenueCat",
+    "AppsFlyer",
+    "TikTok Ads",
+    "Facebook Ads",
+    "Mixpanel",
+    "Amplitude",
+    "ThemeForest"
+  ],
+  "summary": "Steven Creada, a non-technical entrepreneur with 12M+ total app downloads, built Puff Count — a quit-vaping tracker app — entirely by outsourcing design and development. It does $40,000/month in recurring revenue, driven almost entirely by organic TikTok content and a hard paywall.",
+  "idea_origin": "Steven takes mental notes of his own day-to-day problems. He validated the vaping niche via market research: Sensor Tower showed quit-smoking/drinking apps crushing it, Google Trends showed vaping rising, and TikTok showed vape videos going super viral.",
+  "what_it_does": "Puff Count is a mobile app that helps people quit vaping (tracking puffs), with an extensive onboarding flow and a hard paywall requiring a free trial before accessing features.",
+  "customer_acquisition": {
+    "cold_start": "Marketing was 90-95% of success and the first 4-6 months made no money — it only took off after Steven locked in TikTok organic marketing. He did market research by searching 'vaping' on TikTok, saving the most viral videos into a spreadsheet to analyze hooks, value, and shooting style, then recreated proven viral concepts (e.g., taking apart a vape) with a quick 2-second call-to-action at the end.",
+    "primary_channel": "TikTok organic content",
+    "channels": [
+      {
+        "channel": "TikTok organic",
+        "what_they_did": "Researched and saved viral vaping videos into a spreadsheet to reverse-engineer hooks; made entertainment-first videos (e.g., showing what's inside a vape) with a quick 2-second CTA at the end. Never made the video a sales pitch.",
+        "why_it_worked": "No one wants to watch a sales video on TikTok; entertainment-first content with a subtle CTA gets organic reach and is the best way to market any app.",
+        "results": "One video got 8.3M views and drove tens of thousands of downloads",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (TikTok / Facebook)",
+        "what_they_did": "Took organically-proven creatives and ran them as paid ads, letting the ad platform algorithms optimize and find customers.",
+        "why_it_worked": "Organic performance is a strong indicator the creative is good; as long as the creative is strong, ad algorithms scale it profitably.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Influencers / creators",
+        "what_they_did": "Finds creators on these platforms and pays them to make content; seeks out cheaper 'diamond in the rough' creators to produce content at scale.",
+        "why_it_worked": "Cheaper, lesser-known creators produce usable content without the high cost of big influencers.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "No personal pre-built audience; leveraged TikTok's algorithm and prior experience building viral apps (12M+ total downloads).",
+    "content_strategy": "Entertainment-first TikTok videos modeled on proven viral formats, with a quick 2-second CTA at the end; high volume of creatives.",
+    "paid_vs_organic": "Organic TikTok is the 'bread and butter'; winning organic creatives are then scaled with paid TikTok/Facebook ads. Keep customer acquisition cost below LTV.",
+    "referral_virality": null,
+    "timeline": "Puff Count live for 4 years, but only the last 6-7 months made decent monthly revenue; first 4-6 months made no money until marketing was dialed in.",
+    "what_failed": "Working with big influencers is tough — they want a lot of cash and don't care about performance.",
+    "lessons": "Marketing is 90-95% of an app's success. Do TikTok market research by collecting viral videos and reverse-engineering hooks. Make content entertainment-first, not a sales pitch. Validate organically before scaling with paid ads. Track LTV (RevenueCat) and keep CAC below it."
+  },
+  "growth_tactics": "Hard paywall with mandatory free trial (conversion shot up to 20-25%); extensive onboarding to make users commit and internalize their problem; A/B testing paywalls and pricing with Superwall to find highest-LTV price point.",
+  "challenges": "Being non-technical and having to trust outsourced developers/designers; the first 4-6 months earning nothing; getting past the fear of hiring strangers online; Apple rejections.",
+  "outcome": "$43,000 in the last 30 days, $112,000+ over the last 90 days; ~$40,000/month recurring; part of a portfolio with 12M+ total downloads.",
+  "key_lessons": "You don't need coding experience — outsource what you're bad at and build a trusted team. Don't give up early; it takes months or years. Solve a real problem so marketing becomes easy. Optimize the onboarding and hard paywall for the highest-LTV price point. Go to market simple and iterate based on data.",
+  "notable_quotes": [
+    "marketing really is 95% of the success of a mobile app",
+    "your ideas are worth absolutely nothing",
+    "When I changed puff count to a hard pay wall and I made users commit to a free trial before they could use any features in the app it changed my business overnight my conversion rate shot through the roof upwards of 20 25%"
+  ],
+  "domain": "Health & Fitness",
+  "published": "2024-09-24",
+  "business_model_detail": "subscription"
+}

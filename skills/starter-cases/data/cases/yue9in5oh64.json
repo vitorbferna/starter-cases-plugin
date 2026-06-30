@@ -1,0 +1,93 @@
+{
+  "id": "yue9in5oh64",
+  "title": "How I Built It: $20K/Month AI App as a Non-Technical Founder",
+  "url": "https://www.youtube.com/watch?v=yue9in5oh64",
+  "business_name": "Sheets Resume (SheetsResume.com)",
+  "founder_names": [
+    "Colin Macintosh",
+    "Nate"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Career / Resume building (AI)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$20,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical founder (former recruiter); co-founder Nate is a software engineer (at Eventbrite) who built it; a third partner found via Reddit",
+  "tools_used": [
+    "OpenAI",
+    "Gemini",
+    "PHP",
+    "Laravel",
+    "REST API",
+    "AWS",
+    "Gmail",
+    "Stripe",
+    "Mercury (banking)",
+    "Google Ads",
+    "Reddit"
+  ],
+  "summary": "Colin Macintosh, a non-technical former recruiter, co-built Sheets Resume, an AI resume builder trained on his resume rules, with his software-engineer friend Nate. It did $20,000/month (~$20K, nearly 100% margin) in its second month as a side project. His unfair advantage was a 6-year history of giving free resume help on Reddit (the #1 Google result for 'resume advice Reddit'), which provided built-in distribution and credibility.",
+  "idea_origin": "As a recruiter, Colin gave free resume feedback on a Reddit post in February 2018 that got ~500 upvotes and floods of requests. He wrote a long resume guide that became the top post on the jobs subreddit and the #1 Google result for resume advice. After years of paid manual resume reviews with Nate hit demand he couldn't meet affordably, Nate suggested building an AI version.",
+  "what_it_does": "An AI resume builder/reviewer trained on Colin's recruiting rules for resumes, automating the manual resume reviews he and Nate used to do by hand.",
+  "customer_acquisition": {
+    "cold_start": "Initially launched the builder for free, editing a mention into his popular Reddit resume post; thousands of free resumes were built in the first week, creating a huge word-of-mouth boost. They turned on pricing about a week in, hitting their first $1,000 day within the first week.",
+    "primary_channel": "Word of mouth amplified by his long-standing Reddit/SEO presence",
+    "channels": [
+      {
+        "channel": "Reddit / SEO",
+        "what_they_did": "Leveraged 6 years of free, genuinely helpful resume content on Reddit - his original post is the #1 Google result for 'resume advice Reddit' and was top of the jobs subreddit for years. Has multiple posts (how to build a resume, top 10 job-hunt questions, how to interview, how to negotiate salary) that link to the product, but keeps the product link out of the front-and-center CTA so people aren't suspicious of his intentions. Piggybacks on Reddit's strong SEO.",
+        "why_it_worked": "Years of giving away genuinely helpful advice built deep trust and a trustworthy reputation; Reddit's SEO ranks his content highly, and a non-promotional approach keeps the audience receptive.",
+        "results": "Original feedback post got ~500 upvotes; ~20,000 questions answered over 6 years; became #1 Google result for resume advice; drove the free launch to thousands of resumes built in week one.",
+        "cost": "free (years of time investment)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth",
+        "what_they_did": "Launched free first to generate usage and goodwill (refunds, free access), so users would tell everyone about it.",
+        "why_it_worked": "Helping people personally and for free during a hard time in their lives (job searching) generated powerful, invaluable word of mouth.",
+        "results": "Thousands of resumes built free in the first week with users immediately telling everybody.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Affiliate / Partnerships",
+        "what_they_did": "Hired an affiliate marketing agency to get the word out in a way that scales without his time.",
+        "why_it_worked": "Scales distribution without requiring his personal time (he spends only ~5-10 hours/week on the project).",
+        "results": null,
+        "cost": "paid",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Paid ads (Google Ads)",
+        "what_they_did": "Set up some rudimentary Google Ads as a training mechanism for Google's algorithm.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Strong pre-built audience/reputation: 6 years of free Reddit resume help, the #1 Google result for resume advice, and ~20,000 questions answered - a trust-and-distribution moat.",
+    "content_strategy": "Long-form helpful Reddit posts (resume guides, job-hunt/interview/salary advice) that rank in Google and link to the product subtly, not as the front-and-center CTA.",
+    "paid_vs_organic": "Mostly organic (Reddit/SEO, word of mouth) plus scaling experiments via an affiliate agency and rudimentary Google Ads.",
+    "referral_virality": "Strong organic word of mouth driven by free help during a stressful life moment; affiliate program for scaling.",
+    "timeline": "Built by Nate in ~4 months; launched August 26; first $1,000 day within the first week; $20,000 in the second month.",
+    "what_failed": null,
+    "lessons": "Get good at something, help people with it for free (for the purpose of being helpful) to build a trustworthy reputation, then monetize. Validate by doing it for people in a way that isn't for sale or doesn't scale. Keep product links subtle in helpful content so people trust your intentions."
+  },
+  "growth_tactics": "Built to scale without his time: hired an affiliate agency, set up Google Ads to train the algorithm, and relies on organic Reddit/SEO traffic; found his technical co-founder and a third partner through Reddit relationships built over years.",
+  "challenges": "As a non-technical founder, needed a software-engineer partner (solved via a decade-long relationship with Nate, not by hiring a stranger); earlier manual reviews didn't scale and he was uncomfortable raising prices on people in hard times.",
+  "outcome": "$20,000/month in the second month, ~90-100% net margins, run as a side project (~5-10 hours/week), split three ways with co-founders.",
+  "key_lessons": "Build distribution by genuinely helping people for free over years; partner with people you've built real relationships with; just start the business - the worst case is the situation you're already in.",
+  "notable_quotes": [
+    "What do I do better than anyone else in the world?",
+    "Your worst case scenario is the one that you're already living in.",
+    "First validate the idea by doing it for people in a way that either isn't for sale or doesn't scale."
+  ],
+  "domain": "Productivity",
+  "published": "2025-01-22",
+  "business_model_detail": "one-time payment ($99 lifetime access, $29 one-week access); deliberately no monthly subscription"
+}

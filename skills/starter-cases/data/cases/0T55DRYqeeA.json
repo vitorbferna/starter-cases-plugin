@@ -1,0 +1,97 @@
+{
+  "id": "0T55DRYqeeA",
+  "title": "From Zero to $42K/Month in 90 Days with AI",
+  "url": "https://www.youtube.com/watch?v=0T55DRYqeeA",
+  "business_name": "CodeGuide (codeguide.dev)",
+  "founder_names": [
+    "Sajila Mazafir (CJ / CJZ)"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI / Developer Tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$42K",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "self-taught builder; codes with AI tools; ran an MVP agency and built many software/SaaS products",
+  "tools_used": [
+    "Next.js",
+    "Claude 3.7",
+    "Cursor",
+    "Windsurf",
+    "Supabase",
+    "Vercel",
+    "Hetzner",
+    "OpenAI API",
+    "Claude API",
+    "Gemini Flash API",
+    "Clerk",
+    "ConvertKit",
+    "Bolt",
+    "Make.com",
+    "Canva",
+    "Figma"
+  ],
+  "summary": "CJ built CodeGuide, an AI tool that generates detailed documentation/knowledge bases for AI coding models, going from 0 to $42K MRR in about 90 days with zero paid marketing. He validated the idea by getting 1,800 waitlist signups in two weeks off a Bolt landing page after a tweet went viral. All growth is organic from X using a 'tutorial marketing' content strategy.",
+  "idea_origin": "Solving his own problem: while running an MVP agency he spent 9-10 hours per project chatting with ChatGPT to create technical documentation/knowledge bases for AI coding tools. He automated his prompts with Make.com, saving 7 of those 9 hours, and realized it could be a product. The idea emerged during his '12 startups in 12 months' challenge.",
+  "what_it_does": "CodeGuide helps AI developers write detailed documentation for AI coding models, building a knowledge base around the user's idea that can be attached to AI coding tools (Cursor, Windsurf, Bolt, etc.) to reduce AI hallucinations.",
+  "customer_acquisition": {
+    "cold_start": "CJ tweeted a screen-recording demo about his ideal Cursor workflow / the AI hallucination problem. The tweet got ~400 retweets and ~300 signups. He turned it into a Bolt landing page in ~20 minutes and collected 1,800 waitlist email signups in two weeks - all before building the product. On launch day (24 Dec 2024) he got 100 users; those waitlist emails became the first 100 paying customers.",
+    "primary_channel": "X (Twitter) organic content - 'tutorial marketing'",
+    "channels": [
+      {
+        "channel": "X (Twitter) - viral demo tweet",
+        "what_they_did": "Posted a simple screen-recording demo talking about his ideal Cursor workflow and the AI hallucination problem.",
+        "why_it_worked": "This type of screen-recording content goes viral on X; he wasn't reinventing an audience - he tapped the existing AI coding tools audience by being a bridge between them and better workflows.",
+        "results": "~400 retweets, ~300 signups from the tweet; led to 1,800 waitlist emails in two weeks.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Waitlist landing page (built with Bolt)",
+        "what_they_did": "Created a landing page in ~20-30 minutes using Bolt to capture emails before building the product.",
+        "why_it_worked": "People signing up validated demand; emails were warm leads who trusted him and had the pain.",
+        "results": "1,800 waitlist email signups in two weeks; became first 100 customers; 100 users on day one of launch.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Tutorial marketing / content on X",
+        "what_they_did": "Writes daily tutorials as threads or long-form tweets: 4 threads/week and 3 long-form posts. Picks a topic, drafts it, edits next day, designs assets in Canva/Figma. In the hook he states the problem, shows the exact blueprint/ideal solution, then positions CodeGuide as part of the solution.",
+        "why_it_worked": "Bookmarkable and shareable content gets favored by the algorithm; builds credibility and trust, lowering churn; he coined the term 'tutorial marketing'.",
+        "results": "Grew to 42K MRR with 4,800+ AI developer community, projecting ~90K MRR; ~$500K ARR; low churn.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Direct DM outreach to beta users",
+        "what_they_did": "DM'd every person who commented on the viral tweet to ask whether they used another flow to fix AI hallucinations.",
+        "why_it_worked": "Confirmed no one was tackling the problem better - second stage of validation.",
+        "results": "Validated the problem; informed product decisions.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "He did NOT have a huge pre-built audience; he leveraged the existing audience of AI coding tools rather than building his own from scratch, positioning CodeGuide as a bridge.",
+    "content_strategy": "Daily 'tutorial marketing' on X: 4 threads + 3 long-form posts per week, problem-in-the-hook then blueprint then product placement; assets designed in Canva/Figma.",
+    "paid_vs_organic": "100% organic - no paid marketing; all traffic comes from X, which keeps margins higher.",
+    "referral_virality": null,
+    "timeline": "Launched 24 Dec 2024; 1,800 waitlist signups in 2 weeks pre-launch; 0->$17K/month in 49 days; 0->$42K MRR in ~90 days; product built in ~2 weeks.",
+    "what_failed": "10 of his 11 startups in the '12 startups' challenge collapsed before CodeGuide succeeded.",
+    "lessons": "Use a 'content-audience fit' playbook: push content for ~14 days, warm up an audience, identify their core pain, build a product that fixes one problem, push it to the core group, then double down on content that works. Write content daily and funnel traffic to a waitlist landing page - those emails become your first 100 customers."
+  },
+  "growth_tactics": "Validate before building via tweet + waitlist landing page; daily tutorial-marketing content on X; DM outreach for validation; partner up (friend handles backend, CJ handles frontend + marketing); no trials due to high AI model costs; 40% discount on yearly plans plus partnerships with Cursor, Windsurf, Bolt, Lovable.",
+  "challenges": "10 of 11 previous startups failed; high AI/API costs (OpenAI API ~$2,800/mo, Claude API ~$300+, total ~$3,500/mo); seven years of attempts before an 'overnight' success.",
+  "outcome": "CodeGuide at $42K MRR, projecting ~$90K/month, ~$500K ARR; 4,800+ community of AI developers; team of two; pricing $29/month (planned to rise to $39-49).",
+  "key_lessons": "Just get started and ship a lot; you eventually stumble into an idea that works. Make yourself AI-native. English is the hottest programming language - use AI for research, code, content, and distribution. Validate with content and a waitlist before building.",
+  "notable_quotes": [
+    "It took me 14 days to build codeguide.dev and within 90 days we've gone from 0 to 42K per month.",
+    "I'm not reinventing my own audience. I'm just utilizing the AI coding tools audience",
+    "you just write content every single day and push that audience or traffic to your weight list landing page and you collect those emails because from those emails you will get your first 100 customers"
+  ],
+  "domain": "Developer Tools",
+  "published": "2025-05-21",
+  "business_model_detail": "subscription (monthly/yearly membership)"
+}

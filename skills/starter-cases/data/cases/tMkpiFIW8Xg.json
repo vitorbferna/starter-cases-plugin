@@ -1,0 +1,86 @@
+{
+  "id": "tMkpiFIW8Xg",
+  "title": "My Coding Game Makes $1M Per Month",
+  "url": "https://www.youtube.com/watch?v=tMkpiFIW8Xg",
+  "business_name": "boot.dev",
+  "founder_names": [
+    "Lane Wagner"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Education / Developer learning (coding)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "~$1M",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "team",
+  "technical_background": "Software engineer and former back-end engineering manager; built boot.dev as a fully custom web app",
+  "tools_used": [
+    "Golang",
+    "PostgreSQL",
+    "Google Cloud",
+    "Cloudflare",
+    "Kubernetes",
+    "Docker",
+    "Vue",
+    "Nuxt",
+    "JavaScript",
+    "TypeScript",
+    "PostHog",
+    "SendGrid",
+    "Stripe"
+  ],
+  "summary": "Lane Wagner, a former back-end engineering manager, built boot.dev, an interactive online learning platform for back-end software engineers, to almost $1M/month (~25,332 paying members). He took $330K angel funding and grew largely through YouTube influencer collaborations, especially with gaming audiences.",
+  "idea_origin": "As a back-end engineering manager in 2020, Lane struggled to hire Go developers — only 5-7 people would apply per role because online learning platforms push people toward front-end. He saw a vacuum for back-end (databases, infrastructure) learning resources.",
+  "what_it_does": "An interactive, coding-first online learning platform for software engineers focused on back-end technologies. All ~30 courses' content is free, but interactivity is lost after a point unless you're a paying member; you write lots of code locally and in the browser to mimic real-world work.",
+  "customer_acquisition": {
+    "cold_start": "From $0 to ~$2K/month, grew off Lane's personal blog, which was great for finding people genuinely interested while he did heavy product development over the first ~12 months.",
+    "primary_channel": "YouTube influencer collaborations (especially gaming audiences)",
+    "channels": [
+      {
+        "channel": "Personal blog / content",
+        "what_they_did": "Grew from zero to ~$2K/month off his own blog while iterating heavily on the product.",
+        "why_it_worked": "The blog attracted people genuinely interested in back-end learning and provided early product feedback.",
+        "results": "0 to ~$2,000/month.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Free Code Camp collaborations",
+        "what_they_did": "Recorded 8-hour courses and gave them to Free Code Camp for free to publish on their YouTube channel, gaining exposure.",
+        "why_it_worked": "Borrowed Free Code Camp's large trusted audience for exposure.",
+        "results": "Grew the business from ~$10K to ~$30K (per month).",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube influencer marketing (gaming creators)",
+        "what_they_did": "Scaled with other YouTube creators via integrations; uniquely targeted gaming audiences rather than coding audiences (boot.dev has strong affinity with gamers). To find the right influencers, ask existing customers who they watch. Exploit: be incredibly easy to work with and do a lot of the work for the influencer (e.g., shoot your own B-roll) to get better deals and arbitrage on one-off deals.",
+        "why_it_worked": "Influencers are already trusted by their audiences, so trust transfers — critical in education. Gaming audiences have strong affinity with the 'coding game' product. Doing the creator's work for them unlocks better deals.",
+        "results": "Scaled from ~$30K/month to almost $1M/month.",
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Started with his own blog audience; then borrowed Free Code Camp's and creators' audiences.",
+    "content_strategy": "Blog early; 8-hour free courses for Free Code Camp; ongoing YouTube creator integrations, especially with gaming creators.",
+    "paid_vs_organic": "Mix — organic blog and Free Code Camp early, then significant paid influencer/YouTube marketing (spent almost $2M on marketing in 2024).",
+    "referral_virality": null,
+    "timeline": "Idea 2020; blog grew it to ~$2K/month over first ~12 months; Free Code Camp collabs took it $10K-$30K; YouTube creator scaling to ~$1M/month over ~4 years.",
+    "what_failed": "Growth stalled after the blog phase — confident in the product but not getting enough people in the door until influencer marketing unlocked growth.",
+    "lessons": "Influencers are a 'cheat code' because trust transfers, especially in education. Find the right influencers by asking your existing customers who they watch. Make the influencer's life as easy as possible (shoot B-roll, do the work) for better deals. Target audiences with affinity for your product (gaming for a coding game)."
+  },
+  "growth_tactics": "Differentiation via the Purple Cow strategy (make your product feel totally unique, don't copy competitors' sites); content differentiation (back-end focus); freemium with free content and paid interactivity; scaling influencer marketing.",
+  "challenges": "Saturated online-learning market with hundreds of competitors; growth stalled after blog phase; risk of quitting a $200K job with a second child on the way (solved via $330K angel funding).",
+  "outcome": "Almost $1M/month, 25,332 active paying members; 2024 revenue $5.7M, COGS only $300K, ~$2.5M profit after ~$2M marketing spend.",
+  "key_lessons": "Differentiate hard (Purple Cow) — never copy competitors. MVP means minimum quantity, not minimum quality. Tightly scope and serve one customer persona. Take action early; learn the hard skills yourself instead of delegating everything.",
+  "notable_quotes": [
+    "Working with influencers was like a cheat code because the influencers are already trusted by their audience.",
+    "MVP doesn't mean shitty product... You should shoot for minimum quantity, not minimum quality.",
+    "The unique kind of cheat code that we have as Bootdev is that we have such strong affinity with gaming audience."
+  ],
+  "domain": "Education",
+  "published": "2025-04-30",
+  "business_model_detail": "subscription (freemium — free content, paid for full interactivity)"
+}

@@ -1,0 +1,82 @@
+{
+  "id": "i6kCkGmJc9M",
+  "title": "He Built A $2.5M/Year Business In 2 Years",
+  "url": "https://www.youtube.com/watch?v=i6kCkGmJc9M",
+  "business_name": "Draft.dev",
+  "founder_names": [
+    "Carl Hughes"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Content Marketing / Developer Relations",
+  "business_model": "Service / Agency",
+  "revenue": {
+    "amount": "$2.5M",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "mechanical engineering degree; learned to code on his own; built WordPress sites freelance; was first engineer at two startups",
+  "tools_used": [
+    "WordPress"
+  ],
+  "summary": "Carl Hughes built Draft.dev, a productized content agency creating technical content (blog posts, tutorials) aimed at software engineers for B2B companies, to over $2.5M/year in about 2-3 years. He started with no website - just a 'Carl's writing' page he emailed to his network - and grew via referrals, organic search/social, and cold outreach while positioning as the premium provider in a narrow niche.",
+  "idea_origin": "During COVID he needed to fill his time and make money. He created a single page on his personal website called 'Carl's writing' listing things he'd written and asked his network if they'd pay him to write. Talking to people in 'developer relations' revealed real demand.",
+  "what_it_does": "Draft.dev creates technical content (blog posts, tutorials) written by practicing software engineers, edited and tech-reviewed, for companies wanting to reach and build trust with developer audiences (e.g., Redpanda, Cloudflare, Dropbox).",
+  "customer_acquisition": {
+    "cold_start": "Started with no company, website, or landing page - just a single page on his personal site called 'Carl's writing' showing things he'd written. He emailed it around his network, reached out to people randomly, and had phone calls with people in developer relations, asking 'would you pay me to write for you?' The first 5-10 customers were all people he'd met earlier in his professional journey and stayed in touch with.",
+    "primary_channel": "Referrals / word of mouth (one of three roughly equal thirds), supported by a kept-warm professional network",
+    "channels": [
+      {
+        "channel": "Network / warm relationships",
+        "what_they_did": "Maintained a spreadsheet of ~50 people to keep in touch with, with a weekly reminder to reach out to a couple (lunch, email, or quick call). Sent the 'Carl's writing' page to this network.",
+        "why_it_worked": "A long-nurtured network created trust and inbound opportunity; it had also gotten him his last two startup jobs.",
+        "results": "Got his first 5-10 customers from this network; within 3 months he had more work than he could handle.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Referrals / word of mouth",
+        "what_they_did": "Existing clients tell friends and colleagues; marketing people who leave a client bring Draft.dev along to their new company.",
+        "why_it_worked": "Premium positioning and trust within a narrow niche make clients advocate; niche reputation compounds.",
+        "results": "Roughly one third of business comes from referrals and word of mouth.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Organic search and social media (SEO)",
+        "what_they_did": "Write blog posts that rank for niche terms (e.g., 'developer advocate') and social media posts that push people toward the same content; treats search and social as feeding each other.",
+        "why_it_worked": "Niche-specific authority builds trust faster than a general-purpose agency, especially with COVID-era developer marketing budgets flowing in.",
+        "results": "Roughly one third of business comes from organic search + social.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold outreach",
+        "what_they_did": "Cold outreach plus other random/unknown inbound that comes up.",
+        "why_it_worked": null,
+        "results": "Roughly one third of business comes from cold outreach and miscellaneous sources.",
+        "cost": null,
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "Leveraged a deliberately maintained professional network (the ~50-person spreadsheet) and his developer-relations connections rather than a social media following.",
+    "content_strategy": "Publishes blog posts that rank for niche developer-relations terms and social posts that reinforce them; this also demonstrates the product they sell (technical content).",
+    "paid_vs_organic": "Almost entirely organic - referrals, SEO/social, and cold outreach; no paid ads mentioned. Premium positioning means no discounting or one-off trials.",
+    "referral_virality": "Strong referral loop: clients refer peers and bring Draft.dev to new employers when they switch jobs.",
+    "timeline": "Started freelancing in 2020; within 3 months had more work than he could handle and started hiring; reached $2.5M/year in ~2-3 years.",
+    "what_failed": "Earlier he spent years on ~10-24 small side projects that never took off (general entrepreneurial attempts), though they built skills.",
+    "lessons": "Talk to more potential customers and learn what they're paying for today that they're unsatisfied with. Position as the premium provider (quarterly commitments, no discounting, no one-off trials). Pick a niche you're interested in AND that customers will pay for. Maintain and nurture a network over time."
+  },
+  "growth_tactics": "Premium positioning in a narrow niche; quarterly commitment contracts (no discounts/trials); three balanced channels (referrals, SEO/social, cold outreach); started part-time to validate before going full-time; rode COVID-era surge in developer marketing budgets.",
+  "challenges": "Years of failed small businesses before this; tech downturn reduced VC funding to ~1/3 of prior year, shrinking the team from its peak; high per-article costs from paying engineers.",
+  "outcome": "Draft.dev at $2.5M+/year with 6-7 full-time team and hundreds of contractors in 54 countries; Carl also bought a second productized-service business via entrepreneurship-through-acquisition. 10-year goal of $100M total revenue.",
+  "key_lessons": "Find a niche at the intersection of what you're interested/skilled in and what customers will pay for. Talk to 10-12 customers who've used competitors and learn their dissatisfaction to differentiate. Surround yourself with entrepreneurs one step ahead. Keep trying through failed iterations.",
+  "notable_quotes": [
+    "I initially started draft.dev not even as a company there was no website there was no landing page",
+    "talk to more potential customers and learn what are they paying for today that they're unsatisfied with",
+    "we've always positioned ourselves as the premium service in this Niche therefore we don't do a lot of discounting"
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2023-10-04",
+  "business_model_detail": "productized service (content packages, quarterly commitments)"
+}

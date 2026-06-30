@@ -1,0 +1,79 @@
+{
+  "id": "zTKYJWAEl78",
+  "title": "I Make $5M/Year With 3 Businesses",
+  "url": "https://www.youtube.com/watch?v=zTKYJWAEl78",
+  "business_name": "Stodzy Internet Marketing / Recovery Local / Copyblogger (holding company)",
+  "founder_names": [
+    "Tim Stoddart"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Marketing / SEO (addiction recovery lead generation) + portfolio",
+  "business_model": "Mixed / Multiple streams",
+  "revenue": {
+    "amount": "$5.2M-$5.5M",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Non-technical; self-taught online writer and SEO; learned from Copyblogger",
+  "tools_used": [
+    "Slack",
+    "Loom",
+    "Todoist",
+    "HubSpot",
+    "ClickUp",
+    "Google Drive"
+  ],
+  "summary": "Tim Stoddart runs a personal holdings company doing ~$5.2-5.5M/year, anchored by his SEO lead-generation agency Stodzy Internet Marketing (~$2.5M/year). He started by blogging through his recovery journey, discovered SEO, and reinvests agency cash into a portfolio of cash-flowing businesses including Recovery Local and Copyblogger.",
+  "idea_origin": "While getting sober, a mentor gave Tim a Success magazine CD with a Seth Godin interview saying 'start a blog and write in it every day.' He blogged about his recovery on Blogspot, people related to it, he discovered SEO, and the blog became Sober Nation, which attracted treatment centers wanting leads.",
+  "what_it_does": "Stodzy is an SEO lead-generation agency (primarily for the addiction-recovery/treatment industry). Recovery Local is a parent company owning sites like Sober.com, YourFirstStep.com, Detox.com. Copyblogger teaches online writing/SEO/newsletters. Plus equity in many other cash-flowing businesses.",
+  "customer_acquisition": {
+    "cold_start": "Tim blogged daily about his sobriety on Blogspot (Sober Nation); readers related to it, and treatment centers/behavioral healthcare centers reached out asking how he built the audience. He turned that traffic into a lead-generation media outlet and landed his first client at $2,000/month.",
+    "primary_channel": "SEO (ranking for high-intent keywords to generate leads)",
+    "channels": [
+      {
+        "channel": "SEO",
+        "what_they_did": "Methodically ranked for one keyword at a time, one article at a time - starting with 'drug rehab marketing,' then 'drug rehab SEO,' 'drug rehab lead generation.' Uses trends.google.com to find what people search, then writes the article that best solves that searcher's problem.",
+        "why_it_worked": "Google is a problem-solving machine; writing the article that best solves a specific high-intent query generates leads consistently; methodical keyword targeting beats vague 'just make great stuff' advice",
+        "results": "Scaled the agency to ~$2.5M/year; generates and still generates most leads via SEO",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Content / Blogging (audience to inbound)",
+        "what_they_did": "Built the Sober Nation blog by writing daily about his recovery, which built an audience and community that attracted inbound interest from treatment centers.",
+        "why_it_worked": "Authentic, relatable content built trust and an audience that businesses wanted access to",
+        "results": "Inbound from treatment centers; first client at $2,000/month",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Sales / Closing (outbound deal-making)",
+        "what_they_did": "Closes deals by asking questions to surface pain points, writing them down and responding with solutions; gets price out of the way early; asks for a commitment ('let me know if you're serious'); closes with 'are you ready to get started?' then stays silent.",
+        "why_it_worked": "Surfacing pain points and removing price objections early avoids the 'let me think about it' stall; the direct ask plus silence closes the deal",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built the Sober Nation audience/community first, which drew inbound demand from treatment centers and became the foundation for the lead-gen agency",
+    "content_strategy": "Daily writing; methodical SEO content targeting one high-intent keyword/article at a time using Google Trends to find search demand",
+    "paid_vs_organic": "Primarily organic SEO; no paid acquisition emphasized for the agency",
+    "referral_virality": null,
+    "timeline": "Began blogging during recovery; blog became Sober Nation; first agency client at $2,000/month; scaled over ~10 years to ~$5M/year holding company",
+    "what_failed": null,
+    "lessons": "You don't need a giant media entity - tackle SEO one keyword, one article at a time, methodically. Know what people are searching for (use Google Trends) and write the article that best solves their problem. 'Just be yourself / make great stuff' is terrible SEO advice. For closing: surface pain, set price early, and ask 'are you ready to get started?'"
+  },
+  "growth_tactics": "Reinvest agency cash flow into a portfolio of cash-flowing, evergreen assets (acquisitions and founding investments: Moving Local, Stem Cell Authority, Koala/Kafkai, SparkLoop, Your Boulder, Digital Commerce, Hey Creator, Copyblogger); invest based on liking the founder, cash flow, and evergreen-ness; document processes and get out of the way (E-Myth Revisited).",
+  "challenges": "Overcame a drug problem and got sober before starting; agencies are hard to scale (every client adds work and headcount); mentally taxing to track many companies; constant worry about what could go wrong.",
+  "outcome": "~$5.2-5.5M/year holding company; Stodzy ~$2.5M/year; equity in 5-6+ companies; built a team largely hired out of halfway houses over 10 years.",
+  "key_lessons": "Build a portfolio of cash-flowing assets that do the work for you rather than working for a paycheck. Invest where you like the founder, it cash flows, and it's evergreen. Document processes and get out of the way. Take life/business one day at a time ('make it till midnight').",
+  "notable_quotes": [
+    "You don't have to build this giant media entity like you can tackle it one keyword one article at a time.",
+    "I always think of Google as a problem solving machine.",
+    "Are you ready to get started? That's all you got to say... and then I mute my phone... and that's where you close the deal."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2024-04-27",
+  "business_model_detail": "agency services + portfolio of cash-flowing assets"
+}

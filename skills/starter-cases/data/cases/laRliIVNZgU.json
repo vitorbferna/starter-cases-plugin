@@ -1,0 +1,112 @@
+{
+  "id": "laRliIVNZgU",
+  "title": "I Quit YouTube & Built a $1M App (Without My Audience)",
+  "url": "https://www.youtube.com/watch?v=laRliIVNZgU",
+  "business_name": null,
+  "founder_names": [
+    "Sebastian Ghiorghiu"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Software / SaaS",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$250,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "non-technical founder and co-founder; hired developers",
+  "tools_used": [],
+  "summary": "Sebastian Ghiorghiu, a YouTuber with ~1M subscribers, deliberately walked away from his personal brand to build a SaaS company in the background without leveraging his face. With a team of 10+ and a non-technical background, the business grew from zero to $250K MRR (multi-six-figures monthly recurring) in about 9 months.",
+  "idea_origin": "After going viral and feeling misaligned with his internet persona, he wanted to build something durable not tied to his face that would grow and pay dividends without him needing to turn on a camera, and to prove to himself he could build a 'real' business competing in the open market.",
+  "what_it_does": "A SaaS / software product (specifics not named) generating multi-six-figures per month in recurring revenue; has an app store presence and SEO ranking.",
+  "customer_acquisition": {
+    "cold_start": "Shared the product with some people who used it in Discord communities to help out; kept improving it and listening to customers, growing to $10K/month fairly organically before scaling.",
+    "primary_channel": "Content (YouTube videos + short-form) and paid ads (flywheel) — together 60-65% of traffic",
+    "channels": [
+      {
+        "channel": "Communities",
+        "what_they_did": "Shared the product with people who used it in Discord communities; iterated based on customer feedback.",
+        "why_it_worked": "Organic early adoption and feedback got it to a confident, good-enough state.",
+        "results": "Grew to $10K/month organically",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube videos (creators)",
+        "what_they_did": "Reached out to several YouTubers to make videos about the product once it was in a good place.",
+        "why_it_worked": "Third-party creator coverage built awareness without using his own brand.",
+        "results": null,
+        "cost": "unknown",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Short-form content",
+        "what_they_did": "Studied what others were doing, built a system for content that gets a lot of views and goes viral to bring awareness; made shorts from the YouTube videos.",
+        "why_it_worked": "A systematized viral content engine, reinforced by his YouTube skills, drove broad awareness.",
+        "results": "Part of the 60-65% of total traffic from videos/short-form/ads",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Ran paid ads made from the same video content, reinforcing the YouTube videos and shorts so people see the brand everywhere.",
+        "why_it_worked": "Created a flywheel where video, shorts, and ads reinforced each other.",
+        "results": "Part of the 60-65% of total traffic",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Affiliates",
+        "what_they_did": "Used affiliates as an additional channel.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": null,
+        "verdict": "unknown"
+      },
+      {
+        "channel": "ChatGPT / LLM recommendations",
+        "what_they_did": "Optimized so that asking the right questions in ChatGPT surfaces the product.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "free",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "Ranked the site for relevant searches.",
+        "why_it_worked": null,
+        "results": "Ranking quite high now",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "App Store organic",
+        "what_they_did": "The app store itself brings in traffic from people searching for the tools.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "He did NOT directly drive his YouTube audience to the software, but used his personal brand indirectly — easy to reach out to people, recruit developers, and get applications from Twitter posts; the skills from YouTube built his growth machine.",
+    "content_strategy": "Built a system for short-form content engineered to go viral, repurposing YouTube videos into shorts and ads — a reinforcing flywheel.",
+    "paid_vs_organic": "Mix: YouTube videos, short-form content, and paid ads make up 60-65% of total traffic; the rest is affiliates, ChatGPT, SEO, and app store organic — a diverse spread.",
+    "referral_virality": "Aimed for natural sharing — wanted a product good enough that people adopt and share with friends without him convincing them.",
+    "timeline": "Zero to $250K MRR in about 9 months; hit $13-14K MRR around January when he bought out his co-founder; hit $250K in June.",
+    "what_failed": "Early short-form content got no views at first before they studied competitors and built a viral system; early developer hires often weren't good because they didn't know what they were doing.",
+    "lessons": "You can build with or without an audience, but an audience makes everything easier; when forced to choose, take the long-term path (build the business) over short-term cash (info products/sponsors)."
+  },
+  "growth_tactics": "Built a reinforcing flywheel of YouTube videos, shorts, and paid ads; bought out his co-founder to go all-in; hired the best engineers; kept the team lean.",
+  "challenges": "Identity change from applause-based influencer to performance-based operator; fear of how to make money without monetizing attention ('burn the boats' moment); difficulty finding talent; bought out co-founder for a lot of money at $13-14K MRR — 'extremely scary'.",
+  "outcome": "Hit $250K MRR (June); business on a growing, sustainable path with a lean team of top engineers.",
+  "key_lessons": "Followers don't equal a good business — build something durable people actually want; failure is normal; never compare yourself to others, only to your past self; don't get carried away with the audience side, always focus on the business.",
+  "notable_quotes": [
+    "I wanted to do it like the cave way where I just lock myself in my room and build it the hard way and grow it naturally",
+    "the most successful people are just the most successful failures",
+    "YouTube videos, short form content and paid ads makes up 60 to 65% of our total traffic"
+  ],
+  "domain": "Other",
+  "published": "2025-09-17",
+  "business_model_detail": "subscription (recurring revenue)"
+}

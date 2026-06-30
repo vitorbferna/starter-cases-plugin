@@ -1,0 +1,78 @@
+{
+  "id": "LKARRA0MvY4",
+  "title": "I Built a $10K/Month SaaS Using Other People's Customers",
+  "url": "https://www.youtube.com/watch?v=LKARRA0MvY4",
+  "business_name": "Lancer",
+  "founder_names": [
+    "Ivan"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI agents / Freelancing & Sales automation",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$10,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "technical; Ivan ran a 7-figure software development agency (MB Masters, ~20 employees); builds with TypeScript",
+  "tools_used": [
+    "TypeScript",
+    "Next.js",
+    "Node.js",
+    "GCP",
+    "Firestore",
+    "Cursor",
+    "Opus 4.5",
+    "OpenRouter",
+    "Hetzner",
+    "Elasticsearch",
+    "Tolt (affiliate software)",
+    "LinkedIn",
+    "Loom"
+  ],
+  "summary": "Ivan, a builder from Macedonia, turned an internal agency tool into Lancer — an AI agent that automates job discovery, qualification, and bidding on Upwork. He reached $10K/month within 3-4 months of launching with zero paid ads and no audience, using a 'connector' strategy: recruiting Upwork coaches (who already have networks of his ideal customers) as affiliates. Most growth came from just two Upwork coaches.",
+  "idea_origin": "Solved his own problem: his agency's main client-acquisition channel was Upwork (~200K jobs/month, ~10 min to qualify + write a proposal each), a perfect case for an AI agent to outperform humans 10x. Built it internally, it crushed, beta-tested with agency-owner friends who closed five-figure clients, then launched it standalone.",
+  "what_it_does": "Lancer is an AI agent that automates job discovery, qualifying, and the bidding/proposal-writing process on Upwork, turning Upwork into an automated acquisition channel for freelancers and agencies and saving 10+ hours a week.",
+  "customer_acquisition": {
+    "cold_start": "First customers came via beta: invited agency-owner friends to use the internal tool; when they closed three five-figure clients between them within two weeks, it validated the product. First connector came when a beta user worked with an Upwork coach and made an intro — Ivan just demoed and the coach started referring every client.",
+    "primary_channel": "Connectors / affiliates (Upwork coaches with networks of his ICP)",
+    "channels": [
+      {
+        "channel": "Connectors / affiliates (Upwork coaches)",
+        "what_they_did": "Instead of selling to end users directly, identified the layer above them — Upwork coaches who each have 5-20 paying clients/month and high trust — and convinced them to become affiliates. First coach came via a beta user's intro + a demo; the second was won by cold outreach on LinkedIn, straight up offering $1,000 to jump on a call (paying him to be a user). Commission: 30% lifetime if they fully sign/onboard a client, 20% if they just refer. Track and pay out via Tolt.",
+        "why_it_worked": "Convincing one connector is a single high-ticket sale vs. hundreds of calls to sell a $200/month SaaS; coaches already have a trusted network of the exact ICP and lots of inbound, making it easy to upsell Lancer.",
+        "results": "Reached $10K/month in 3-4 months; most growth came from just two Upwork coaches",
+        "cost": "free / paid (lifetime commissions; one $1,000 upfront payment)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold outreach (LinkedIn)",
+        "what_they_did": "Did personalized cold outreach to a target coach over LinkedIn, offered $1,000 to get on a call, and pitched him on becoming an affiliate (recommends long personalized Loom videos referencing their work).",
+        "why_it_worked": "For an affiliate connector (not a single subscriber), it's worth paying upfront and doing deep personalized research.",
+        "results": "Won the second key coach",
+        "cost": "paid ($1,000 upfront) / time",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Did NOT build his own audience; deliberately borrowed connectors' pre-built networks of ICP instead.",
+    "content_strategy": null,
+    "paid_vs_organic": "Zero paid ads; growth driven entirely by affiliate connectors (with some upfront payment to one coach).",
+    "referral_virality": "Affiliate connectors continuously refer/onboard their clients; tracked via Tolt with automated monthly payouts.",
+    "timeline": "Built initial internal tool over a weekend; MVP over ~3 months; reached $10K/month 3-4 months after launching.",
+    "what_failed": null,
+    "lessons": "Don't try to build an audience or run ads/cold email at scale to end users. Define your ICP, find the layer above them (someone with a trusted network of your ICP — a 'connector'), and recruit them as affiliates with 20-30% lifetime commission (and sometimes upfront pay). Build on platforms with public ICPs and tedious repetitive work."
+  },
+  "growth_tactics": "Five-step connector playbook: (1) define ICP, (2) find a 'connector' with a trusted network of your ICP, (3) send a highly personalized pitch/offer (long Loom, reference their work), (4) work out the deal (20-30% lifetime commission, sometimes upfront pay), (5) track affiliates and automate monthly payouts via Tolt.",
+  "challenges": "Building an audience in the space could take years (avoided via connectors); winning the second coach required cold outreach and paying $1,000 upfront; safely connecting to Upwork accounts (uses proxy providers).",
+  "outcome": "Lancer reached $10,000/month MRR within 3-4 months of launch with zero paid ads, run as a side project alongside his dev agency; plans range from $79 (30 proposals) to a $500/month unlimited launch offer.",
+  "key_lessons": "There's huge opportunity in AI agents that automate tedious work on top of platforms with public ICPs (Upwork, Fiverr, LinkedIn, etc.). Go to the source — find connectors/influencers with networks of your ideal customers rather than building an audience. Start building software products now instead of optimizing for a high-ceiling job/agency.",
+  "notable_quotes": [
+    "We managed to get to $10,000 a month the third or fourth month after launching.",
+    "I think the most interesting part of how we grew Lancer is that we used ... connectors and we did zero paid ads.",
+    "convincing a connector to sell your product ... becomes a high-ticket sales call compared to jumping on a hundreds of calls to convince people to try out our $200 a month SaaS product"
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2026-03-08",
+  "business_model_detail": "subscription (usage-based proposal tiers)"
+}

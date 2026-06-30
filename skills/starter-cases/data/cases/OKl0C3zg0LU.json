@@ -1,0 +1,72 @@
+{
+  "id": "OKl0C3zg0LU",
+  "title": "I Made $2.5M Selling A Digital Product",
+  "url": "https://www.youtube.com/watch?v=OKl0C3zg0LU",
+  "business_name": "Thomas Frank (Ultimate Brain / Creator's Companion Notion templates)",
+  "founder_names": [
+    "Thomas Frank"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Productivity / Digital products (Notion templates)",
+  "business_model": "One-time / Product sales",
+  "revenue": {
+    "amount": "$2,500,000",
+    "period": "total (lifetime template sales)",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Non-technical; builds products inside Notion (no code). Self-taught creator who learned by deeply observing world-class founders rather than courses.",
+  "tools_used": [
+    "Notion",
+    "Circle.so",
+    "Lemon Squeezy",
+    "ConvertKit",
+    "Pipedream",
+    "Framer",
+    "YouTube"
+  ],
+  "summary": "Thomas Frank, who already ran a 3M-subscriber YouTube channel, started a small niche channel ('Thomas Frank Explains') focused only on Notion and built a $2.5M business selling two premium Notion templates (Ultimate Brain and Creator's Companion) to ~30,000 customers. He grew it via free niche YouTube tutorials that funnel viewers into a free-template email list and then paid templates.",
+  "idea_origin": "He had made a couple of Notion videos for his main channel that did well and got so into the software he wanted to make hyper-niche tutorials that didn't fit the main channel's branding — so he started a separate niche channel and began packaging templates he'd built for himself.",
+  "what_it_does": "Sells two premium Notion templates: Ultimate Brain (personal productivity — task/note/project management, dashboards, GTD) and Creator's Companion (productized social media/YouTube/blog management template). Notion templates are just a shareable, duplicatable Notion page. ~$2.5M sold to ~30,000 customers; ~$100-120K/month.",
+  "customer_acquisition": {
+    "cold_start": "Ultimate Brain launched to ~$90,000 in 30 days purely from an email launch to a wait list of ~3,200 people. Creator's Companion did ~$3,000/month in its first couple of months, scaling to ~$15K/month within 6 months.",
+    "primary_channel": "Niche YouTube tutorials ('Thomas Frank Explains') funneling to an email list",
+    "channels": [
+      {
+        "channel": "Niche YouTube (SEO/search-driven tutorials)",
+        "what_they_did": "Run a niche channel teaching Notion for free: build guides (how to build a habit tracker/task manager, each including a free template), new-feature-release videos (people search for new features), fundamentals content (free beginner course), and listicle 'popcorn' content. Videos pitch a paid template, a free template, or a resource page. Made a 45-minute video walking through the full template (essentially a long ad but educational).",
+        "why_it_worked": "Fulfills demand that already exists — people are already searching for Notion help, so he's a niche channel serving existing interest rather than trying to make people interested in him. The 45-min walkthrough is educational enough to build trust while showcasing the product.",
+        "results": "Niche channel ~230,000 subscribers, a few hundred thousand views/month; the 45-min walkthrough pushed revenue to ~$100K/month",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email (funnel + autoresponders)",
+        "what_they_did": "Videos drive viewers to free templates / a resource page in exchange for joining the email list (~60-70K core Notion list, ~200K full list). An autoresponder delivers free templates plus a link to all free templates and a discount code to upgrade to Ultimate Brain.",
+        "why_it_worked": "Captures search-driven attention into an owned list, then converts via free value plus a subscriber discount.",
+        "results": "Ultimate Brain: ~$90K in 30 days from a 3,200-person wait list",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leverages an existing ~3M-subscriber main channel and built a separate niche channel (~230K subs) plus email lists (~60-70K core, ~200K full) as the acquisition engine.",
+    "content_strategy": "Free niche Notion content on YouTube published on a schedule: build guides (with free templates), new-feature releases, fundamentals course, and listicles. Each video pitches a paid template, a free template, or a resource/email signup.",
+    "paid_vs_organic": "Entirely organic — distribute for free on YouTube, Twitter, LinkedIn; total SaaS cost to run the business is under a few hundred dollars/month.",
+    "referral_virality": null,
+    "timeline": "Creator's Companion: ~$3K/month first couple months → ~$15K/month within 6 months. Ultimate Brain: ~$90K in first 30 days from wait list.",
+    "what_failed": "Perfectionism — early on he spent weeks on a 'perfect' video he never published; learning to ship and get feedback was key.",
+    "lessons": "Build a niche channel that fulfills demand that already exists rather than trying to make people interested in you (modeled on Zapier's content strategy). Publish on a schedule to compound skills and audience. Offer active support to deeply understand customer pain points. Ship despite perfectionism."
+  },
+  "growth_tactics": "Free niche YouTube tutorials (build guides, feature releases, fundamentals, listicles) funnel viewers into free templates and an email list, then autoresponders upsell paid templates with subscriber discounts. Modeled on Zapier's niche content marketing (cast a slightly wider productivity net, then convert the subset who need the tool).",
+  "challenges": "Burnout and creative pressure from the main channel (every video sponsored, needing 100-200K views) led him to start the niche channel. Self-doubt and perfectionism delayed publishing. Notion templates are easily pirated (just a link), so paid access is maintained via Circle.so support logins.",
+  "outcome": "~$2.5M in template sales to ~30,000 customers; ~$100-120K/month. Niche channel ~230K subscribers; ~60-70K core Notion email list, ~200K full list. Business runs on under a few hundred dollars/month of SaaS costs.",
+  "key_lessons": "A small niche channel can out-earn a huge general one by fulfilling existing demand. Learn by deeply observing world-class people rather than taking courses. Publish on a schedule to compound your skills and audience. Do customer support yourself early. Build friendships with other ambitious builders.",
+  "notable_quotes": [
+    "I had made a template for myself launched it and I think we did $90,000 within 30 days just from an email launch to 3,200 people on a wait list.",
+    "The power of a niche channel is you're not necessarily trying to interest people in you... I'm fulfilling demand that's already there.",
+    "Distribute for free on YouTube, distribute for free on Twitter, LinkedIn, whatever you want."
+  ],
+  "domain": "Productivity",
+  "published": "2024-04-18",
+  "business_model_detail": "one-time digital product sales (templates) + creator funnel"
+}

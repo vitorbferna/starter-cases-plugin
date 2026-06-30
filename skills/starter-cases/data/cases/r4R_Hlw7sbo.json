@@ -1,0 +1,70 @@
+{
+  "id": "r4R_Hlw7sbo",
+  "title": "I Built a $20K/Month App in 83 Days",
+  "url": "https://www.youtube.com/watch?v=r4R_Hlw7sbo",
+  "business_name": "Once",
+  "founder_names": [
+    "Brian Shin"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Photography / Events (consumer social)",
+  "business_model": "One-time / Product sales",
+  "revenue": {
+    "amount": "$22,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "previously co-founded a venture-backed B2B startup; builds with AI tools",
+  "tools_used": [
+    "Claude Code",
+    "Conductor",
+    "Supabase",
+    "Vercel",
+    "Figma"
+  ],
+  "summary": "Brian Shin and his girlfriend (co-founder) built Once, a digital disposable-camera app for events like weddings and parties, hitting ~$20-22K monthly revenue within 83 days of launch. Their standout move was pre-validating with a 'commitment metric' — securing 10 real events committed before writing production code — rather than building first. They reached ~10-12K weekly active users in three months.",
+  "idea_origin": "Brian and his girlfriend traveled to 7-8 countries bringing a physical disposable camera everywhere; they loved how its limitations (can't see photos right away, limited shots) made the experience feel real, and wanted to build a digital experience replicating that.",
+  "what_it_does": "Once is a digital disposable camera for events (weddings, birthdays, corporate events): guests join an event 'film', take a limited number of shots that reveal later, and all photos gather into one shared album. Pricing scales with number of guests (e.g. 10 people ~$2, 150-person wedding ~$50).",
+  "customer_acquisition": {
+    "cold_start": "Pre-validation before building: built a quick web-app version in 1-2 weeks and used it at a friend's Halloween party with printed invitation codes (it broke many times but proved people loved one shared album). Then secured commitments — going through personal network and cold outreach — to get 10+ events scheduled before writing production code.",
+    "primary_channel": "Cold DM outreach (Instagram hashtags) + personal network",
+    "channels": [
+      {
+        "channel": "Personal network",
+        "what_they_did": "Opened X, LinkedIn, and Instagram/Facebook friend lists in three tabs and went through every contact, circling everyone with a potential upcoming event. Got 4 friends to say they'd try it (Halloween party, birthday party, a wedding, a networking event).",
+        "why_it_worked": "Warm contacts with real upcoming events are the easiest first users to commit.",
+        "results": "4 friends committed to events",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold DM outreach (Instagram)",
+        "what_they_did": "Searched Instagram hashtags #wedding, #birthdayparty etc. and listed ~250-300 people cross-platform; wrote a simple 2-3 sentence cold message to grab attention and pitch the app for them to try.",
+        "why_it_worked": "Targeted people actively planning events (the exact use case); high volume of outreach.",
+        "results": "From ~250 people, ~15 replied and ~12 events were fixed for a single month",
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built media audience; leveraged personal social network and cold outreach.",
+    "content_strategy": "Advises going to wherever users live (Reddit, TikTok, YouTube) and doing heavy cold messaging — that validation channel becomes the future marketing channel. No specific ongoing content cadence shared for Once.",
+    "paid_vs_organic": null,
+    "referral_virality": "Inherent group sharing — every guest at an event is pulled into the shared album, exposing many people to the product per event (implied, not explicitly framed as a referral loop).",
+    "timeline": "First web version in 1-2 weeks; validated via Halloween party; $20-22K/month within 83 days of launch (launched December 2025); ~10-12K weekly active users by month 3.",
+    "what_failed": null,
+    "lessons": "Define a 'commitment metric' for yourself (a date + target number) and for users (a real commitment that proxies payment — for Once, event hosts actually using it at events). Exhaust your personal network; apply the 'mom test' to validate honestly. Build a crappy mock-up fast (2-3 days), go where users live, and cold-message heavily ('if you haven't been banned on these platforms at least twice, you haven't tried enough'). Brian's pre-code goal: 10 events with a real date and commitment."
+  },
+  "growth_tactics": "Commitment-metric validation (10 committed events before coding); exhaust personal network across all social platforms; high-volume cold DMs on Instagram via event hashtags; throwaway web MVP to validate, then rebuilt the real app.",
+  "challenges": "First web version broke many times during the Halloween party event; deliberately threw out the first version because consumer app design 'is a craft' requiring taste (they don't use AI for design).",
+  "outcome": "~$22K monthly revenue within 83 days of launch, ~300+ events in February and ~700 upcoming in March, ~10-12K weekly active users.",
+  "key_lessons": "Stop overthinking and just launch; spend time talking to users and build the first version in a week or two. In a world where anyone can build anything in an hour, the secret sauce is getting real commitments before finishing the product.",
+  "notable_quotes": [
+    "We made sure that people committed to this product before writing a single line of code.",
+    "If you haven't been banned in these platforms at least two times, you haven't tried enough.",
+    "Before writing a single line of code, I needed 10 events with an actual date, with an actual commitment that they would like to try using our product."
+  ],
+  "domain": "Consumer & Lifestyle",
+  "published": "2026-05-10",
+  "business_model_detail": "one-time (pay per event by guest count)"
+}

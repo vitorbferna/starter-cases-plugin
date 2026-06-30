@@ -1,0 +1,73 @@
+{
+  "id": "9WWvLj-NqEE",
+  "title": "My 2 apps made $1.5M",
+  "url": "https://www.youtube.com/watch?v=9WWvLj-NqEE",
+  "business_name": "Social Wizard, Clean Eats",
+  "founder_names": [
+    "Kletchi"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Social skills / Dating, Health & Fitness",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1.5M",
+    "period": "12 months",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Developer; builds with React Native and NestJS",
+  "tools_used": [
+    "React Native",
+    "NestJS",
+    "Firebase",
+    "Mixpanel",
+    "OpenAI / LLMs",
+    "ChatGPT",
+    "Render",
+    "Heroku"
+  ],
+  "summary": "Kletchi, a 22-year-old who moved to the US from Nigeria with $100, built two apps (Social Wizard and Clean Eats) that generated $1.5M in revenue within 12 months. His secret is distribution via micro/degenerate streamers using a 'show don't tell' viral content formula, with zero spend on traditional marketing.",
+  "idea_origin": "From a failed earlier social app (Casp), a girl he was texting inspired him to build a script using OpenAI LLMs to generate flirty replies. His high school friends loved it at homecoming, signaling real demand, so he polished it into Social Wizard.",
+  "what_it_does": "Social Wizard is an AI-powered app that helps guys improve social skills — take a screenshot of a girl's story and it generates flirty reply suggestions (selling confidence). Clean Eats lets you scan a food product barcode to see how it affects your skin or weight.",
+  "customer_acquisition": {
+    "cold_start": "First sale came in late January (~$10). Spent the next four weeks trying to crack distribution; made content himself to find what stuck, then found the viral format (screenshot a girl's story -> app generates reply).",
+    "primary_channel": "Micro-streamer / influencer 'show don't tell' viral content",
+    "channels": [
+      {
+        "channel": "Micro-streamer / influencer collabs",
+        "what_they_did": "After finding a working format himself, went to very small 'degenerate' micro streamers (videos done 100K-200K, no viral moments) who hit the target audience. Gave them the proven format to recreate: video starts with a pretty girl's story, creator says he doesn't know what to reply, uses 'the wizard app' to generate a flirty line — demoing the product naturally without selling. Took the winning format and scaled it across many creators and many videos repeatedly.",
+        "why_it_worked": "Distribution is a 'show don't tell' game — demoing the product so viewers see the value (they pause on a pretty girl, then wonder how to reply, then see the app answer) converts far better than selling. Micro streamers were cheap and hit the exact young male audience.",
+        "results": "One creator paid ~$120 produced a video that hit 2 million views and brought in tens of thousands of dollars. Social Wizard scaled to ~$60K/month; crossed $25,000 MRR after 1 month; ~$250,000 cash collected by month six; ~half a million cash that year; 600,000+ downloads.",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Self-made organic content (TikTok)",
+        "what_they_did": "Before working with creators, made content himself to find a format that 'kind of works.' Recommends creating pages and posting 3 videos/day across 2 accounts, scaling to 10-20+; favor TikTok over Instagram because it's easier to go viral on new accounts.",
+        "why_it_worked": "High volume makes virality deterministic rather than luck — 100 videos/day = 700/week; if one goes viral, it's earned.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; leveraged streamers' audiences. Once one creator's video works, use it to recruit more creators.",
+    "content_strategy": "Find the viral format yourself first, then scale via creators; post high volume (3/day per account, scaling to 10-20); use adjacent creators (Fortnite, reaction, prank streamers) who reach your audience rather than only niche-specific creators.",
+    "paid_vs_organic": "Hasn't spent a dollar on marketing in the last year — pays creators small flat fees ($120 example) rather than paid ads; ~90% of budget goes to marketing/creators. 'You can't get this on paid ad. You can't get this on UGC.'",
+    "referral_virality": null,
+    "timeline": "Launched early 2024; first $10 sale late January; cracked distribution ~4 weeks later; $3.5K MRR after 2 weeks of working formula; $25K MRR after 1 month; $250K cash by month six. Second app hit ~10K revenue within 2 weeks and was exited ~4 months later.",
+    "what_failed": "Earlier social app Casp (a few thousand users, 20,000+ pictures posted) eventually failed. Notes that reaching out to only 5-10 creators and quitting is a common mistake.",
+    "lessons": "Distribution is 'show don't tell' — demo the product, don't sell it. Virality is deterministic via volume, not luck. Work with creators is a volume game — you may need to reach out to 100 to find one that works. Use adjacent creators who hit your audience. Don't outsource content early; learn it yourself."
+  },
+  "growth_tactics": "Replicate the proven viral format across many creators and videos; extrapolate what you're really selling (confidence) for sharper positioning.",
+  "challenges": "Earlier app Casp failed; cracking distribution took weeks of experimentation.",
+  "outcome": "$1.5M revenue across two apps in 12 months; 700,000+ total downloads; Social Wizard on autopilot (~90%+ margins, 1-2K/month infra); Clean Eats exited to a UK-based company.",
+  "key_lessons": "In 2025, product development isn't enough — if you can't tell people about your product, don't build it. Distribution is deterministic, not luck. Education niche is massively overlooked. Extrapolate what you're truly selling.",
+  "notable_quotes": [
+    "Distribution is always a show don't tell game.",
+    "I paid this creator about $120 and the video hit 2 million views and brought in tens of thousands of dollars.",
+    "If you don't find a way to tell people about your product, then you might as well not even build a product."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-10-28",
+  "business_model_detail": "subscription (weekly ~$10, monthly ~$20, yearly ~$80 for Social Wizard)"
+}

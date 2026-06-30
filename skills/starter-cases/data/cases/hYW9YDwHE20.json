@@ -1,0 +1,73 @@
+{
+  "id": "hYW9YDwHE20",
+  "title": "My app failed, then I changed one thing, and made $80K",
+  "url": "https://www.youtube.com/watch?v=hYW9YDwHE20",
+  "business_name": "Canvas Mode (formerly Rabbit Holes AI)",
+  "founder_names": [
+    "Praneeth"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI productivity tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$80,000",
+    "period": "6 months",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Former software engineer (quit a $250K job); UX designer; builds with AI as co-founder",
+  "tools_used": [
+    "Cursor",
+    "Next.js",
+    "Electron",
+    "React",
+    "TypeScript",
+    "Cloudflare",
+    "Vercel",
+    "Vercel AI SDK"
+  ],
+  "summary": "Praneeth quit his $250K software engineering job to build apps. His app Rabbit Holes AI (now Canvas Mode), a canvas-first way to interact with AI models, got no traction as a subscription web app. After pivoting to a one-time-purchase desktop app with bring-your-own-keys, it made $80,000 in 6 months with ~1,200 paying users.",
+  "idea_origin": "While using ChatGPT, Perplexity, and Claude across many tabs (each better at different tasks), the UX designer in him found the experience broken and wanted to do it all in one tab — which evolved into a canvas/node-based AI interface.",
+  "what_it_does": "A canvas-first desktop app for power AI users to interact with AI models — branch conversations into nodes/forks instead of one linear thread, getting more out of the AI than linear chat apps.",
+  "customer_acquisition": {
+    "cold_start": "The original subscription web app launched with a free trial got some interest but never real dollars — he had no personal brand and his ICP (power AI users) was already saturated with AI subscriptions. The pivot to a one-time-purchase desktop app is what made people start paying.",
+    "primary_channel": "Twitter (organic, ICP-targeted)",
+    "channels": [
+      {
+        "channel": "Twitter (build in public / organic)",
+        "what_they_did": "Replied to conversations about AI interactions and the new age of AI, hinting toward his product rather than directly pitching 'buy my product.' Tailored landing page copy to his ICP (power AI users), calling them out in the H1 and multiple places.",
+        "why_it_worked": "Targeting the exact ICP in copy and joining relevant conversations (without hard selling) attracted the right users.",
+        "results": "~38,000 unique visitors to the site so far.",
+        "cost": "time investment",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Landing page / positioning",
+        "what_they_did": "Got the landing page right by nailing the ICP — copy completely tailored to power AI users, calling them out in the H1 and repeatedly on the page.",
+        "why_it_worked": "Correct ICP targeting makes the page resonate and convert the right visitors.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Explicitly lacked a personal brand, which he cites as a reason the initial subscription launch failed.",
+    "content_strategy": "Organic Twitter engagement hinting at the product within AI conversations.",
+    "paid_vs_organic": "Organic only (Twitter + landing page); no paid ads mentioned.",
+    "referral_virality": null,
+    "timeline": "First version (subscription web app) failed to get traction; after pivot, made $80,000 in the last 6 months; now ~1,200 users.",
+    "what_failed": "The subscription/freemium web app model failed — no traction and no real revenue, partly due to no personal brand and an ICP already saturated with AI subscriptions.",
+    "lessons": "Get your landing page right by nailing your ICP and calling them out directly in the copy. Engage in relevant conversations hinting at the product rather than hard-selling."
+  },
+  "growth_tactics": "Pricing pivot to a lifetime deal with bring-your-own-keys (offloading AI and server costs to users via a desktop app); price laddering ($29 under 100 users, $49 over 100, planning higher and a recurring model at ~1,200 users); early users got better deals and gave serious feedback.",
+  "challenges": "Initial subscription model got no traction; no personal brand; ICP saturated with subscriptions; spent years 'appealing to peers' instead of finding product-market fit.",
+  "outcome": "$80,000 gross (~$75K profit after refunds) in 6 months; ~1,200 paying users (60% lifetime, 40% one-time/renewable); ~38,000 unique visitors; planning move to recurring model.",
+  "key_lessons": "Every bootstrap business should offer a lifetime deal — it converts assumptions into cash and yields serious, helpful early users. For AI products, use bring-your-own-keys to offload costs. Don't start with a subscription model when bootstrapping. Focus solely on product-market fit, not impressing peers.",
+  "notable_quotes": [
+    "I would not recommend starting with a subscription model if you're bootstrapping.",
+    "I think every bootstrap business should do an LTD model.",
+    "As an entrepreneur, your goal is to find product market fit as soon as possible."
+  ],
+  "domain": "Productivity",
+  "published": "2025-10-08",
+  "business_model_detail": "one-time purchase / lifetime deal (bring-your-own-keys), moving toward recurring"
+}

@@ -1,0 +1,77 @@
+{
+  "id": "TNZmNIYv050",
+  "title": "Faceless: From Immigrant to $1M/Year",
+  "url": "https://www.youtube.com/watch?v=TNZmNIYv050",
+  "business_name": "Baked",
+  "founder_names": [
+    "Nick Buzz",
+    "Alex"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Design / UI Design Subscription",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1.2M",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "professional designer (animation/design background); not described as a coder",
+  "tools_used": [
+    "X (Twitter)",
+    "Dribbble",
+    "Gumroad (implied for design kits)"
+  ],
+  "summary": "Nick Buzz, an anonymous designer on X, went from immigrant freelancer to making $1.2M/year with an anonymous online design business. After juggling many small projects, he and his partner Alex launched Baked, a premium monthly design subscription agency, which scaled from $0 to $24K MRR in its first real month and on toward $160K. He built it all anonymously by aggressively marketing on X through 'roast' design critique posts.",
+  "idea_origin": "After running many small design products and burning out from 10-12 projects, his collaborator Alex suggested starting a design subscription agency (Baked). Nick was initially skeptical the market needed another design subscription agency.",
+  "what_it_does": "Baked is a premium full-service design subscription agency where clients pay a monthly recurring fee (e.g., ~$4,317/month) for design work.",
+  "customer_acquisition": {
+    "cold_start": "Nick built an audience on X by quote-tweeting other people's posted landing pages and 'roasting' them, showing improvements he'd make. This demonstrated his skill publicly. The very first Baked client came from a 'tiny UI' post Nick had made (which he considered his worst product) - the lead booked a call and became the first client at ~$4,317/month.",
+    "primary_channel": "Existing social following on X (Twitter), built through roast/critique content",
+    "channels": [
+      {
+        "channel": "X (Twitter) content - roasting/critique",
+        "what_they_did": "Took other people's posted landing pages, quote-tweeted them with 'roasted' and added improvements he thought he made; posted aggressively and authentically; also posted a 'tiny UI' breakdown.",
+        "why_it_worked": "People could see he could actually do the work; being aggressive, having a tone that brings people in, and being okay with controversy worked; built credibility and trust while anonymous.",
+        "results": "Lots of quote tweets and visibility; first paying Baked client came from a 'tiny UI' post; Baked scaled $0 -> $24K MRR (first month), then $48K, $94K, $110K, $120K, $160K, then settled ~$100-120K.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Productized design kits / digital products",
+        "what_they_did": "Launched a design kit of ~50 landing pages for $9; then sold individual landing pages escalating from $50 up to $300.",
+        "why_it_worked": "Low-priced validated offers gave assurance he could make money and warmed up the audience for higher-ticket services.",
+        "results": "People bought the $9 kit; made around $6,000-$7,000 in one month at peak from selling landing pages.",
+        "cost": "free / time investment",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Dribbble (earlier freelancing)",
+        "what_they_did": "Earlier in his career, a developer found him on Dribbble and recommended him to a client.",
+        "why_it_worked": "Portfolio visibility led to inbound referral.",
+        "results": "Landed a client on first day of university that paid $3,200 and stayed 3.5 years (~$80-90K/year freelancing).",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes - he built an anonymous X audience from scratch via roast/critique content; this audience became the distribution engine for his digital products and then the Baked agency.",
+    "content_strategy": "Frequent, aggressive, authentic posting on X: quote-tweet 'roasts' of others' designs showing improvements, plus design breakdowns like 'tiny UI'. Advice: be authentic, tell your story, interact with people, build community.",
+    "paid_vs_organic": "Fully organic via X content; no paid acquisition mentioned.",
+    "referral_virality": null,
+    "timeline": "Baked made its first money end of July, then $24K MRR in August, scaling monthly thereafter. Audience/product building happened over the preceding months after he left Meta.",
+    "what_failed": "Early premium pricing on Baked didn't take off right away - no one wanted to pay $2,000-$6,000 initially, so they went back to roasting to build demand. His earlier strategy of many simultaneous projects (10-12) led to burnout and lack of focus.",
+    "lessons": "You constantly have to market yourself, be out there and aggressive, and it's okay to be controversial. Start anonymous/faceless if you want, but be authentic, tell your story, interact, and build a community. Focus on one thing rather than spreading across many projects."
+  },
+  "growth_tactics": "Building an anonymous personal brand on X via roast content; laddering from free content to cheap products ($9 kit) to higher-ticket landing pages to a premium monthly subscription agency; hiring one full-time plus part-time freelancers as it scaled.",
+  "challenges": "Immigrant journey with no money and language barriers; burnout from working 16-20 hour days across 10-12 projects; initial premium pricing not selling; doing it all anonymously to avoid family/social judgment.",
+  "outcome": "Baked grew to ~$120-160K MRR (~$1.2M/year); Nick works with Alex plus a small team (one full-time, a few part-time freelancers); much improved quality of life.",
+  "key_lessons": "Never doubt yourself, trust the process, don't spread yourself across too many projects, and it's okay to start faceless as long as you're authentic and build community. Take the leap.",
+  "notable_quotes": [
+    "I'm an anonymous designer on X and I make $1.2 million a year",
+    "You constantly have to market yourself. You have to be out there. You have to be aggressive... It's okay if you're controversial. It works.",
+    "In August, we took it to $24,000 monthly recurring revenue. Next month we made 48,000 recurring revenue, 94,000, 110, 120, 160"
+  ],
+  "domain": "Design",
+  "published": "2024-09-01",
+  "business_model_detail": "subscription (monthly recurring design service)"
+}

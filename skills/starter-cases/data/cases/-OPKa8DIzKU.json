@@ -1,0 +1,85 @@
+{
+  "id": "-OPKa8DIzKU",
+  "title": "My Apps Failed Until I Discovered This Playbook ($35K/month apps)",
+  "url": "https://www.youtube.com/watch?v=-OPKa8DIzKU",
+  "business_name": "Drop Magic (also Minea, Influspy)",
+  "founder_names": [
+    "Loic"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "E-commerce / Dropshipping tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$45K MRR (Drop Magic); Minea peaked at $750K MRR",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Developer; builds MVPs himself with Cursor and Claude Code",
+  "tools_used": [
+    "Supabase",
+    "Next.js",
+    "Vercel",
+    "Sentry",
+    "Trigger.dev",
+    "Cursor",
+    "Claude Code",
+    "Nano Banana",
+    "Gemini",
+    "OpenAI",
+    "Blime",
+    "Loops"
+  ],
+  "summary": "Loic, a French founder, spent his first 5 years building a SaaS nobody used, then built three successful e-commerce SaaS apps (Influspy, Minea, Drop Magic) each reaching at least $35K MRR within their first month, all bootstrapped. His repeatable playbook is distribution through YouTube creators as paid promoters or equity co-founders.",
+  "idea_origin": "After 5 wasted years building a SaaS no one used, an e-commerce owner came to him with a problem that turned out to be widespread. He validated each idea with the lowest-risk path: a newsletter (initial traction), then a no-code app (product-market fit), then a real app to scale.",
+  "what_it_does": "Influspy helped e-commerce businesses spot the best influencers on Instagram/Snapchat. Minea helps dropshippers and e-commerce businesses detect winning products/market opportunities. Drop Magic creates online stores for beginners with AI.",
+  "customer_acquisition": {
+    "cold_start": "Validated with the lowest-risk path: started with a newsletter to validate initial traction, then a no-code app to validate product-market fit, then built the real app. Distribution then driven via YouTube creators.",
+    "primary_channel": "YouTube creators (paid promoters and equity co-founders)",
+    "channels": [
+      {
+        "channel": "YouTube creator partnerships",
+        "what_they_did": "4-step system: (1) Find creators — search YouTube keywords, study competitors' creators (micro vs. big, trend videos vs. integrations). (2) Vet using two metrics: engagement rate (views/followers, should be >10%) and 100+ comments/video, plus whether they've worked with a brand 3+ times (repeat = profitable). (3) Reach out via a 7-email campaign each with a different angle, plus Instagram and Twitter DMs. (4) Deal making — usually a fixed fee + commission; always lowball initial offer by 30% and offer two packages (more upfront/lower commission vs. less upfront/higher commission). Test with one video first; if numbers are green (break-even within a month), do a 3-4 video package. Worked with 500+ creators across Minea and Drop Magic.",
+        "why_it_worked": "YouTube long-form lets creators show how they use the app over time; outcomes are predictable (guaranteed minimum views), content keeps converting for years (3-year-old videos still convert) and aids organic/SEO, and long-form can be repurposed into shorts and ads. It's a conversion machine vs. TikTok which is awareness-only.",
+        "results": "More than 60% of new customers come from YouTube; worked with 500+ creators.",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Creator as equity co-founder",
+        "what_they_did": "Brought a successful creator (e.g., Batistan for Drop Magic) into the founding team with equity to derisk distribution. The creator is a power user providing product insights, sells/explains the features on their platform, and lets the team iterate fast on scripts, funnels, pricing, and marketing angles with free videos to find the 'secret sauce' before replicating with other paid creators.",
+        "why_it_worked": "Derisks both product and distribution; a creator co-founder secured ~10K MRR up front (e.g., Batistan), provides front-row community feedback, and unlocks proven unit economics to scale with other creators.",
+        "results": "Knew a creator co-founder would secure ~10K MRR; with 10K MRR you can spread to other creators and run ads.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Newsletter (validation)",
+        "what_they_did": "Started with a newsletter to validate initial traction before building.",
+        "why_it_worked": "Lowest-risk way to confirm interest before building.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leverages creators' audiences rather than a personal audience; uses creator co-founders' communities.",
+    "content_strategy": "YouTube long-form integrations and trend videos with 500+ creators; repurpose long-form into short form and ads.",
+    "paid_vs_organic": "Primarily paid creator partnerships (fixed fee + commission) plus equity co-founders; YouTube preferred over TikTok because TikTok is awareness-only while YouTube converts.",
+    "referral_virality": null,
+    "timeline": "Influspy hit 20K MRR in 2 months; Minea peaked at $750K MRR within 2 years; Drop Magic growing to 45K MRR within first 4 months. (Preceded by 5 years building a SaaS nobody used.)",
+    "what_failed": "Spent the first 5 years building a SaaS that literally no one used (zero customers, zero MRR); launched 10+ SaaS companies, most of which failed; notes TikTok is good for awareness but doesn't convert.",
+    "lessons": "Distribution beats product obsession — partner with YouTube creators as promoters or co-founders. Vet creators by engagement rate (>10%) and repeat brand deals (3+). Test with one video, then package. Lowball initial offers 30% and offer two risk-tiered packages. Bring a creator co-founder to derisk distribution."
+  },
+  "growth_tactics": "Repeatable playbook across apps; creator co-founders for derisking distribution and fast iteration; test-then-package deals; repurpose long-form into shorts/ads.",
+  "challenges": "5 years building a SaaS nobody used; 10+ SaaS launched, most failed; emotional attachment to projects wasting years.",
+  "outcome": "Three successful bootstrapped SaaS each $35K+ MRR in their first month; Minea peaked at $750K MRR; Drop Magic at 45K MRR within 4 months; now focused full-time on Drop Magic.",
+  "key_lessons": "Don't get emotionally attached to a project — use deadlines and milestones as the only source of truth. Be a problem solver, not just a builder. Distribution via creators is the repeatable engine.",
+  "notable_quotes": [
+    "More than 60% of our new customers come from YouTube.",
+    "Guess who can do distribution? Creators.",
+    "Don't get emotionally attached to a project. Just use simple deadlines and milestone as the only source of truth to carry on or not."
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2025-11-30",
+  "business_model_detail": "subscription"
+}

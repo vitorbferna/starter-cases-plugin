@@ -1,0 +1,93 @@
+{
+  "id": "WGVxAmmJUmY",
+  "title": "The Underdog: From $10/hr to $1.5M/Year",
+  "url": "https://www.youtube.com/watch?v=WGVxAmmJUmY",
+  "business_name": "ShipFast",
+  "founder_names": [
+    "Marc Lou"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Developer Tools",
+  "business_model": "One-time / Product sales",
+  "revenue": {
+    "amount": "$80,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Software engineer (trained engineer in a family of engineers); builds and ships apps himself",
+  "tools_used": [
+    "Stripe",
+    "Twitter",
+    "TikTok",
+    "Instagram"
+  ],
+  "summary": "Marc Lou spent ~5 years and 30 failed startups before building ShipFast, a reusable code boilerplate that lets developers ship apps fast, sold as a one-time purchase. It hit ~$40,000 in its first month and grew to around $80-135K/month, helping him reach $1.5M/year as a solopreneur. His turnaround came from building tiny painkiller apps fast, validating before building, and aggressive launch-focused viral marketing.",
+  "idea_origin": "After building 10-15 small products, Marc realized he was repeating the same setup every time (landing page, deploy, payment button, email, account creation). He built a reusable code base in under a week to speed up his own projects, then decided to put a price tag on it and sell it to other developers.",
+  "what_it_does": "ShipFast is a code boilerplate/starter kit that bundles the repetitive plumbing of launching a web app (landing page, payments, emails, auth/accounts) so developers can ship new products fast.",
+  "customer_acquisition": {
+    "cold_start": "He shipped ShipFast and went skating; came back after 2 hours to find he'd made $500 (a week's worth of prior earnings). The next day he made ~$3,000-4,000. The initial boost came from his launch to the small following he'd built by publicly documenting his building journey.",
+    "primary_channel": "Public build-in-public audience on Twitter + viral launch content",
+    "channels": [
+      {
+        "channel": "Build in public (Twitter)",
+        "what_they_did": "While shipping his stream of apps, he shared everything publicly so that even if a product failed, he'd build a following he could reuse to get eyeballs on the next project — never starting from zero. He made playful viral skits (e.g., putting himself on a podcast with Joe Rogan or in a movie with Leonardo DiCaprio) so people felt he was having fun.",
+        "why_it_worked": "An owned, accumulating audience gives every new launch instant distribution. The fun/playful content felt authentic and spread.",
+        "results": "Revenue went from ~$1,000/month to ~$4,000/month with the viral skits approach; ShipFast first month ~$40,000",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Launch (focused viral launch)",
+        "what_they_did": "Adopted a new approach of focusing on the launch part of each product — putting maximum effort into getting as many eyeballs as possible at launch.",
+        "why_it_worked": "Concentrating attention at launch creates an initial spike that compounds.",
+        "results": "ShipFast: ~$50K month 1 → ~$85K month 1 of growth → ~$135K (months 2-3)",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Free tools marketing",
+        "what_they_did": "Built free tools (e.g., a logo generator) with a banner on the right side saying 'are you building a startup? ship it fast with ShipFast,' driving traffic to the product.",
+        "why_it_worked": "Free tools attract the exact target audience (developers/builders) and funnel them to the paid product.",
+        "results": "Contributed to growth from ~$50K/month upward",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube (Starter Story episode)",
+        "what_they_did": "A YouTube episode that came a bit later added significant revenue to ShipFast.",
+        "why_it_worked": "Broad exposure to a relevant builder audience.",
+        "results": "Helped push revenue from ~$50K to ~$85K then ~$135K/month",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold email (earlier escape-room SaaS validation)",
+        "what_they_did": "For an earlier idea (a tool to help escape-room businesses get customers), a marketer friend told him to sell before building. He sent cold emails, got on a call with a business in Australia, and closed his first-ever paying customer (sent the invoice on the call).",
+        "why_it_worked": "Selling before building validated demand and produced his first internet dollar.",
+        "results": "First paying customer; that viral-bot-style project later grew to ~$1,000/month then ~$4,000 MRR",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — he deliberately built a following by documenting his journey publicly across years and failed apps, so each new launch had a reusable audience and he never started from zero.",
+    "content_strategy": "Build in public; share on the platform you're most comfortable with (text → Twitter, video → TikTok, images/stories → Instagram). Make playful, fun viral content (skits). Focus effort on the launch.",
+    "paid_vs_organic": "Organic — build-in-public audience, viral launches, free tools, and earned media (YouTube). No paid ads emphasized.",
+    "timeline": "~5 years and ~30 failed startups before ShipFast; ShipFast made ~$500 in first 2 hours, ~$40,000 in first month, then scaled to ~$80-135K/month.",
+    "what_failed": "His earliest 'Tinder for sports lovers' app (spent a year, never launched — couldn't build it); a 6-month VC AI startup that got zero customers; selling couples' gloves (sold ~30 in the street, made zero via Facebook ads because he was bad at them). His physical-business SaaS went from $4,000 MRR to zero overnight when COVID closed those businesses.",
+    "lessons": "Start — make the smallest version of your app as fast as you can; overthinking blocks the first step. Build painkillers (solving real pain) over vitamins (nice-to-have) because they're far easier to sell. Validate by selling before building. Share publicly to accumulate an audience. Pick the content medium you're comfortable with.",
+    "referral_virality": null
+  },
+  "growth_tactics": "Ship many small painkiller apps fast with paywalls; reuse code/templates; focus on the launch for maximum eyeballs; build a reusable public audience; use free tools as funnels.",
+  "challenges": "~5 years of failure with no income or savings, living in a cockroach-infested 12 sqm apartment; a year wasted on an unbuildable app; a VC AI startup with zero customers; COVID wiping his $4,000 MRR to zero in 24 hours; a breakdown (crying, punching a wall) that led him to take a $9,000/month software job before getting fired and returning to entrepreneurship.",
+  "outcome": "ShipFast reached ~$80-135K/month; Marc makes $1.5M/year as a solopreneur after 30 failed startups.",
+  "key_lessons": "Each failure is a learning, not a failure, unless you quit — make small bets repeatedly until one works. Don't spend months on a product, don't raise money, don't hire employees. Build painkillers, ship fast, and the day product-market fit hits you can feel it (customers chase you to pay).",
+  "notable_quotes": [
+    "I failed 30 startups around that but if you don't quit then at some point you'll win it's just a matter of not quitting before you win",
+    "I came back home opened my stripe dashboard like after 2 hours of skate I was like I made 500 bucks which is what I would make in like a week",
+    "start make the smallest version of your app as fast as you can"
+  ],
+  "domain": "Developer Tools",
+  "published": "2024-08-05",
+  "business_model_detail": "one-time purchase (code boilerplate)"
+}

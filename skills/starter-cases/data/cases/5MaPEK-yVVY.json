@@ -1,0 +1,89 @@
+{
+  "id": "5MaPEK-yVVY",
+  "title": "I Make $845,601 Writing This Online...",
+  "url": "https://www.youtube.com/watch?v=5MaPEK-yVVY",
+  "business_name": "Marketing Examined (Examined newsletters)",
+  "founder_names": [
+    "Alex Garcia"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Marketing / Newsletters",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": "$845,601",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Non-technical; professional marketer/writer; learned newsletter growth at The Hustle",
+  "tools_used": [
+    "Zapier",
+    "Notion",
+    "Slack",
+    "ESP (email service provider)",
+    "Twitter/X",
+    "Beehiiv",
+    "ConvertKit",
+    "SparkLoop"
+  ],
+  "summary": "Alex Garcia, based in Austin, makes about $845,601/year writing five marketing newsletters (Marketing Examined, Content Examined, Social Examined, Landing Page Examined, DTC Examined) with ~150-160K total subscribers. He monetizes mainly through ad sponsorships (~$65-70K/month) plus services/products, and grew primarily via Twitter threads.",
+  "idea_origin": "Alex was a fan of The Hustle, saw a job opening, applied, and got in to learn how to grow and scale a newsletter/media company. He gave himself a timeline, went hard on Twitter as his distribution channel, then applied the HBR (Harvard Business Review) concept to marketing, creating Marketing Examined.",
+  "what_it_does": "Publishes five marketing-focused email newsletters that research and break down marketing campaigns and tactics, monetized via ad sponsorships and a services arm being spun into a product.",
+  "customer_acquisition": {
+    "cold_start": "Used 'hand-to-hand combat': unscalable tactics to get the first 100-1,000 subscribers - DMing people on LinkedIn/Twitter/Instagram, reaching out to Facebook friends, getting friends to push it, and running small giveaways that each add 10-15 subscribers.",
+    "primary_channel": "Twitter/X threads (content marketing) driving subscribers to the newsletter",
+    "channels": [
+      {
+        "channel": "Twitter/X (content marketing / threads)",
+        "what_they_did": "Made Twitter his primary distribution channel; wrote 50 marketing threads over 50 days (one piece of marketing content daily), segueing readers to the newsletter with various CTAs he tested.",
+        "why_it_worked": "Consistent valuable threads grew his following fast and fed the newsletter; he learns which content the algorithm favors and pushes",
+        "results": "Went from ~500 to 40,000 Twitter followers; grew newsletter from ~2,000 to 8-9,000 subscribers during that 50-day period",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Hand-to-hand combat (manual outreach)",
+        "what_they_did": "DMed people on LinkedIn/Twitter/Instagram, reached out to Facebook friends, had friends share, and ran small giveaways to get the first subscribers.",
+        "why_it_worked": "Unscalable personal outreach is how you get the first 100-1,000 subscribers when you have no audience",
+        "results": "Adds ~10-15 subscribers per tactic",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid acquisition (Facebook, Instagram, TikTok, Reddit ads)",
+        "what_they_did": "Runs paid ads across Facebook, Instagram, TikTok, and Reddit; tests CTAs on Twitter threads first, then uses what works as the basis for paid campaigns.",
+        "why_it_worked": "Scalable channel once winning CTAs/creative are validated organically",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Newsletter cross-promotion (SparkLoop/Beehiiv/ConvertKit)",
+        "what_they_did": "Uses cross-promotion platforms (SparkLoop, Beehiiv, ConvertKit) where he sets a budget (e.g., $10K/month) to piggyback on other newsletters' audiences.",
+        "why_it_worked": "Scalable, paid way to grow by tapping aligned newsletters' subscribers",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built a large Twitter following (~40K) that serves as top-of-funnel for the newsletters; the newsletter itself is top-of-funnel for products/services",
+    "content_strategy": "'Buffet marketing' - try many growth tactics, then hone in on the one or two driving growth; daily Twitter threads; finds content via most-shared-article tools and Twitter advanced search for hidden marketing campaigns nobody covers",
+    "paid_vs_organic": "Three main channels: organic content (Twitter threads), paid acquisition (Facebook/Instagram/TikTok/Reddit ads), and paid newsletter cross-promotions; tests CTAs organically before scaling with paid",
+    "referral_virality": null,
+    "timeline": "Learned at The Hustle (gave himself ~1 year 2 months); 50 threads in 50 days drove early growth; now ~150-160K total subscribers",
+    "what_failed": null,
+    "lessons": "Get your first 100-1,000 subscribers with unscalable 'hand-to-hand combat' (DMs, friends, giveaways). Then use 'buffet marketing' - sample many tactics and double down on what 10x's. Write consistently (e.g., 50 threads in 50 days). A newsletter is top-of-funnel for everything else you build."
+  },
+  "growth_tactics": "Sequence: hand-to-hand combat -> buffet marketing -> optimize/scale/refine; daily Twitter threads; cross-promotion budgets via SparkLoop/Beehiiv/ConvertKit; treat newsletter as top-of-funnel for products/services; hire niche writers (find them deep in Google search result pages).",
+  "challenges": "Finding and retaining good writers is difficult; constantly needing fresh, uncovered content; building distribution from zero.",
+  "outcome": "~$845,601/year; ~150-160K total subscribers across five newsletters; ~$65-70K/month from sponsorships plus a $15-20K services arm being turned into a product.",
+  "key_lessons": "Newsletters can scale to eight or nine figures (e.g., Morning Brew, The Hustle) and are powerful top-of-funnel for any other business. Get first subscribers via unscalable outreach, then double down on what 10x's. Monetize via sponsorships (a 10K-subscriber list can charge $1,000+ per ad) and/or paid tiers. Be intentional with the jobs and projects you give your time to.",
+  "notable_quotes": [
+    "The part that nobody talks about with newsletters is top of funnel for anything else you want to build.",
+    "I wrote 50 marketing threads over 50 days... I went from like 500 followers on Twitter to 40,000... I grew my newsletter from I think it was like 2,000 Subs to like eight or nine thousand Subs.",
+    "If you have 10,000 Subs you could sell anything for over a thousand dollars and people will pay for it."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2023-07-11",
+  "business_model_detail": "ads (newsletter sponsorships) + services/products"
+}

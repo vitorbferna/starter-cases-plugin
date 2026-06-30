@@ -1,0 +1,80 @@
+{
+  "id": "KpVPST_P4W8",
+  "title": "I Make $60K/Month with 4 Apps",
+  "url": "https://www.youtube.com/watch?v=KpVPST_P4W8",
+  "business_name": "Rummer / Parakeet AI / Optivase / Parakeet AI Apply Agent",
+  "founder_names": [
+    "Yuri"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Mixed: Automotive gadget, AI interview assistant, web A/B testing",
+  "business_model": "Mixed / Multiple streams",
+  "revenue": {
+    "amount": "$60,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Technical; software developer, ex-Microsoft engineer; builds products himself (Next.js/React)",
+  "tools_used": [
+    "Next.js",
+    "React",
+    "Speechmatics",
+    "ChatGPT",
+    "TikTok",
+    "Instagram",
+    "YouTube"
+  ],
+  "summary": "Yuri, a developer and ex-Microsoft engineer, runs four businesses totaling $60,000/month: Rummer (a fake-engine-sound OBD2 device), Parakeet AI (real-time AI interview assistant), Optivase (A/B testing tool for Webflow), and Parakeet AI Apply Agent (AI that applies to jobs). His growth engine is organic short-form video, with 200M+ views driving Rummer's sales.",
+  "idea_origin": "While building Shopify stores for e-commerce brands and buying a used car, Yuri played with a car diagnostics device, discovered it could read live RPMs, and realized he could use that to generate fake engine sounds through the speakers and sell it as a fun, controversial, marketable device.",
+  "what_it_does": "Rummer: an OBD2 device that generates fake engine sounds through car speakers. Parakeet AI: a real-time AI interview assistant (transcribes and generates answers via ChatGPT) for job interviews. Optivase: a B2B A/B testing tool for Webflow. Apply Agent: an AI agent that applies to jobs for you.",
+  "customer_acquisition": {
+    "cold_start": "For Rummer, Yuri found a content-creator co-founder by sending hundreds of cold emails to TikTok creators pitching his product; one (Urban) believed in it, and Urban's second video went viral, kicking off the organic short-form engine. First month did ~$700, second ~$4,000, third ~$12,000.",
+    "primary_channel": "Organic short-form video content (TikTok, Instagram, YouTube)",
+    "channels": [
+      {
+        "channel": "Organic short-form content (TikTok/Instagram/YouTube)",
+        "what_they_did": "Makes funny short videos for an inherently interesting/controversial product; batches content by combining ~3 hooks x 5 main parts x 3 endings to mass-produce variations, then remakes whatever concept works.",
+        "why_it_worked": "An interesting, funny, controversial product sparks interest in a 10-second video and goes viral by itself; only constraint is willingness to work hard and make the right content; great for compulsive-buy products",
+        "results": "200M organic short-form views in a year -> ~600,000 page visits -> 6,000+ orders -> ~$300,000 revenue (Rummer); started $700 / $4,000 / $12,000 in first three months",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (Facebook, Google)",
+        "what_they_did": "Tested Facebook ads and Google ads for the businesses.",
+        "why_it_worked": "Did not work; most paid channels are saturated, hard for a newcomer to break through profitably",
+        "results": null,
+        "cost": "paid",
+        "verdict": "failed"
+      },
+      {
+        "channel": "Marketplace / App store organic (Webflow)",
+        "what_they_did": "For Optivase, most sales come organically from the Webflow app store, Google, and word of mouth.",
+        "why_it_worked": "Distribution built into the Webflow marketplace plus search and word of mouth for a B2B tool",
+        "results": "Optivase ~$6.5K MRR",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Partnered with a content-creator co-founder (Urban) on a revenue split to produce viral short-form content - aligning incentives rather than relying on a pre-built audience",
+    "content_strategy": "Batch-produces short-form videos using combinatorial hooks/main-parts/endings (e.g., 3x5x3); doubles down on concepts that work and remakes them repeatedly; leaves content creation mostly to his co-founder",
+    "paid_vs_organic": "Strongly favors organic short-form content over paid; says most paid channels (Facebook, Google) are saturated and didn't work; bet on organic short-form if starting today",
+    "referral_virality": "Product virality via inherently funny/controversial Rummer device that gets shared; word of mouth contributes to Optivase",
+    "timeline": "Rummer first three months: ~$700, ~$4,000, ~$12,000; 200M views and ~$300K revenue in the first year; Parakeet AI did $35K in last 30 days after ~6 months",
+    "what_failed": "Facebook ads and Google ads 'never really worked'; A/B testing the landing page wasn't worth it for a small team/low sales volume (better to make big sweeping changes)",
+    "lessons": "Bet on organic short-form content - with just a phone you can get millions of views that convert to thousands in revenue. Pick products that are compulsive buys and tell a good 10-second story (boring products won't spark interest on TikTok). Double down on whatever channel works. Match your monetization to how the product is used (credit-based vs subscription)."
+  },
+  "growth_tactics": "Pick one distribution channel with the highest chance, focus full attention for two months, then double down on what works; build MVPs fast (idea to first sale in ~2 weeks) since speed beats slower competitors; match monetization model to product nature (credit-based, no-subscription as a selling point); revenue-split co-founder partnership for content.",
+  "challenges": "As a programmer, learning marketing was as hard as building; juggling many contexts (niche technical work in the morning, TikTok hooks by evening); the long, uncertain, scary journey of entrepreneurship where many give up.",
+  "outcome": "Four businesses doing $60,000/month combined; Rummer sold 6,000 units / $300K in a year; Parakeet AI did $35K in the last 30 days; Optivase ~$6.5K MRR; Apply Agent ~$1,000 in its first two weeks.",
+  "key_lessons": "Marketing is as big and complex as building the product - many programmers quit when it's time to sell. You won't find ideas sitting on your sofa; be out there doing stuff. Build a viable MVP fast (speed = higher chance of success). Evaluate competition by whether you can build a better product or market better. Believe in yourself through a long journey.",
+  "notable_quotes": [
+    "I spent a lot of money on Facebook ads. It never really worked. I tried Google ads. It never really worked. And then the thing that worked really well was [organic short form content].",
+    "In the last year, we did about 200 million organic short form content views... over 6,000 orders, and altogether about $300,000 in revenue.",
+    "You will not come up with ideas randomly sitting on your sofa. You need to be out there doing stuff."
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2025-04-12",
+  "business_model_detail": "mixed (one-time hardware sale, credit-based, subscription)"
+}

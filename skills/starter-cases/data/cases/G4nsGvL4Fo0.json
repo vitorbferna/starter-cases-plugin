@@ -1,0 +1,86 @@
+{
+  "id": "G4nsGvL4Fo0",
+  "title": "I Make $15K/Month With 2 AI Apps",
+  "url": "https://www.youtube.com/watch?v=G4nsGvL4Fo0",
+  "business_name": "ResumeMaker.online and AICarousels.com",
+  "founder_names": [
+    "Fernando"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Design / productivity tools (resume builder, AI social media carousels)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$15,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Pro designer (not strong at coding by his own account); former agency owner; builds lean with no-code tools",
+  "tools_used": [
+    "Notion",
+    "Outseta",
+    "Product Hunt",
+    "Twitter",
+    "LinkedIn"
+  ],
+  "summary": "Fernando, a designer from Argentina living in Sweden, runs two solo SaaS products (ResumeMaker.online and AICarousels.com) making ~$15K MRR with 90%+ margins. After being fired from his 9-to-5, he went all in, built AI Carousels in a 10-day build-in-public challenge, and grew via Product Hunt and especially SEO (building ~30 free tools). His thesis: niche down on validated markets and sell time/simplicity.",
+  "idea_origin": "Scratches his own itch when he sees something time-consuming. Targets already-validated markets but does it a little differently/simpler. ResumeMaker simplified bloated resume builders (one button, instant preview); AI Carousels makes social media carousels without design skill.",
+  "what_it_does": "ResumeMaker.online is the easiest way to build your resume; AICarousels.com is an AI carousel generator that lets users create standout social media carousels even without design knowledge. Both run on a freemium model.",
+  "customer_acquisition": {
+    "cold_start": "Built AI Carousels in a public 'build in public' 10-day challenge with a barebones MVP, then launched on Product Hunt; despite concerns the launch went well and 5 users signed up and paid — the ultimate validation even though the product was super buggy.",
+    "primary_channel": "SEO (especially free tools as a complementary funnel)",
+    "channels": [
+      {
+        "channel": "SEO / free tools",
+        "what_they_did": "Built about 30 free tools complementary to each main product as natural extensions to bring in traffic; SEO became the main channel.",
+        "why_it_worked": "Free complementary tools bring organic traffic even if you're not an SEO expert; complement the core product.",
+        "results": "SEO is the main channel for both products",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Launched both products on Product Hunt; ResumeMaker won #1 Product of the Week.",
+        "why_it_worked": "Winning Product of the Week spread the word so quickly and generated many backlinks (helping SEO).",
+        "results": "ResumeMaker won #1 Product of the Week; AI Carousels got first 5 paying users at launch; many backlinks",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Building in public (Twitter, LinkedIn)",
+        "what_they_did": "Built in public and posted personally on Twitter and LinkedIn to spread the word.",
+        "why_it_worked": "Personal/authentic posts resonate, especially on LinkedIn.",
+        "results": null,
+        "cost": "free",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Affiliate program",
+        "what_they_did": "Launched an affiliate program for both products.",
+        "why_it_worked": null,
+        "results": "Working 'okay', in progress",
+        "cost": "paid (commission)",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Built ~30 free SEO tools as content/funnels; building in public posts on Twitter and LinkedIn.",
+    "paid_vs_organic": "Primarily organic (SEO, Product Hunt, building in public); affiliate program is the main paid-ish channel.",
+    "referral_virality": "Affiliate program for both products (in progress).",
+    "timeline": "Built AI Carousels MVP in a 10-day challenge; first 5 paying users at Product Hunt launch; relaunched ResumeMaker as SaaS earlier this year.",
+    "what_failed": "Earlier attempt at one perfect idea didn't work out; affiliate program only working 'okay' so far.",
+    "lessons": "Niche down as much as possible (a solopreneur only needs 0.1% of a market). Go after already-validated markets but be a little different (simpler, faster). Build barebones products so feedback tells you where to go. Sell time/simplicity, not the thing itself."
+  },
+  "growth_tactics": "Niche down on validated markets and differentiate by simplicity; build ~30 free SEO tools as funnels; launch on Product Hunt; reduce churn by expanding from one core message (carousels) into a broader tool package so people stay; fast, personal customer support turns frustrated users into loyal fans; switched from one-time to subscription for predictable revenue.",
+  "challenges": "Got fired from his 9-to-5 (raising the stakes); churn on AI Carousels is high; pricing was tricky (started at $9.99, now $4.95); one-time purchase model meant revenue 'goes back to zero' each time.",
+  "outcome": "~$15K MRR combined across two products, 90%+ profit margins, costs ~$1,000/month, solo with no co-founder (occasional freelancer); works ~4 hours a day.",
+  "key_lessons": "You don't need to be amazing at coding to ship a profitable product; B2C users just want something simpler/faster. Embrace being small and personal ('it's only me here'). Optimize for life, not revenue.",
+  "notable_quotes": [
+    "I only need 0.1% of the market and I'm good",
+    "I don't sell design I sell time that's that's the value that I provide",
+    "the ultimate validation is when you get paid for it"
+  ],
+  "domain": "Design",
+  "published": "2024-12-02",
+  "business_model_detail": "freemium subscription (also began ResumeMaker as one-time purchase, later relaunched as SaaS)"
+}

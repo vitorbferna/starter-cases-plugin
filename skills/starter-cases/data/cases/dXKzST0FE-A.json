@@ -1,0 +1,81 @@
+{
+  "id": "dXKzST0FE-A",
+  "title": "I Make $1.3M/Year With One Skill",
+  "url": "https://www.youtube.com/watch?v=dXKzST0FE-A",
+  "business_name": "DesignJoy",
+  "founder_names": [
+    "Brett"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Design (web/product/landing page design)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1.3 million",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Self-taught web/product designer (non-engineering); no employees or contractors ever",
+  "tools_used": [
+    "Figma",
+    "Webflow",
+    "Adobe",
+    "Shutterstock",
+    "Trello",
+    "Airtable",
+    "Product Hunt",
+    "Twitter"
+  ],
+  "summary": "Brett runs DesignJoy, a $1.3M/year productized design subscription service that he operates completely solo with zero employees. Clients pay ~$5,000/month for unlimited design requests handled async via Trello boards, no meetings. He built it in a day, launched on Product Hunt, and kept his full-time job until he was making $80K/month.",
+  "idea_origin": "He always wanted to freelance/start an agency. He came across another agency doing a productized subscription for graphic design and applied the same model to his strength (web/landing page/product design), making it the highest-quality option.",
+  "what_it_does": "Design as a subscription: clients subscribe to packages, get a Trello board to submit unlimited design requests worked one by one, fully async with no meetings or calls.",
+  "customer_acquisition": {
+    "cold_start": "Launched on Product Hunt (a one-page Webflow site built in ~6-7 hours plus a Trello board). Product Hunt's upvoting system and high traffic brought interest and clients right away.",
+    "primary_channel": "Twitter (building in public) for current leads; Product Hunt for the initial launch",
+    "channels": [
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Posted the newly built one-page site on Product Hunt at launch; leveraged its upvoting system and high daily traffic.",
+        "why_it_worked": "Product Hunt drives lots of high-intent traffic and even mild success yields immediate interest and clients.",
+        "results": "Got some interest and clients right away",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Twitter (building in public)",
+        "what_they_did": "Built a following on Twitter (~a year ago) and now generates most leads basically anytime he tweets; joined communities and built in public.",
+        "why_it_worked": "Audience built through building in public converts to leads.",
+        "results": "Primary means of leads today; spent $0 on marketing",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Communities",
+        "what_they_did": "Joined a bunch of communities and built in public after the Product Hunt launch.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "free",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "Built a mild Twitter following over about a year via building in public, which now generates most of his leads.",
+    "content_strategy": "Building in public, primarily tweeting on Twitter; was late to the platform but built a following.",
+    "paid_vs_organic": "100% organic; has never spent a penny on marketing.",
+    "referral_virality": null,
+    "timeline": "Built and launched DesignJoy in a single Saturday (~6-7 hours); ran it 3.5 years alongside a full-time job before quitting at $80K/month.",
+    "what_failed": null,
+    "lessons": "Niche down to the things you're fast at, bundle them into off-the-shelf packages with attractive pricing, and stand up a simple website. Release something minimally viable and see if it bites rather than spending months building."
+  },
+  "growth_tactics": "Productized service model (fixed-price unlimited requests, async, no meetings) lets one person serve ~20 clients; lead gen via Twitter building in public; launched fast and cheap via Product Hunt.",
+  "challenges": "Insecurity and fear it wouldn't last kept him in his full-time job far longer than needed, adding stress and splitting his effort.",
+  "outcome": "$1.3M/year design agency run completely solo with zero employees/contractors, ~20 clients, costs only $176/month to run; revenue doubled the month after he went full-time.",
+  "key_lessons": "Productize your skill: find what you're fast at, bundle it, price it attractively. Do the bare minimum to launch and validate. Believe in yourself; his lack of confidence cost him ~2 years.",
+  "notable_quotes": [
+    "I sell basically design as a subscription... it's about $5,000 a month",
+    "you haven't spent a penny on marketing",
+    "when I left my job to take on design Joy full-time it doubled the next month"
+  ],
+  "domain": "Design",
+  "published": "2023-05-17",
+  "business_model_detail": "subscription (productized service, ~$5,000/month per client, unlimited requests)"
+}

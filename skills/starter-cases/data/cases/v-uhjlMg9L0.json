@@ -1,0 +1,57 @@
+{
+  "id": "v-uhjlMg9L0",
+  "title": "I sold my company",
+  "url": "https://www.youtube.com/watch?v=v-uhjlMg9L0",
+  "business_name": "Starter Story",
+  "founder_names": [
+    "Pat Walls"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Entrepreneurship / Media / Education",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": null,
+    "period": null,
+    "type": "unknown"
+  },
+  "team": "team",
+  "technical_background": "technical; former developer at a startup",
+  "tools_used": [
+    "Stripe"
+  ],
+  "summary": "Pat Walls recounts building Starter Story from 6am Starbucks deep-work sessions while employed as a developer into a real company, then the emotional decision to sell it. Starter Story was acquired by HubSpot (a public company) for an undisclosed but life-changing amount.",
+  "idea_origin": "While working a stable six-figure developer job in NYC, he felt something was missing because he wasn't building something of his own. He started doing two hours of deep work each morning before work — writing, coding, sending emails, and interviewing founders — and watching Stripe revenue tick up.",
+  "what_it_does": "A media/education company telling stories of founders building businesses, with case studies and content to inspire and teach aspiring entrepreneurs (YouTube channel, interviews, membership/community).",
+  "customer_acquisition": {
+    "cold_start": "Showed up every morning at a Starbucks at 6am to do two hours of deep work before his job — writing, coding, sending emails, interviewing founders — and watched Stripe go from zero to a couple hundred dollars.",
+    "primary_channel": "Content (interviews / storytelling)",
+    "channels": [
+      {
+        "channel": "Content / Media",
+        "what_they_did": "Consistently shipped content, posted, interviewed founders, and coded every single day over years.",
+        "why_it_worked": "Slow compounding consistency — it never exploded overnight but accumulated until people noticed and revenue ticked up.",
+        "results": "Grew from a side project to a company acquired by HubSpot for a life-changing amount",
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built an audience over years through consistent content and founder interviews.",
+    "content_strategy": "Ship content constantly — posting, interviewing founders, and producing stories over many years.",
+    "paid_vs_organic": null,
+    "referral_virality": null,
+    "timeline": "Started ~8-10 years ago with deep-work sessions; quit his job with ~$12,000 to his name; grew slowly over years to a sellable company.",
+    "what_failed": "Early on it was messy — most months nothing moved and some months everything broke.",
+    "lessons": "Consistency compounds — keep showing up over a long enough number of days/months/years and your life can change, not from one lucky break."
+  },
+  "growth_tactics": "Daily consistent shipping; reinvested by hiring (first hire was his sister); building a business that doesn't depend entirely on the founder (which made it sellable).",
+  "challenges": "Quit his job with only ~$12,000; messy early years; the business became his entire identity and consumed him; the agonizing, emotional decision of whether to sell ('am I selling because it's right or because I'm tired?').",
+  "outcome": "Starter Story was acquired by HubSpot; team and mission to remain the same with more resources; deal was undisclosed but described as life-changing.",
+  "key_lessons": "Build something bigger than yourself that doesn't depend entirely on you; freedom was the beginning not the goal; consistency over years compounds; sometimes letting go lets the thing grow beyond you.",
+  "notable_quotes": [
+    "I kept coming back every single day refreshing Stripe, watching it go from zero to a couple hundred bucks",
+    "your life can change in just a few short years not because of one big lucky break but because you believed in yourself over a long enough number of days, months, and years for that to compound"
+  ],
+  "domain": "Education",
+  "published": "2026-02-23",
+  "business_model_detail": "subscription / membership + media"
+}

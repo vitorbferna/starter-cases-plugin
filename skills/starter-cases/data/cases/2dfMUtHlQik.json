@@ -1,0 +1,92 @@
+{
+  "id": "2dfMUtHlQik",
+  "title": "How I Built It: $400K/Month Mobile App (Gravl)",
+  "url": "https://www.youtube.com/watch?v=2dfMUtHlQik",
+  "business_name": "Gravl",
+  "founder_names": [
+    "Julian",
+    "Matias",
+    "Aaron"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Fitness",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$440,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Technical — software engineer (worked at startups and big tech like Atlassian); previously ran an influencer-marketing/agency business learning user acquisition",
+  "tools_used": [
+    "React Native",
+    "Expo",
+    ".NET",
+    "Next.js",
+    "React",
+    "Cursor",
+    "Meta Ads",
+    "TikTok Ads",
+    "CapCut"
+  ],
+  "summary": "Julian, a developer from Argentina, built Gravl — an AI fitness app for gym workouts — after finding existing apps (Fitbot) had bad/dangerous workouts. He launched via a Reddit post that got his first thousands of users, then scaled to over $400,000/month primarily through paid UGC ads, including cheaper Spanish-language ads in South America.",
+  "idea_origin": "Julian's previous startup had pivoted into an agency he didn't enjoy, but it taught him that fitness apps make a lot of money. A friend showed him Fitbot; using it, he found the workouts were weird and even dangerous, which triggered the idea to build 'Fitbot's UI/UX with an actual proper workout engine.'",
+  "what_it_does": "Gravl is an AI fitness app for strength training and gym workouts. It onboards users with detailed questions, generates custom workouts adapting to equipment/goals/frequency/recovery, has video content for exercises, a hard paywall before first use, and 24/7 human support chat. Over 70,000 subscribers.",
+  "customer_acquisition": {
+    "cold_start": "Julian posted a thread on Reddit about how he built the app (then called 'Gains AI'), sharing the technical specs. It got a couple hundred likes within the first couple hours and over 300,000 impressions, bringing in the first couple thousand users — many of them developers who liked tech and the gym. Their bug reports and feature requests confirmed product-market fit.",
+    "primary_channel": "Paid ads (Meta and TikTok, UGC creatives)",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Posted a 'how I built it' thread sharing the technical specs of the app to a developer audience.",
+        "why_it_worked": "Developers like tech and many feel intimidated by the gym, so the app appealed to them; the post resonated and drove huge reach.",
+        "results": "A couple hundred likes in the first couple hours, 300,000+ impressions, first couple thousand users",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (Meta / TikTok)",
+        "what_they_did": "Started running ads as soon as the subscription model was added; got a subscription within the first 10 minutes of activating ads. Uses mostly UGC and AI-generated video creatives, testing high volume and copying competitor ads found in Meta Ads Library.",
+        "why_it_worked": "UGC is king and AI videos are cheap to produce and easy to test; Meta Ads Library makes competitor winning ads public to copy.",
+        "results": "First subscription within 10 minutes of activating ads; roughly a third of revenue spent on ad running costs",
+        "cost": "paid — started under $50/day; now roughly 1/3 of revenue",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Spanish-language ads in South America",
+        "what_they_did": "Translated the app to Spanish and ran ads in South America where ad costs are much lower than the US.",
+        "why_it_worked": "Founders are Spanish-speaking; South American ads are cheaper with less competition than the expensive, competitive US market.",
+        "results": "Worked from the start up until today (spending less than $50/day initially)",
+        "cost": "paid — cheap (<$50/day early on)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Influencers / content creators",
+        "what_they_did": "Pay influencers/content creators as little as $50 for a piece of content to generate ad creative volume.",
+        "why_it_worked": "Low-cost way to produce the high volume of creatives that paid ads need.",
+        "results": null,
+        "cost": "paid — as low as $50/piece",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No major pre-built audience, but the founders' prior influencer-marketing/agency business gave them deep user-acquisition and ad expertise.",
+    "content_strategy": "UGC video ads and AI-generated videos edited with CapCut; high volume of creatives, copying what works in competitors' Meta Ads Library dashboards.",
+    "paid_vs_organic": "Reddit (organic) seeded the first users and PMF; paid ads (Meta/TikTok) are the dominant growth driver. Recommendation: validate first, then start small with paid ads.",
+    "referral_virality": null,
+    "timeline": "MVP took ~2-3 months; first users from Reddit; first paid subscription within 10 minutes of turning on ads; ~$440K/month two years after launch.",
+    "what_failed": "Working with influencers can be tough — they want a lot of cash and don't care how videos perform; the previous startup/agency was dragged on a year too long.",
+    "lessons": "Validate before spending on ads — confirm people will actually pay. Expand to cheaper ad markets (e.g., Spanish/South America). Start small ($50 influencer content, AI tools, CapCut). UGC is king. Copy competitors' winning ads from the public Meta Ads Library."
+  },
+  "growth_tactics": "Cloned a popular app's UX with a better workout engine; Reddit launch for PMF; scaled with cheap paid UGC ads and international (Spanish) expansion; strong in-app human support as a retention/growth driver.",
+  "challenges": "Building the complex custom-workout business logic (equipment, goals, frequency, gender, weight, age combinations) was the hardest part; knowing when to give up on the previous failing startup.",
+  "outcome": "Over $440,000 in revenue last month, 70,000+ subscribers, team grown to ~13-14 people two years after launch.",
+  "key_lessons": "Be proud of and passionate about what you build — it's easier to grind for free when you love it. Keep pushing and don't give up too soon, but also know when to quit a product that isn't working.",
+  "notable_quotes": [
+    "Last month, we made over $440K.",
+    "I'm a massive supporter of Reddit as a distribution channel.",
+    "Just copy what works for them and start like that. It'll probably work for you."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-11-13",
+  "business_model_detail": "subscription"
+}

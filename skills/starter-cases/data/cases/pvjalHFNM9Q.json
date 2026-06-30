@@ -1,0 +1,89 @@
+{
+  "id": "pvjalHFNM9Q",
+  "title": "How I Used Reddit to Build a $34K/Month SaaS",
+  "url": "https://www.youtube.com/watch?v=pvjalHFNM9Q",
+  "business_name": "Goji Berry AI",
+  "founder_names": [
+    "Roman"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Sales / Lead Generation",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$30,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical founder role — Roman is the marketing co-founder (originally a mechanical engineer who learned affiliate marketing and freelancing); previously built and sold a SaaS",
+  "tools_used": [
+    "Instantly AI",
+    "Outrank",
+    "Goji Berry AI",
+    "Calendly",
+    "Framer",
+    "ChatGPT",
+    "Nano Banana",
+    "Sales Navigator"
+  ],
+  "summary": "Roman, who previously scaled and sold a SaaS, co-founded Goji Berry AI — an intent-based LinkedIn outreach tool. Launched ~4-6 months ago, it surpassed ~$30K MRR, with Reddit as the key channel: a calculated system of storytelling posts generated 11M+ impressions, 40K+ visitors, and the first ~100 customers.",
+  "idea_origin": "After selling his first SaaS (Coco AI, scaled to 50K MRR), Roman analyzed what made it great and concluded it was the acquisition method — outreach. So he built Goji Berry AI around intent-based outreach.",
+  "what_it_does": "Goji Berry AI is an intent-based outreach tool that finds high-intent leads on LinkedIn (via signals like liking specific posts, interacting with competitors, recent fundraising/hiring) and automates personalized LinkedIn outreach with high acceptance/reply rates. Most users are on the $99 plan.",
+  "customer_acquisition": {
+    "cold_start": "Reddit was the main early channel. Roman wrote story-driven posts (e.g., 'I paid 5 influencers on LinkedIn to promote my SaaS — here's what $1,250 got me' and 'I got rejected from the Y Combinator interview'), always including proof and never putting the product directly in the post. These generated his first ~100 customers and 11M+ impressions.",
+    "primary_channel": "Reddit (storytelling posts)",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Tells stories from his daily life as a SaaS marketer (or any life event) to ChatGPT by voice, has it translate/correct into a post, and publishes story-driven posts with proof, never linking the SaaS directly (only triggering curiosity). Runs a calculated account system: fresh account per browser (Chrome/Firefox/Safari), profile pic + SaaS in bio, hides the feed, warms up 7-14 days with comments/upvotes before posting, varies the angle each post (redirect to YouTube/Twitter), gets 10+ upvotes in the first 10 minutes via a 15-marketer upvote group, and replies to every single comment.",
+        "why_it_worked": "Authentic stories with proof build trust and curiosity; early upvotes from the group rank posts higher; replying to every comment drives engagement and further ranking; omnipresence means leads already recognize him ('the Reddit guy') on demo calls, closing better.",
+        "results": "11M+ impressions, 40,000+ visitors; one post 160K views/543 upvotes → ~2,000 visitors → 10-15 clients; the YC-rejection post 179K views → ~15 clients; first ~100 customers",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold email",
+        "what_they_did": "Runs high-volume cold email via Instantly AI.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid — ~$800/month",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "LinkedIn outreach",
+        "what_they_did": "Uses his own Goji Berry AI for intent-based LinkedIn outreach.",
+        "why_it_worked": "Targets the warmest leads with tailored messaging, yielding above-industry acceptance/reply rates.",
+        "results": "Acceptance and reply rates way above industry",
+        "cost": "paid — ~$99/month (own tool)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "Uses Outrank for SEO.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid — ~$99/month",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "No major pre-built audience; built omnipresence and recognition through Reddit, so leads on other platforms already know him.",
+    "content_strategy": "Story-driven Reddit posts based on real daily events as a SaaS marketer, always with proof and never directly linking the product; created with ChatGPT (voice-to-post) and Nano Banana for graphics; varying the angle each post.",
+    "paid_vs_organic": "Reddit is the dominant organic driver; also runs paid cold email (Instantly ~$800/month), SEO (Outrank ~$99/month), and LinkedIn outreach.",
+    "referral_virality": null,
+    "timeline": "Four months ago at $0; now ~$30K MRR (~$24K shown); first ~100 customers from Reddit; SaaS launched ~6 months ago.",
+    "what_failed": "Some subreddits don't allow promotion and are almost impossible to post in (not worth posting there); new email + new Reddit account combo gets banned instantly.",
+    "lessons": "Reddit is the best early channel for SaaS users (great for first 10-100 customers and product feedback, not for scale). Tell stories with proof; never put your SaaS directly in the post. Warm up fresh accounts (one per browser) for 7-14 days, get 10+ upvotes in the first 10 minutes, reply to every comment, and vary the angle. Show proof to defuse negativity and block/ignore haters. Advertise the way you'd want to be advertised to."
+  },
+  "growth_tactics": "Calculated Reddit account warm-up and posting system; upvote pod of 15 marketers for early-rank momentum; AI (ChatGPT voice + Nano Banana) to produce posts/graphics fast; omnipresence so leads close better on demo calls.",
+  "challenges": "Not a native English speaker (uses ChatGPT to write posts); Reddit account bans and harsh negative comments ('you'll never make it'); some subreddits ban promotion.",
+  "outcome": "~$30K MRR (~$24K shown on dashboard) four months after starting from zero; 11M+ Reddit impressions, 40K+ visitors; previously sold first SaaS Coco AI (scaled to 50K MRR).",
+  "key_lessons": "Advertise the way you'd want to be advertised to — share authentic success stories (like Starter Story) because that's what triggers interest. Reddit is amazing for early validation and first customers, not for scale; rip the band-aid off and just post.",
+  "notable_quotes": [
+    "We've generated over 11 million views in just a few months.",
+    "never putting your SAS directly in the post. You can trigger curiosity by highlighting it.",
+    "you need at least 10 up votes in the first 10 minutes"
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2026-01-25",
+  "business_model_detail": "subscription"
+}

@@ -1,0 +1,70 @@
+{
+  "id": "LRX8TWC2hTM",
+  "title": "I Make $60K/Month From the Most Boring SaaS on the Internet",
+  "url": "https://www.youtube.com/watch?v=LRX8TWC2hTM",
+  "business_name": "Packager",
+  "founder_names": [
+    "Thomas"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "IT / DevOps (application deployment for Microsoft Intune)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$60,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Technical/IT background; deep expertise in Microsoft Intune; originally hand-coded the product before AI tools existed",
+  "tools_used": [
+    "Bubble.io",
+    "GitHub Actions",
+    "Microsoft Azure",
+    "monday.com",
+    "Microsoft 365"
+  ],
+  "summary": "Thomas built Packager, a browser-based tool that lets IT admins deploy applications to Microsoft Intune with one click. Born from his own boring day-job pain, it now makes ~$60,000/month, is 100% bootstrapped with a small team, and grew largely through Reddit and partnerships with Microsoft MVPs.",
+  "idea_origin": "Working with Microsoft Intune, Thomas found it could take ~an hour to package and verify an application. Searching forums, he saw many other IT admins with the same problem and existing solutions that were too technical or too expensive, so he built a cost-affordable browser-based tool to do one simple job: deploy applications.",
+  "what_it_does": "A browser-based tool that lets IT admins deploy software applications to Microsoft Intune with one click - selecting an app from a catalog or custom upload, packaging it on the backend, and deploying it to company devices.",
+  "customer_acquisition": {
+    "cold_start": "Once they had a working MVP, they launched it completely free on Reddit, judged to be the best place to reach IT admins. It gained traction quickly, drawing lovers, useful feedback, and some harsh critics.",
+    "primary_channel": "Reddit launch (initial) + Microsoft MVP partnerships (ongoing)",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Launched the product completely free on Reddit to reach the target IT-admin audience and gather feedback.",
+        "why_it_worked": "Reddit was where their niche IT-admin audience congregated; free launch lowered friction and gained quick traction",
+        "results": "Gained a lot of traction quickly; got early users and feedback",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Partnerships (Microsoft MVPs)",
+        "what_they_did": "After the beta, partnered with Microsoft MVPs who created demos of the product for their highly targeted audiences (e.g., YouTube videos).",
+        "why_it_worked": "MVPs reach a highly targeted, credible audience; content like a YouTube demo keeps generating customers years later ('planting seeds' with huge ROI)",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leveraged Thomas's own credibility/expertise in the Microsoft Intune community; partnered with established Microsoft MVPs' audiences",
+    "content_strategy": "Relies on partners (Microsoft MVPs) creating demo content (e.g., YouTube videos) that act as evergreen 'seeds' generating customers over time",
+    "paid_vs_organic": "Entirely organic (Reddit launch, MVP partnerships); no paid ads mentioned",
+    "referral_virality": null,
+    "timeline": "Reddit free launch -> early bug fixes -> introduced $25/month subscription -> MVP partnerships post-beta; reached ~$60K/month",
+    "what_failed": null,
+    "lessons": "Launch early and free where your target audience already is (Reddit). Charge early even at a low price to validate willingness to pay. Partner with specialists/influencers in your niche (Microsoft MVPs) for highly targeted, evergreen reach. Accept that some people will dislike what you built."
+  },
+  "growth_tactics": "Targeted smaller businesses overlooked by competitors who chased enterprises with millions of devices; charged a low ($25/month) subscription during beta to validate; continuous improvement loop from customer feedback; kept the team and costs small for high margins and freedom.",
+  "challenges": "Harsh/rude early feedback on Reddit; had to hand-code the product before AI coding tools existed; a deliberately boring, narrow niche.",
+  "outcome": "~$60,000/month (did $447K vs prior $910K reference for growth), 100% bootstrapped, small team, work-from-home with strong work-life balance.",
+  "key_lessons": "Build in an area where you already have credibility. Look for pain points, not ideas. Avoid competing with the masses - target smaller, overlooked audiences. Charge early even if the price is low. Optimize for freedom over scale-at-all-costs. Just start - speed matters because someone else could build your idea.",
+  "notable_quotes": [
+    "to the outside world, it's really boring, but now we're making about 60k a month.",
+    "We knew that Reddit would be the best place to do this. So, we launched the product completely free.",
+    "Step four is to charge early even if the price is low... There's no point chasing that idea if in the early stages no one's willing to pay for it."
+  ],
+  "domain": "Developer Tools",
+  "published": "2026-03-15",
+  "business_model_detail": "subscription (SaaS)"
+}

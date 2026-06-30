@@ -1,0 +1,86 @@
+{
+  "id": "SJOFUBNHYqU",
+  "title": "I make $120K/year from 3 mobile apps",
+  "url": "https://www.youtube.com/watch?v=SJOFUBNHYqU",
+  "business_name": "The Wellness Company",
+  "founder_names": [
+    "Pre"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Health & Wellness",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$120,000",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical-leaning (business background, dropped out of college); builds apps with AI tools (Claude Code, Xcode)",
+  "tools_used": [
+    "Figma",
+    "Claude Code",
+    "Xcode",
+    "Supabase",
+    "iMessage",
+    "RevenueCat",
+    "Sentry",
+    "PostHog",
+    "Linear",
+    "ChatGPT",
+    "CapCut",
+    "Framer",
+    "Lovable"
+  ],
+  "summary": "Pre runs The Wellness Company, a product studio that launched three health & wellness mobile apps (Go Polar, SunSeek, Posture AI) in 10 months, going from zero to $120K ARR ($10.4K/month). His strategy is to solve personal problems within one niche so all apps share an overlapping audience for cross-marketing. Most downloads are organic from the App Store.",
+  "idea_origin": "Builds apps that solve his own personal problems in health & wellness (a space he's passionate about since childhood). Go Polar came from wanting to track his cold plunge and sauna sessions when no great app existed.",
+  "what_it_does": "Go Polar tracks cold plunge and sauna sessions via Apple Watch/iPhone; SunSeek helps sleep and circadian rhythm by telling you when to get sunlight and vitamin D; Posture AI scans and corrects poor posture for desk workers; Tempo (upcoming) aggregates health wearable data into a health-span score with an AI companion.",
+  "customer_acquisition": {
+    "cold_start": "Most of the over 20,000 downloads are organic from App Store and organic search. He emphasizes thinking about distribution on day zero, creating content himself about the problem since he experiences it.",
+    "primary_channel": "App Store organic / organic search",
+    "channels": [
+      {
+        "channel": "App Store organic / organic search",
+        "what_they_did": "Built niche apps that rank for specific health activities; most of 20,000+ downloads came organically from App Store and search.",
+        "why_it_worked": "Hyper-niche apps with little competition in specific activities (cold plunge, morning light) capture organic search.",
+        "results": "Over 20,000 total downloads; 1,500+ paying subscribers; ~8% free-to-paid conversion; 61% day-30 retention",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cross-promotion across own apps",
+        "what_they_did": "Because all apps serve the same health & wellness audience, he markets new apps to existing users of his other apps (warm audience, not cold).",
+        "why_it_worked": "Large audience overlap means he doesn't have to build a new audience for each product; existing users are excited for a new related product.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Content / creator in niche",
+        "what_they_did": "Advises (and practices) talking about the product on platforms as a creator in your niche, since solving your own problem lets you create the content.",
+        "why_it_worked": "You know exactly why you're building it, so you can create authentic content and build an audience.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Builds a shared audience across his portfolio: users of one app are marketed the next related app as a warm audience.",
+    "content_strategy": "Create content yourself about the problem on relevant platforms, since you experience the problem; think about distribution on day zero.",
+    "paid_vs_organic": "Primarily organic (App Store + search); no paid spend emphasized.",
+    "referral_virality": null,
+    "timeline": "Earliest app launched 10 months ago; zero to $120K ARR in the past year.",
+    "what_failed": null,
+    "lessons": "Think about distribution on day zero before you even launch. Build for a niche you're passionate about and experience the problem in, so you can create content and build a better product. Put in the reps; the winning product is often the 3rd-5th iteration."
+  },
+  "growth_tactics": "Portfolio of hyper-niche apps serving one overlapping audience enabling cross-promotion; each new app is crafted better than the last due to accumulated reps; solve personal problems so you care more and build better.",
+  "challenges": "Building apps is hard and nothing is easy; needs to put in many reps before a breakout product.",
+  "outcome": "Three apps making ~$120K ARR ($10.4K/month), 20,000+ downloads, 1,500+ paying subscribers, ~80-85% margins (tools ~$300/month, Apple's 15% cut); a fourth app (Tempo) launching.",
+  "key_lessons": "Build in a space you know and are passionate about. Treat each app as a rep; ship the idea while you have the energy. If you care about it, ship it.",
+  "notable_quotes": [
+    "If you care about it, ship it.",
+    "We've gone from zero to 120K in the past year.",
+    "you want to think about distribution on day zero before you even launch"
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-12-04",
+  "business_model_detail": "subscription (mobile app subscriptions)"
+}

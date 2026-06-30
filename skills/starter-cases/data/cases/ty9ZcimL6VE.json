@@ -1,0 +1,89 @@
+{
+  "id": "ty9ZcimL6VE",
+  "title": "How I Built It: $20K/Month Chrome Extension",
+  "url": "https://www.youtube.com/watch?v=ty9ZcimL6VE",
+  "business_name": "Superpower ChatGPT",
+  "founder_names": [
+    "Sayah"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI / Productivity (browser extension)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$20,000-$30,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Software engineer who worked nearly a decade in Corporate America and various startups before going solo",
+  "tools_used": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "VS Code",
+    "AWS",
+    "Beehiiv",
+    "Passionfroot",
+    "Reddit"
+  ],
+  "summary": "Sayah, a software engineer, solo-built Superpower ChatGPT, a browser extension adding extra features to ChatGPT, now at $20-30K MRR with ~260-270K installs and ~150K weekly active users. He learned to build extensions and shipped in 2-3 days right after ChatGPT launched, and grew entirely organically through word of mouth and being early. He monetized via a newsletter first, then paid extension features.",
+  "idea_origin": "When ChatGPT launched he already had ideas for missing features and initially built the extension for himself; he then watched where users hung out (subreddits, Discord, Slack, Facebook groups) to learn what features they wanted and built those.",
+  "what_it_does": "A browser extension that adds a bunch of extra features to the ChatGPT interface.",
+  "customer_acquisition": {
+    "cold_start": "Built and launched the first simple version (just two features) within 2-3 days of ChatGPT's launch; the first place he posted it was Reddit, where it went to the top of the subreddit he posted in that day, kicking off organic growth.",
+    "primary_channel": "Organic word of mouth (people writing reviews/listicles about top ChatGPT extensions)",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Posted the extension on a relevant subreddit (his first posting place).",
+        "why_it_worked": "Being extremely early to ChatGPT extensions plus a genuinely useful product.",
+        "results": "Went to the top of that subreddit for the day.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth / user-generated content",
+        "what_they_did": "Did nothing paid; people on social media wrote 'top 10 ChatGPT extensions' articles that featured his extension because it had the features, and users shared it with their audiences.",
+        "why_it_worked": "He was early and built a really great product, so people marketed it for him; he never wrote or paid for any of those articles.",
+        "results": "Grew to ~260-270K installs and ~150K weekly active users with no ad spend.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Communities (research, not promotion)",
+        "what_they_did": "Joined subreddits, Discord channels, Slack groups, and Facebook groups to listen to what features people wanted, then built them and went back to tell those people the feature was added.",
+        "why_it_worked": "Listening to users and shipping their requested features (then telling them) was his biggest growth hack.",
+        "results": "Described as one of his biggest growth hacks.",
+        "cost": "free (time investment)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Marketplace (Chrome Web Store)",
+        "what_they_did": "Built for an existing big platform (ChatGPT/Chrome) so its huge user base finds the extension via the store; recommends building for big platforms or smaller-marketplace platforms (Zoom, Salesforce) with less competition.",
+        "why_it_worked": "Big platforms already have the users, so you just build the extension and they find you; smaller marketplaces have fewer competitors and easier validation.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; built a newsletter audience from the extension's user base later.",
+    "content_strategy": "Writes a newsletter (initially 6-7 hours/issue, now ~2 hours) to the user base; growth content was user-generated (third-party listicles and reviews).",
+    "paid_vs_organic": "100% organic - never ran ads or paid anyone to write about it.",
+    "referral_virality": "Users sharing the extension with their audiences and third parties writing listicles about it.",
+    "timeline": "Built and launched in 2-3 days right after ChatGPT's launch (~1.5 years before interview); first ~9 months fully free; newsletter monetized 3-4 months in; paid extension features after ~9-10 months.",
+    "what_failed": null,
+    "lessons": "Build for an existing marketplace/platform to get free distribution, faster building, and easy validation. Validate as fast as possible by shipping a tiny first version. Listen to users where they hang out and build what they ask for, then tell them."
+  },
+  "growth_tactics": "Built on the ChatGPT/Chrome platform for free distribution; rode the early-ChatGPT timing; captured the audience while free for ~9 months, then monetized - first via a newsletter (first sponsor within a week or two paying a few hundred dollars), then by adding paid features (keeping all existing features free) and experimenting with pricing to find a middle ground.",
+  "challenges": "Platform risk - OpenAI could kill the product any day (he was scared for a long time, now feels numb and would just build for another platform); deciding when to monetize (feels he should have monetized earlier).",
+  "outcome": "$20-30K MRR, ~260-270K installs, ~150K weekly active users, solo founder; monetized via paid features and newsletter sponsorships.",
+  "key_lessons": "Build for existing marketplaces (faster, less crowded, easier to validate); be early when timing allows; focus on your strength (building a product, sharing free, getting first users); validate fast with a tiny first version.",
+  "notable_quotes": [
+    "I learned how to build an extension and launched my first extension within like two or three days.",
+    "People basically started marketing your plug-in for you because you built a really great product.",
+    "Just go where your potential customers hanging out and see what they are asking for."
+  ],
+  "domain": "Productivity",
+  "published": "2024-08-18",
+  "business_model_detail": "freemium (core features free, paid for extra features) plus newsletter sponsorship revenue"
+}

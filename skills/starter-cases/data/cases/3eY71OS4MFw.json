@@ -1,0 +1,94 @@
+{
+  "id": "3eY71OS4MFw",
+  "title": "How We Built a $10K/mo SaaS",
+  "url": "https://www.youtube.com/watch?v=3eY71OS4MFw",
+  "business_name": "Setter AI",
+  "founder_names": [
+    "Joseph",
+    "Teemo"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Sales / B2B Automation",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$10,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "technical — former freelance software engineer; one co-founder learned to code",
+  "tools_used": [
+    "Ahrefs",
+    "Answer the Public",
+    "Zapier",
+    "Beehiiv",
+    "Calendly",
+    "Webflow",
+    "TypeScript",
+    "SvelteKit",
+    "Postgres",
+    "Render",
+    "Supabase",
+    "Puppeteer",
+    "OpenAI",
+    "Brandfetch API",
+    "Plausible",
+    "Netlify",
+    "Cursor",
+    "ElevenLabs",
+    "Google Search Console",
+    "Stripe"
+  ],
+  "summary": "Joseph and Teemo built Setter AI, an AI appointment setter for high-ticket B2B sales, to $10K MRR. They validated the idea before writing any code by ranking a fake landing page with a fake demo on Google and collecting a $500 refundable deposit, then grew purely through inbound SEO, free tools, and YouTube.",
+  "idea_origin": "After Joseph spent a year building with no traction (builder's disease), they decided to get paid before building. The idea was an AI caller/appointment setter; Teemo validated it with a fake landing page targeting the keyword 'cold call automation.'",
+  "what_it_does": "An AI appointment setter that instantly follows up with and qualifies leads — a high-ticket agentic B2B SaaS replacing sales reps, targeting solar, coaches, and financial services; subscriptions from ~$50 to $5,000/month.",
+  "customer_acquisition": {
+    "cold_start": "Validated before building: set up a simple fake landing page (one H1 keyword + a fake AI-caller demo made with ElevenLabs + a 'book demo' Calendly button) on a warm, already-indexed domain from a previous business, then requested indexing in Google Search Console to rank within 24 hours. First Stripe payment of $500 came (Feb 2024) before any product existed — even a billion-dollar-revenue company booked a call.",
+    "primary_channel": "Inbound SEO / content",
+    "channels": [
+      {
+        "channel": "SEO (fake landing page validation)",
+        "what_they_did": "Built a minimal landing page targeting a low-difficulty, has-volume keyword ('cold call automation') found via Ahrefs, hosted on a pre-existing indexed domain, with a fake ElevenLabs demo and a Calendly link. Requested indexing in Google Search Console to rank within 24 hours; closed prospects on sales calls and took a 100% refundable $500 deposit.",
+        "why_it_worked": "Using a warm/already-indexed domain ranks fast; SEO brings serious, high-intent buyers actively searching for a solution. A real credit-card swipe is the only true validation.",
+        "results": "Ranked on Google; first $500 Stripe payment before any product; a billion-dollar-revenue company booked a call.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO (free tools + comparison content)",
+        "what_they_did": "After launch, doubled down on inbound SEO: built free searchable tools (e.g. free sales script generator) and wrote comparison/alternative articles (e.g. 'HubSpot alternatives'). Ranked page one within a week and now #1 worldwide for their keyword.",
+        "why_it_worked": "Free tools and comparison pages capture high-intent search traffic where their first customers came from.",
+        "results": "Ranked page one within a week; now ranks #1 worldwide for the keyword; ~2,000 total business signups.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube long-form",
+        "what_they_did": "Published long-format YouTube content; most closed customers watched at least one YouTube video before booking a call.",
+        "why_it_worked": "Long-form content carries high intent and builds insane trust; YouTube is the second biggest search engine.",
+        "results": "Most closed customers watched at least one video first; channel has 600 subscribers.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leveraged a warm/already-indexed domain from a previous business to rank the validation page quickly.",
+    "content_strategy": "Inbound content: free tools, comparison/alternative articles, and long-form YouTube videos.",
+    "paid_vs_organic": "Went purely inbound/organic; tried some ads and freelancers later but margins stayed 80-90%.",
+    "referral_virality": null,
+    "timeline": "Landing page set up months before starting; first $500 payment Feb 2024; ranked #1 within a week of launching the real site; $10K MRR (~over a year in).",
+    "what_failed": "Joseph previously spent a whole year building with no traction. Applied to YC five times, got one interview, not selected.",
+    "lessons": "Get paid before building. Validate the idea before writing code via SEO + a fake demo. Use the deposit framework: a 100% refundable, high-ticket onetime deposit ($500) instead of asking people to pre-pay. Go high ticket / sell to rich people. Don't be afraid to charge early — it creates urgency and commitment."
+  },
+  "growth_tactics": "Double down on what validated the idea (SEO + content); free tools, comparison articles, and YouTube long-form to drive high-intent inbound.",
+  "challenges": "Builder's disease / a wasted year with no traction; focusing on higher-paying customers to reduce churn; five rejected YC applications.",
+  "outcome": "$10K MRR (had higher months; August slow in B2B), ~2,000 total signups but only 38 paying high-value customers, 80-90% margins, 600 YouTube subs, received acquisition offers.",
+  "key_lessons": "Validate by collecting cash before building. Use a warm domain + fake demo to rank fast on SEO. Use a high-ticket refundable deposit framework. Charge early to create commitment. Go high ticket and sell to rich people.",
+  "notable_quotes": [
+    "We made $500 before we wrote a single line of code.",
+    "I think the only way to validate is when buyers swipe their credit card.",
+    "Charge early on. Don't be afraid to charge because charging creates urgency and commitment."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2025-09-27",
+  "business_model_detail": "subscription"
+}

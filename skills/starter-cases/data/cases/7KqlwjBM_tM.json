@@ -1,0 +1,93 @@
+{
+  "id": "7KqlwjBM_tM",
+  "title": "How I Built It: $30K/month Micro-SaaS (Subscribr Breakdown)",
+  "url": "https://www.youtube.com/watch?v=7KqlwjBM_tM",
+  "business_name": "Subscribr",
+  "founder_names": [
+    "Gil"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Content Creation / YouTube",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$30,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Technical — started coding at 15, serial founder/software developer, vibe-coded the app",
+  "tools_used": [
+    "Claude Code",
+    "Laravel",
+    "PHP",
+    "DigitalOcean"
+  ],
+  "summary": "Gil, a serial founder with multiple VC exits, vibe-coded Subscribr, an AI script-writing tool for YouTube creators, in an industry he knew nothing about. He validated demand via a pre-sale that earned $20,000 before the product even existed, and 18 months later it does ~$30,000/month MRR with over 4,000 customers.",
+  "idea_origin": "While getting into faceless YouTube channels and building a team, Gil realized script writing was a huge bottleneck — good script writers are hard to find and ChatGPT wasn't good enough. He bet his entrepreneur + developer experience could build a solution that actually worked.",
+  "what_it_does": "Subscribr is an AI script-writing tool for YouTube creators, on a SaaS subscription model with plans from $49 to $300 per month.",
+  "customer_acquisition": {
+    "cold_start": "Gil opened a brand-new X account with zero followers and followed everyone in the YouTube space. He created free pieces of value (using his software-engineering skills) and ran viral giveaways on X to build an email list of over 1,000 people. He emailed the list weekly with new findings and DM'd each person individually to get feedback on his app idea. When confident, he ran a pre-sale of 50 lifetime licenses at an absurdly low price — first 10 cheapest, then prices rising every 10 to create FOMO — which sold out in 2-3 days and earned his first $20,000 before the product was built.",
+    "primary_channel": "Programmatic SEO (bringing in 30,000+ Google views/month), plus word of mouth and social media",
+    "channels": [
+      {
+        "channel": "Existing/built social following (X)",
+        "what_they_did": "Created a brand-new X account, followed everyone in the YouTube niche, posted authentic build-in-public content and free valuable resources, and ran viral giveaways to grow reach.",
+        "why_it_worked": "People buy from those they trust; authentic build-in-public content and genuinely useful free tools established trust with a targeted niche audience.",
+        "results": "Built an email list of over 1,000 people",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email list",
+        "what_they_did": "Emailed the list weekly with new findings, replied individually to build dialogue and gather feedback, then ran a 7-day daily email teaser sequence leading into a pre-sale launch with reminder emails.",
+        "why_it_worked": "Email builds deeper trust and engagement than social; the warmed-up, engaged list converted on the pre-sale.",
+        "results": "Pre-sale of 50 lifetime licenses sold out in 2-3 days; $20,000 collected before product was built",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Programmatic SEO",
+        "what_they_did": "Ran programmatic SEO campaigns that bring in traffic from Google.",
+        "why_it_worked": null,
+        "results": "Over 30,000 views a month from Google",
+        "cost": "free / organic",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Spends on ads as part of the marketing mix.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid — about $2,000/month on ads",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Word of mouth",
+        "what_they_did": "Acquires customers partly through word of mouth.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "free",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "No pre-built audience — he started a brand-new X account from zero followers and deliberately built an audience and email list in the YouTube niche before launching.",
+    "content_strategy": "Authentic build-in-public posts and free valuable tools/content on X; weekly email newsletter with findings.",
+    "paid_vs_organic": "Mostly organic (SEO, social, word of mouth, email) with ~$2,000/month on paid ads. Advice emphasizes building an audience and validating before spending on building.",
+    "referral_virality": null,
+    "timeline": "Built email list over weeks; pre-sale sold out in 2-3 days; profitable from day one; ~$30K/month and 4,000+ customers 18 months later.",
+    "what_failed": null,
+    "lessons": "Build an audience first because without one you have no one to sell to. Set up an email list and communicate weekly. Do the math on how many buyers (and how big a list) you need for validation. Run an aggressive pre-sale with a 7-day email sequence focused on benefits, and make an offer so good people can't say no (e.g., money-back guarantee). The only real validation is collecting money from people."
+  },
+  "growth_tactics": "Pre-sale to fund and validate; programmatic SEO for ongoing organic traffic; reinvesting into ads while prioritizing profit over growth.",
+  "challenges": "Building credibility and a solution in an industry (YouTube scripting) he knew nothing about; overcoming the 'builder's disease' of falling in love with an idea without validating it; AI compute is the biggest cost at ~$3,500/month.",
+  "outcome": "Profitable from day one; ~$30,000/month in subscription revenue, over $700,000 in sales over the past year, 4,000+ customers 18 months in.",
+  "key_lessons": "Don't fall in love with an idea without validating it via a pre-sale where people actually pay. As a bootstrapper, prioritize profit over growth — avoid expensive agencies and product detours that eat into profit.",
+  "notable_quotes": [
+    "I made my first $20,000 before the idea was even built.",
+    "As an entrepreneur we always want to be selling a painkiller, not a vitamin.",
+    "The only way to really get validation is to collect money from people."
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2025-12-02",
+  "business_model_detail": "subscription"
+}

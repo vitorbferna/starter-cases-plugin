@@ -1,0 +1,73 @@
+{
+  "id": "rGLXc1GmsaI",
+  "title": "How This App Makes $35K/Month",
+  "url": "https://www.youtube.com/watch?v=rGLXc1GmsaI",
+  "business_name": "Money AI",
+  "founder_names": [
+    "Flo"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Finance / Personal Finance",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$35,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "technical — computer science, self-taught iOS developer, former mobile UX lead",
+  "tools_used": [
+    "Xcode",
+    "Claude Code",
+    "RevenueCat",
+    "Appwrite",
+    "OpenAI",
+    "Anthropic",
+    "Helm",
+    "Figma"
+  ],
+  "summary": "Flo, a German solo developer, built Money AI, a minimalist AI-powered expense-tracking app, and scaled it to $300 MRR over 1.5 years alone. After partnering with one Colombian content creator who posts three high-quality videos per month, he grew it 100x to over $35K MRR in about a year.",
+  "idea_origin": "He built the app for himself because he kept quitting other expense trackers that were too cumbersome; he combined expense tracking with newly-usable AI to make data entry frictionless (voice, automations) and shipped fast (1-2 months) after a prior app took 2 years and flopped.",
+  "what_it_does": "A minimalist money/expense-tracking iOS app that makes entry frictionless via AI voice input ('coffee at Starbucks, 50 bucks') and Apple Pay/Shortcuts automations, with budgets and an AI reports feature for finance questions.",
+  "customer_acquisition": {
+    "cold_start": "For the first 1.5 years he tried marketing alone and only reached $300 MRR. The turning point: a fairly big Colombian content creator found his social handles inside the app and reached out; they negotiated a partnership. The creator's first video (end of 2024) 10x'd MRR within a week.",
+    "primary_channel": "Single influencer / content-creator partnership (profit-share)",
+    "channels": [
+      {
+        "channel": "Influencer partnership (profit-share equity model)",
+        "what_they_did": "Partnered with ONE aligned Colombian tech/lifestyle creator who posts three high-quality, story-driven videos per month on his main channel. Structured as a fixed monthly retainer plus a percentage of profits (switched from % of revenue, which didn't scale well). The creator owns the creative/video ideas. Recommended outreach playbook: (1) find aligned partners whose lifestyle/tone/audience matches and who reply to comments; (2) warm up the relationship by genuinely following/commenting beforehand; (3) be specific in outreach, referencing a particular video/moment; (4) connect the alignment to your product, not as a pure transaction; (5) acknowledge their value and signal willingness to pay early (cite comparable apps making $50-100K/month via Sensor Tower); keep it brief, send a personalized video, and put your social handles in the app so creators can find you.",
+        "why_it_worked": "Profit-share gives the creator skin in the game, so he's incentivized to make the best videos and think about growth, not just deliver and leave. Quality over quantity (3 videos/month) — videos are story-driven and convert at a high rate even without millions of views. The creator's audience values aesthetics and tech, a perfect overlap with the minimalist AI app.",
+        "results": "First video 10x'd MRR within a week; ~8K MRR within a month; another video added 5K+ to 13K MRR; a WWDC-story video hit 1.7 million views and added ~5K MRR; latest feature video pushed past 35K MRR — over 10,000% growth from the original $300.",
+        "cost": "paid (retainer + profit share)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (Meta)",
+        "what_they_did": "Started repurposing the creator's high-quality videos as Meta Ads creatives a few weeks before recording.",
+        "why_it_worked": "Good existing video content makes ad testing easy.",
+        "results": "Already seeing really great results after starting only a few weeks earlier.",
+        "cost": "paid",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "No personal audience; leveraged the partner creator's existing audience. Key enabler: he listed his social handles inside the app, which is how the creator discovered him.",
+    "content_strategy": "Three high-quality, story-driven videos per month on the creator's main channel (quality over quantity); videos are now also repurposed into Meta Ads.",
+    "paid_vs_organic": "Primarily organic via the influencer's videos; now layering Meta Ads on top using the same creative. Advises getting on ads sooner once content works.",
+    "referral_virality": null,
+    "timeline": "~1.5 years solo to reach $300 MRR; first creator video end of 2024; ~8K MRR within a month; over $35K MRR (10,000%+ growth) in just over a year.",
+    "what_failed": "Going solo on marketing for 1.5 years barely cracked $300 MRR. Revenue-share (vs profit-share) payouts didn't scale well. He was initially reluctant/intimidated by Meta Ads and regrets not starting sooner.",
+    "lessons": "Distribution, not product, was the missing piece. Quality over quantity for both influencers (one, not 20) and videos (three/month). Give the creator skin in the game via profit share. Put your social handles in your app. Look beyond the US market — target other countries' App Stores. Don't be afraid to start paid ads once content works."
+  },
+  "growth_tactics": "One profit-incentivized creator producing high-converting story videos; expanding into Meta Ads with the same creative; targeting non-US markets (Colombia).",
+  "challenges": "1.5 years of poor distribution stuck at $300 MRR despite a working product; figuring out paywall (settled on hard paywall with 7-day free trial via A/B testing).",
+  "outcome": "Over $35K MRR, subscription with 7-day trial; Flo quit his job to go full-time; was invited by Apple to WWDC.",
+  "key_lessons": "Building is easy now; distribution is hard. One quality influencer with skin in the game beats spamming many. Target emerging/non-US markets. Add your socials to your app so creators can find you. Start paid ads sooner.",
+  "notable_quotes": [
+    "I tried doing it all by myself and only made $300 per month.",
+    "The only thing wrong with your app is that nobody was seeing it.",
+    "Nothing validates your idea more... it can also work in any other market as well."
+  ],
+  "domain": "Finance",
+  "published": "2026-04-05",
+  "business_model_detail": "subscription"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "xZDofUHbZHA",
+  "title": "The day I hit reset on my life",
+  "url": "https://www.youtube.com/watch?v=xZDofUHbZHA",
+  "business_name": "Starter Story",
+  "founder_names": [
+    "Pat Walls"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Entrepreneurship / Media",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": "$3,500",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "solo",
+  "technical_background": null,
+  "tools_used": [
+    "Reddit",
+    "Twitter"
+  ],
+  "summary": "Pat Walls tells the personal story of how, nearly 30 and disillusioned with his corporate job, he committed to a 365-day plan to build a business while employed. He built Starter Story, a platform showing how regular people built businesses, found his distribution channel by going viral on Reddit two months in, landed a $112,000 sponsorship at 8 months, and reached $3,500/month in a year before quitting his job.",
+  "idea_origin": "After years feeling stuck in a corporate life and reading 'Think and Grow Rich' on a flight, he wrote a manifesto to chase his dreams for 365 days. After a first failed idea he had no passion for, he looked for something only he could build that aligned with his skills, passions, and money potential, and came up with Starter Story.",
+  "what_it_does": "A platform/newsletter where you can see how regular people built businesses that changed their lives — exactly how they found their ideas, launched, and got customers.",
+  "customer_acquisition": {
+    "cold_start": "Two months into building (waking at 6am and working from a Starbucks), he found his distribution channel by going viral on Reddit, which suddenly gave him an audience and a validated business model.",
+    "primary_channel": "Reddit (going viral)",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Two months into the project he went viral on Reddit, which gave him an audience and validated the business model.",
+        "why_it_worked": null,
+        "results": "Gained an audience and a validated business model two months in",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Twitter",
+        "what_they_did": "Around five months in he started making internet founder friends and building a following on Twitter, meeting people from around the world.",
+        "why_it_worked": null,
+        "results": "Built a following and founder network",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Newsletter sponsorships",
+        "what_they_did": "At 4 months he made his first dollar and landed the first sponsor of his newsletter; at 8 months he landed his first big sponsorship deal for $112,000.",
+        "why_it_worked": null,
+        "results": "First sponsor at 4 months; $112,000 sponsorship deal at 8 months",
+        "cost": "free (monetization, not acquisition)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; he built one from scratch via Reddit (virality) and Twitter over the year.",
+    "content_strategy": "Building consistently from a Starbucks every morning; later building a Twitter following.",
+    "paid_vs_organic": "Entirely organic (Reddit and Twitter).",
+    "referral_virality": "A single Reddit post going viral was the breakthrough distribution moment.",
+    "timeline": "2 months in: viral on Reddit (distribution + validation); 4 months: first dollar and first sponsor; 5 months: Twitter following; 8 months: $112,000 sponsorship; 365 days: $3,500/month and quit his job",
+    "what_failed": "His first business idea lasted ~3 weeks because someone told him it could make money online — he had no passion for it and no relevant skills.",
+    "lessons": "Get started even in the tiniest way; give yourself permission to fail (failure is success); change your environment to change yourself; pick an idea that aligns with your skills, passions, and money potential — something only you can build."
+  },
+  "growth_tactics": "Going viral on Reddit for distribution and validation, building a Twitter following and founder network, and monetizing via newsletter sponsorships culminating in a $112K deal.",
+  "challenges": "Fear of failure and obsession with control that paralyzed him; needing to change his environment (worked from a Starbucks); personal sacrifice — detaching from old friends and family, moving away, and missing a friend's wedding.",
+  "outcome": "Built Starter Story to $3,500/month in 365 days while employed, then quit his full-time job to go all in; achieved the freedom he set out for.",
+  "key_lessons": "Just get started; failure is success once you give yourself permission to fail; people change when they change their environment; build something that aligns with your skills and passions and that only you can build.",
+  "notable_quotes": [
+    "whatever the mind can conceive and believe it can achieve",
+    "when I finally gave myself permission to fail it unlocked the answer",
+    "8 months in I landed my first really big sponsorship deal for $112,000"
+  ],
+  "domain": "Entrepreneurship & Media",
+  "published": "2024-10-30",
+  "business_model_detail": "newsletter sponsorships"
+}

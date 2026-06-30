@@ -1,0 +1,91 @@
+{
+  "id": "VfNRd5Rk0cM",
+  "title": "This app made over $1M",
+  "url": "https://www.youtube.com/watch?v=VfNRd5Rk0cM",
+  "business_name": "Rooted",
+  "founder_names": [
+    "Anya"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Mental Health / Anxiety & Panic Attack Relief",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1,000,000",
+    "period": null,
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "non-technical; no coding background, designed wireframes herself and hired a student developer",
+  "tools_used": [
+    "Photoshop",
+    "Illustrator"
+  ],
+  "summary": "Rooted is an iPhone app for panic attack and anxiety relief, built by non-technical founder Anya after she suffered a panic attack in university. Since launching in 2019 it has been downloaded over 4 million times and made over $1 million in revenue. Growth came from organic social media engagement, cold-email press outreach, and continuous App Store optimization.",
+  "idea_origin": "In her fourth year of university Anya got a panic attack out of nowhere, far from home with no family doctor, and couldn't find resources to help. Existing apps were either too clinical or hypnosis-based; she saw a gap and decided to build the solution she wished existed.",
+  "what_it_does": "A panic-attack and anxiety relief app: an SOS red button walks users through a panic attack to activate the parasympathetic nervous system, plus a deep-breathing tool, lessons on understanding anxiety, a journal, 100+ visualizations and sleep sounds, and relaxing games.",
+  "customer_acquisition": {
+    "cold_start": "She downloaded and tried existing apps, noticed in user reviews a common gap around identifying what a panic attack is and how to get through one in the moment, then built an early MVP/prototype. The first few hundred users said that even with bugs and incomplete parts they wanted her to keep going — that validation encouraged her to continue.",
+    "primary_channel": "App Store Optimization (ASO) combined with organic social media engagement and press",
+    "channels": [
+      {
+        "channel": "Organic social media engagement",
+        "what_they_did": "Spent literal hours going through posts, writing genuinely helpful comments, and leaving links back to Rooted. Advice: don't lead with 'this is my app, go download it' — answer a question online that your app answers (e.g., explain to someone who had a bad anxiety experience on a run why it happened and that it's normal), drawing on Rooted's lesson content.",
+        "why_it_worked": "Being genuinely helpful rather than promotional built trust and drew people in.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Press / PR (cold email outreach)",
+        "what_they_did": "Found journalists online who wrote about mental health, got their email or reached out on LinkedIn, and sent pitches. Put her own name and story to the pitch rather than staying anonymous. It took a ton of work and most never responded.",
+        "why_it_worked": "Putting her name to a personal story resonated better with audiences; persistent organic cold emails occasionally landed major features.",
+        "results": "Featured in Cosmopolitan, Women's Health, and Time magazine — all from organic cold emails",
+        "cost": "free (time)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "App Store Optimization",
+        "what_they_did": "Made sure the product matches what users are looking for and what they see on the product page; users download, use, then describe their experience using the same keywords in reviews — creating a reinforcing loop ('the holy circle'). Ships a release once every week to signal continuous improvement.",
+        "why_it_worked": "The loop of product-page promise -> matching product -> users echoing keywords in reviews creates a strong, self-reinforcing ASO presence.",
+        "results": "Maintains a 4.8 out of 5 rating",
+        "cost": "free (time)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth",
+        "what_they_did": "Built a product that delivers what the page promises, leading users to share it organically.",
+        "why_it_worked": "Delivering on the promise drives positive experiences and sharing.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Partnerships (B2B)",
+        "what_they_did": "Partnered strategically with wellness organizations; secured B2B contracts; therapy groups and psychologist offices recommend and use Rooted.",
+        "why_it_worked": "Trusted institutions recommending the app expand reach.",
+        "results": null,
+        "cost": null,
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; she was a non-technical university student with a personal problem.",
+    "content_strategy": "Helpful comments and answers on social media drawing from Rooted's lesson content; weekly app releases.",
+    "paid_vs_organic": "Almost entirely organic — social engagement, cold-email press, and ASO; no paid acquisition mentioned.",
+    "referral_virality": "Word of mouth driven by a product that delivers on its promise; users share after positive experiences.",
+    "timeline": "Launched 2019; ~10,000 downloads in year one, ~100,000 by year two, 1 million by year three; over 4 million downloads to date. Went full-time ~2.5-3 years in.",
+    "what_failed": null,
+    "lessons": "Build a product that actually delivers what your page promises (drives positive downloads and sharing). Listen to users — everything you need is in the reviews. Optimize App Store presence continuously (release frequently). Partner strategically. Be genuinely helpful online rather than promotional. Track user reviews/rating over revenue."
+  },
+  "growth_tactics": "Four-step playbook: (1) build a product that delivers what the page promises so people share it; (2) listen to users via reviews; (3) optimize App Store presence continuously with frequent releases; (4) partner strategically with wellness orgs and via B2B contracts.",
+  "challenges": "No technical background; couldn't afford an agency, which set her back; built it while working a 4-day-a-week job with no weekends or social life for years; nearly reached burnout.",
+  "outcome": "Over 4 million downloads, over $1M revenue, 4.8/5 rating; quit her full-time job ~3 years ago to run Rooted full-time; users report feeling better from a panic attack in under 2 minutes.",
+  "key_lessons": "Find a real personal problem and just launch an MVP to get feedback — don't listen to naysayers. Listen closely to users (the answers are in the reviews). Prioritize product quality and user reviews over revenue. Take care of yourself and celebrate small wins to avoid burnout.",
+  "notable_quotes": [
+    "I don't have any technical background. So, I basically started taking what I thought would be helpful and I started drawing it out in a notebook.",
+    "All of that really happened from these organic cold emails.",
+    "They download the app, they use it, and then they use the same keywords to describe their experience via the user reviews. That was like the holy circle."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-08-31",
+  "business_model_detail": "subscription (plus B2B contracts)"
+}

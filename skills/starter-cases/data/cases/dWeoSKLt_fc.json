@@ -1,0 +1,62 @@
+{
+  "id": "dWeoSKLt_fc",
+  "title": "I'm 14 And I Built A $14K/Month App",
+  "url": "https://www.youtube.com/watch?v=dWeoSKLt_fc",
+  "business_name": "Locked",
+  "founder_names": [
+    "Evan"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Health & Fitness (gamified productivity)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$14,000",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "team",
+  "technical_background": "14-year-old, learned via YouTube tutorials and own knowledge; built with Cloud Code (Claude Code); had prior app experience",
+  "tools_used": [
+    "Figma",
+    "Xcode",
+    "Claude Code",
+    "Superwall",
+    "Supabase"
+  ],
+  "summary": "Evan, a 14-year-old founder, built Locked, a gamified health/fitness and focus app, and scaled it to $14,000/month in only a few months. He grew it entirely through influencer marketing with no large audience and no paid ads.",
+  "idea_origin": "A friend told Evan he was struggling to stay on task and motivated. Evan didn't want another boring habit tracker, so he gamified the experience with leaderboards, XP, badges, and characters.",
+  "what_it_does": "A gamified health/fitness focus app that helps users stay on task. Users pick a character, complete tasks for XP, climb leaderboards, earn badges and levels, and get motivational content.",
+  "customer_acquisition": {
+    "cold_start": "Used influencer partnerships from day one — his single strategy worked from the start. A video from creator Jeremiah Jones (posted ~Feb 6) caused a huge revenue spike.",
+    "primary_channel": "Influencer partnerships (paid promos with short-form creators)",
+    "channels": [
+      {
+        "channel": "Influencer partnerships",
+        "what_they_did": "Find creators in the niche by searching niche terms on Instagram/TikTok, scroll videos, click accounts, and DM each the same opener: 'paid promo?'. Get them on a call, close on a CPM lower than the app's RPM (~$2-3 RPM, targeting $1-1.50 CPM). Structure one of four deals: (1) flat rate ($500/reel or $1,200/4 reels), (2) CPM deal ($1-2 per 1,000 views with a cap), (3) minimum view clause ($500 with 500K MVC — his go-to), (4) bonus deal ($500 + $500 if it hits 1M views). Send video requirements + contract with a 1-week deadline; require the app shown within first 15 seconds.",
+        "why_it_worked": "Influencers already have trust with their audience, so recommendations feel authentic and convert better than traditional ads. Picking creators with high-quality comment engagement ensures a real audience; matching content theme (staying locked in) to the app made integrations seamless.",
+        "results": "Jeremiah Jones's video drove a spike from ~$300/day to $728, $600, $700, $678, almost $1,000; generated ~$3,000 and ~1,800 downloads at ~1 million views across all platforms. They paid him ~$800 with a 600,000 minimum view clause.",
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience and no paid ads — relied entirely on borrowing influencers' audiences.",
+    "content_strategy": "Organic short-form on TikTok, Instagram, and YouTube Shorts via creators; app must be shown within the first 15 seconds; content theme must align with the app.",
+    "paid_vs_organic": "Influencer-driven organic short form (paid promotions to creators), no paid ads.",
+    "referral_virality": "Leaderboards and competitive XP create some social/competitive stickiness (not an explicit referral loop).",
+    "timeline": "Idea to live in App Store ~1.5 months; scaled to $14,000/month in a few months; Feb 6 influencer video caused the major spike.",
+    "what_failed": "Earlier ventures failed: drop shipping, reselling, clipping, vending machines; Roblox games (made no money); Clear AI app 'didn't really go anywhere.' Problem Pal peaked at ~$2,000/month (sold).",
+    "lessons": "Close creators at a CPM below your RPM to stay profitable; require the app in the first 15 seconds; judge a creator by comment quality (real engagement); use minimum-view-clause deals to cap risk; reach out to creators with a consistent simple DM."
+  },
+  "growth_tactics": "Gamification (characters, XP, badges, leaderboards) for retention; paywall with abandon/discount offer; ASO potential on iOS for habit trackers.",
+  "challenges": "Multiple prior failed businesses before finding success; balancing school and building.",
+  "outcome": "Locked doing $14,000/month and growing, a few months after launch.",
+  "key_lessons": "Distribution is everything — one strong, well-executed channel (influencer marketing) can carry an app. Don't over-rely on virality; structure profitable creator deals. Build simple apps matched to a demographic you understand.",
+  "notable_quotes": [
+    "He didn't launch with a huge audience or run paid ads. He only had one strategy and it worked from day one.",
+    "Most influencers already have trust with their audience. When they recommend an app, it feels way more authentic than a traditional ad.",
+    "This is achieved by closing them on a CPM lower than your RPM."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2026-04-01",
+  "business_model_detail": "subscription ($40/year or $7/week, with discounted $20/year abandon offer)"
+}

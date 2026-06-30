@@ -1,0 +1,89 @@
+{
+  "id": "ZGwQoRw7mh8",
+  "title": "My Side Project Makes $15K/Month (Quit My 9-5)",
+  "url": "https://www.youtube.com/watch?v=ZGwQoRw7mh8",
+  "business_name": "Tech Lockdown",
+  "founder_names": [
+    "Ben Boz"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Productivity / Digital Wellbeing",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$15,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Technical; software developer who built many side projects",
+  "tools_used": [
+    "Supabase",
+    "SvelteKit",
+    "Vercel",
+    "Mailgun",
+    "Elastic Email",
+    "Google Gemini",
+    "Ahrefs",
+    "Plausible Analytics"
+  ],
+  "summary": "Ben Boz, a software developer, built Tech Lockdown, a SaaS that helps adults block websites and apps via a filtered VPN connection. After being laid off in 2023 he went full-time on the side project and grew it 5x to over $15K MRR with 1,300 customers, driven primarily by free, well-researched content and a subtle Reddit promotion strategy.",
+  "idea_origin": "In 2020 when work-from-home normalized, Ben wanted guardrails on his own internet use, found it hard to do, and built his own system. He distilled it into a YouTube video and a Reddit post and was shocked how many people messaged asking for help, so he kept making free content and building an audience, then monetized about a year later.",
+  "what_it_does": "A platform that lets adults schedule when websites and apps are blocked using categories or keywords to instantly block millions of sites, then enforces it across devices through a VPN connection that filters the internet. Used by adults trying to be more intentional and break compulsive internet habits.",
+  "customer_acquisition": {
+    "cold_start": "He solved his own problem, distilled the solution into a YouTube video and a Reddit post, and was flooded with people messaging and emailing asking him to consult. He kept creating free content and building an audience for about a year before monetizing.",
+    "primary_channel": "Content marketing (SEO/organic helpful written guides) plus Reddit",
+    "channels": [
+      {
+        "channel": "Content marketing / SEO",
+        "what_they_did": "Wrote really well-researched, genuinely helpful content given away for free and easy to share. Example: a detailed step-by-step guide on how to convert an iPhone into a 'dumb phone' (limiting it to a few key apps, disabling Safari) targeting people fed up with smartphone addiction.",
+        "why_it_worked": "Highly useful free content was easy to share; authenticity (putting his face and 'I' rather than 'we' on a solo project) built trust versus faceless corporate competitors.",
+        "results": "Over 2 million people found the site organically in 2 years (Google search, referrals, social); the dumb-phone guide is one of his top performers, read hundreds of thousands of times",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reddit",
+        "what_they_did": "Developed an approach for promoting content on Reddit without being overly promotional: put all the good/valuable content directly into the Reddit post itself, then just tack on a reference to the YouTube video or guide.",
+        "why_it_worked": "Front-loading value (not being salesy) got more engagement, making posts more likely to reach the front page, and curious readers sought out his other resources assuming he covered more topics.",
+        "results": "More engagement and more likely to hit the front page; contributed to 2M+ organic visitors",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube",
+        "what_they_did": "Made YouTube videos (e.g., the dumb-phone concept) as part of his free content output, referenced from Reddit posts.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Email",
+        "what_they_did": "Built and emails a mailing list of around 20,000 contacts (heavy email use, paying ~$150/month for Mailgun and Elastic Email).",
+        "why_it_worked": null,
+        "results": "Mailing list of ~20,000 contacts",
+        "cost": "paid (~$150/month email tools)",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Yes. He built a topic-focused audience of pre-qualified people interested in intentional internet use through free content for ~a year before monetizing, then had an audience to launch to.",
+    "content_strategy": "Authentic, well-researched, genuinely helpful written guides and YouTube videos, written in first person ('I' not 'we') with his face on it. Did focused work early mornings (dev) and evenings (marketing).",
+    "paid_vs_organic": "Entirely organic content marketing; he advises picking one marketing channel that energizes you and that you can do reliably.",
+    "referral_virality": "Content was made easy to share; referrals were among organic discovery channels, but no formal referral program described.",
+    "timeline": "Built audience starting 2020; monetized ~a year later; was at $3,000 when laid off in 2023; grew 5x to $15K MRR after going full-time",
+    "what_failed": "Earlier side projects failed: a lead-gen platform for freelance developers (over-obsessed on colors/logo/name, no business model or customer-acquisition plan), a landing page builder (overcomplicated, burned out before launching), and a web agency (hard to run).",
+    "lessons": "Solve customer acquisition before quitting your job and have a plan you can 'throw gasoline on'; pick one marketing channel you don't dread; build a topic-specific audience before the product; be authentic and put your face on it; keep customer acquisition cost low enough to be a sustainable business."
+  },
+  "growth_tactics": "Free helpful SEO content, subtle value-first Reddit posting, an email list of 20K, authenticity over corporate polish, and early-morning focused work routines while employed.",
+  "challenges": "Several earlier failed side projects; being laid off in 2023 with only $3,000/month from Tech Lockdown (not enough to cover expenses) and the temptation to return to a W2 safety net.",
+  "outcome": "Doubled down after layoff and grew 5x; now 1,300 customers, $15K+ MRR, ~20,000 email contacts, 70%+ profit margin, full-time solopreneur.",
+  "key_lessons": "Don't overcomplicate; find the simplest complete version of the product to validate and ship; build an audience before the product; making money with a side project is easy, turning it into a viable business with low enough CAC is the hard part.",
+  "notable_quotes": [
+    "Don't go full-time on your project until you do this.",
+    "I think the customer acquisition problem is a thing you have to solve before you leave your job.",
+    "It's actually not that hard to make money with a side project. The hard part is making it into a viable business."
+  ],
+  "domain": "Productivity",
+  "published": "2025-07-24",
+  "business_model_detail": "subscription ($15/month or ~$10/month annual, 14-day free trial)"
+}

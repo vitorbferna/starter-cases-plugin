@@ -1,0 +1,87 @@
+{
+  "id": "5C3YCTL-36c",
+  "title": "I Make $11M/Year Selling One Product",
+  "url": "https://www.youtube.com/watch?v=5C3YCTL-36c",
+  "business_name": "Tabs Chocolate",
+  "founder_names": [
+    "Oliver Brocato"
+  ],
+  "product_type": "E-commerce",
+  "niche": "Consumer products / supplements (sex chocolate edible)",
+  "business_model": "One-time / Product sales",
+  "revenue": {
+    "amount": "$11 million",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Non-technical (marketing/e-commerce background from prior ventures); runs with zero employees",
+  "tools_used": [
+    "Canva",
+    "Figma",
+    "TikTok",
+    "Instagram",
+    "Google Ads",
+    "Email/SMS marketing"
+  ],
+  "summary": "Oliver Brocato started Tabs Chocolate (a 'sex chocolate' edible) in his college apartment and made $11 million in two years with zero employees, by age 21. The growth engine is a user-generated content machine: 60+ creators and thousands of accounts post hundreds of native-feeling short-form videos daily across TikTok, Instagram, and YouTube. He started with $30,000, drained his bank account, and reinvests every dollar into inventory.",
+  "idea_origin": "His roommate saw a TikTok of a teenage girl reviewing a sex chocolate with 8M views/2M likes; the product had no website or social presence. Oliver recognized the concept was validated as viral and that he could turn it into a multi-million dollar brand with his marketing experience.",
+  "what_it_does": "Sells a luxury edible chocolate for sex, taking popular natural supplements normally sold as pills/powders and transforming them into a high-end chocolate experience.",
+  "customer_acquisition": {
+    "cold_start": "After a year building the product, they hit the ground running: in the first 3 weeks they sold out all inventory; first month moved to pre-order and did over $280,000 in revenue at ~50% net margins, driven by going viral on TikTok.",
+    "primary_channel": "Organic short-form user-generated content (TikTok-led)",
+    "channels": [
+      {
+        "channel": "TikTok / short-form UGC (organic)",
+        "what_they_did": "Built a content machine: 60+ creators (out of thousands of people) post hundreds of videos daily across a web of accounts on TikTok, Instagram, YouTube. Videos are made to look native, riding whatever sound/trend/movement is popping, plus validated concepts pushed hard.",
+        "why_it_worked": "The novel 'sex chocolate' product invokes intense emotional arousal/reaction, making viewers watch fully and share, creating virality; native-feeling content avoids looking like ads.",
+        "results": "Hundreds of millions of views on TikTok; drives tens to hundreds of thousands of dollars in sales per day; responsible for $11M+/year",
+        "cost": "free (organic) / creator payroll",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid reposts / meme pages",
+        "what_they_did": "Takes his best-performing creatives and pays large meme pages (tens of millions of followers) to repost his content (a paid double-down on winning organic content).",
+        "why_it_worked": "Amplifies already-validated viral content to huge audiences.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Google Ads",
+        "what_they_did": "Runs a little bit of Google ads.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Email / SMS marketing",
+        "what_they_did": "Does email and text message marketing, more bottom-of-funnel.",
+        "why_it_worked": "Captures and converts existing/interested customers (bottom of funnel).",
+        "results": null,
+        "cost": "paid",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Hundreds of native-feeling short-form videos per day across a web of accounts on TikTok, Instagram, and YouTube, made by 60+ content creators, riding current trends/sounds.",
+    "paid_vs_organic": "Mostly organic (content creators and reposters); a paid layer of meme-page reposts and a little Google Ads, plus email/SMS at bottom of funnel.",
+    "referral_virality": "Built-in virality via emotional arousal: novel product makes viewers feel intense emotion, driving full watches and shares.",
+    "timeline": "Took ~1 year from idea to product in hand; sold out all inventory in first 3 weeks; $4M in year one; $11M projected in year two.",
+    "what_failed": "Inventory management: shipping 60-70K boxes by boat (cheaper but 4x slower) led to a delayed container, forced pre-orders, and sales declining toward zero. Out of stock more months than in stock during year one.",
+    "lessons": "Build a brand, not a dropshipping store: a brand creates a community/identity, evergreen repeat customers, and brand equity for an exit. Make people feel intense emotion to drive virality. Reinvest into inventory."
+  },
+  "growth_tactics": "Created a proprietary organic content machine of dozens of creators and thousands of accounts pushing hundreds of native videos daily; amplifies winners with paid meme-page reposts; reinvests every dollar into inventory to keep up with demand.",
+  "challenges": "Inventory and demand forecasting; out of stock more months than in stock in year one; container shipping delays nearly killed sales during a pause.",
+  "outcome": "$11M/year in revenue, zero employees, no outside investment, started by age 21 with $30,000; first year did ~$4M despite frequent stockouts.",
+  "key_lessons": "The power of a brand (cult-like community, repeat customers, brand equity for an exit) beats dropshipping. Real money is made on the exit, not cash flow. Just go make it happen and compound daily.",
+  "notable_quotes": [
+    "I've created my own content machine where every day hundreds of videos are going out and reaching millions of people",
+    "the key to going viral is you know something what they call emotional arousal making the viewer feel something",
+    "in our first three weeks we sold out of all of our inventory and in our first month we had to move to pre-order and we did over 280,000 in Revenue at like 50 net margins"
+  ],
+  "domain": "Health & Fitness",
+  "published": "2023-06-07",
+  "business_model_detail": "one-time (DTC e-commerce single product)"
+}

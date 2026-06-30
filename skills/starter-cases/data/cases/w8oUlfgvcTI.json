@@ -1,0 +1,64 @@
+{
+  "id": "w8oUlfgvcTI",
+  "title": "My two apps made $30M",
+  "url": "https://www.youtube.com/watch?v=w8oUlfgvcTI",
+  "business_name": "UpLead and Signaturely",
+  "founder_names": [
+    "Will Cannon"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "B2B Sales / Productivity",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$30,000,000",
+    "period": null,
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": null,
+  "tools_used": [],
+  "summary": "Will Cannon, who lost everything in the 2008 mortgage crash, built two SaaS companies by copying proven markets and adding a twist: UpLead (B2B data, $30M+ in sales, 4,000+ customers) and Signaturely (a simple DocuSign alternative, 1.6M+ users). UpLead got its first $1M ARR purely from cold email, and Signaturely grew to 1.6M users mainly via SEO using free tools and templates.",
+  "idea_origin": "After 10 years selling contact lists, he and his wife kept hitting the same problem: data quality was only 50-60% accurate and required manual email/phone verification. The aha moment was that no tool let you punch in your ICP and export real-time verified emails and phone numbers, so they built UpLead. Signaturely came from seeing (2020) that documents were being signed online and that the biggest player, DocuSign, was complicated, so they built a simpler easy-to-use alternative.",
+  "what_it_does": "UpLead is a B2B data provider with real-time verified emails, mobile numbers, and buyer intent signals. Signaturely is an easy, simple-to-use e-signature company positioned as an alternative to DocuSign.",
+  "customer_acquisition": {
+    "cold_start": "UpLead got its first $1M in ARR strictly from cold email. Signaturely got its first thousand-plus customers from SEO via free tools and ranking templates.",
+    "primary_channel": "Cold email (UpLead) and SEO (Signaturely)",
+    "channels": [
+      {
+        "channel": "Cold email",
+        "what_they_did": "Sent short, human-feeling cold emails. Subject line: 'Hi, James' (uses the recipient's first name so it looks like it came from a real person). Body: 'I was checking out your LinkedIn profile and thought this could be of value to you. We built a tool called UpLead, which is like ZoomInfo but with real-time email verification, and we're really affordable. Are you open to trying it out at no cost?' Structure: neutral direct intro, clear value prop framed against the biggest competitor (ZoomInfo) plus their twist, and an easy ask.",
+        "why_it_worked": "Short, human, non-hype emails framed against the market leader with an easy-to-say-yes ask; anyone can tweak the lines and reuse it.",
+        "results": "Got UpLead its first $1M in ARR",
+        "cost": "free / time investment (skill-based)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "For Signaturely, used a tools-and-templates SEO strategy: built a free online signature tool (type or hand-draw your signature and download it) that funneled users toward signing documents, and wrote/ranked many templates (marketing agreements, construction agreements, landlord agreements, contracts).",
+        "why_it_worked": "Free tools and high-ranking templates captured high-intent search traffic and funneled it into the product.",
+        "results": "Took Signaturely from 0 to 1.6M+ users and its first 1,000+ customers; Signaturely gets 800,000+ visits/month; UpLead gets 100,000+ visits/month",
+        "cost": "free / time investment (skill-based)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Signaturely: free tools and a large library of SEO-ranked legal/agreement templates.",
+    "paid_vs_organic": "Both companies grew via organic, skill-based channels (cold email and SEO) without raising funding.",
+    "referral_virality": null,
+    "timeline": "10 years running the list agency (2007-2017) before transitioning to SaaS; Signaturely idea started 2020",
+    "what_failed": "He failed at roughly 15-20 different businesses before the two successes.",
+    "lessons": "Compete in markets that already have product-market fit; find your unique twist by reading 1- and 2-star reviews of the market leaders and solving what people dislike; acquire customers profitably with a skill you build (cold email, cold calling, SEO, ads); the playbooks are already out there, most people just don't study them."
+  },
+  "growth_tactics": "His framework: (1) find markets with proven product-market fit, (2) find a unique angle/twist from competitors' 1-2 star reviews, (3) acquire customers profitably via a learned skill (cold email, SEO), (4) execute relentlessly through failures.",
+  "challenges": "Lost everything in the 2008 mortgage crisis; recurring data-quality problem in the list business; failed at 15-20 businesses before succeeding.",
+  "outcome": "UpLead: $30M+ in sales, 4,000+ customers, 100K+ monthly visits. Signaturely: 1.6M+ users, $1.5M+ in sales, 800K+ monthly visits. Both bootstrapped without funding.",
+  "key_lessons": "You don't need to reinvent the wheel; take proven business models and add a small twist; have big audacious goals; don't sweat the small stuff; keep going through failure.",
+  "notable_quotes": [
+    "I took business models that already had product market fit and I added my own little twist to them.",
+    "The playbooks are already out there. Most people just don't study them.",
+    "Uple got its first 1 million in annual recurring revenue strictly from cold email."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2025-10-01",
+  "business_model_detail": "subscription"
+}

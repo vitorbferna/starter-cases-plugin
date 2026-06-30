@@ -1,0 +1,80 @@
+{
+  "id": "plrni3IBEyI",
+  "title": "I made $1M flipping apps",
+  "url": "https://www.youtube.com/watch?v=plrni3IBEyI",
+  "business_name": "SoftGen (softgen.ai) / Pitch 2.0 / OneUp.ai / YourCoverLetter / RecapAI / QuizBot / WebDesigner.io",
+  "founder_names": [
+    "Dominico (Dom)"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI micro-SaaS tools (build-to-sell)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1,000,000",
+    "period": "total (across multiple app sales)",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Studied economics; worked as an analyst. Built early projects with no-code (Bubble), later with AI coding tools. Built projects on the side while employed full-time.",
+  "tools_used": [
+    "Bubble",
+    "CodeBuddy AI (cobotsai.com)",
+    "Cursor",
+    "Mailtrap",
+    "Featurebase",
+    "Hunter.io",
+    "MakeUGC.ai",
+    "Hatio (CRM)",
+    "Stripe",
+    "TinyAds.com",
+    "Creator.io",
+    "Lyyti.co (Reddit marketing)",
+    "Suna.so",
+    "yep.so (landing pages)",
+    "X (Twitter)"
+  ],
+  "summary": "Dominico ('Dom') ran a 'build and sell' challenge — launch, validate, and sell a micro business every 30 days — while working a full-time job, selling six micro-SaaS projects and then applying the same playbook to SoftGen (an AI 'vibe coding' app), growing it from $20K to $500K ARR in 3 months and selling it for nearly 3x ARR. Total ~$1M from flipping apps.",
+  "idea_origin": "All projects started from X (Twitter) — based on trends and sentiment analysis he observed there. The key differentiator between projects was the trend and the timing.",
+  "what_it_does": "A series of AI micro-SaaS tools: Pitch 2.0 (pitch deck generator), OneUp.ai (Excel formula generator from plain English), YourCoverLetter (cover letter generator), RecapAI (AI summarizer for videos/docs), QuizBot (quiz generator), WebDesigner.io (landing page generator via prompt), and SoftGen.ai (one of the first AI app-coding tools).",
+  "customer_acquisition": {
+    "cold_start": "Validated each product with a single landing page built on yep.so, distributed it on his X channel using a build-in-public strategy, and collected emails from interested people — treating ~15% landing-page conversion as a good benchmark before building.",
+    "primary_channel": "Building in public on X (Twitter)",
+    "channels": [
+      {
+        "channel": "Build in public (X / Twitter)",
+        "what_they_did": "Spot trends via sentiment analysis on X, build a single landing page (yep.so), distribute it on his X channel building in public, and collect emails from interested people; aim for ~15% conversion as a validation signal.",
+        "why_it_worked": "Building in public on X taps trend-driven attention and an engaged following, validating demand cheaply before building.",
+        "results": "~15% landing page conversion used as the validation benchmark",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email (feedback loop to early users)",
+        "what_they_did": "Build one key feature, send the product link to the first batch of users who left emails, gather feedback, improve, and relaunch in a 'build–feedback–edit–rebuild' loop.",
+        "why_it_worked": "Early email list from the validation landing page becomes the first user base and feedback source.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leverages his own X (Twitter) following / build-in-public channel as the distribution and validation engine for every project.",
+    "content_strategy": "Building-in-public posts on X documenting each project; relies on trend/timing detection from X sentiment.",
+    "paid_vs_organic": "Primarily organic via building in public on X; has access to paid tools (TinyAds, influencer/UGC tools) but emphasizes organic build-in-public.",
+    "referral_virality": null,
+    "timeline": "Build/validate/sell each micro business in ~30 days; individual projects sold after 40 days to 6 months. SoftGen grew $20K to $500K ARR in 3 months and sold in 3 months.",
+    "what_failed": "QuizBot was 'not so successful' — only made $1K and sold for $5K after 3 months.",
+    "lessons": "Set your selling timeline up front (3/6 months) since it defines the roadmap. Validate with a landing page and emails before building. Package the business as an asset a buyer can run, with clean metrics (ARR, gross margins, ARPU, LTV, CAC, churn)."
+  },
+  "growth_tactics": "5-step framework: (1) set goals/timeline, (2) validate with a yep.so landing page + emails via build-in-public, (3) build with a feedback loop, (4) grow via build-in-public, (5) sell by packaging as an asset with strong metrics. All ideas sourced from X trends; timing is the key differentiator.",
+  "challenges": "Building while working a full-time 9-to-5 (used Pomodoro technique and calendar blocking). A signed new job offer was rescinded due to the employer's financial problems, which pushed him to go all-in on SoftGen.",
+  "outcome": "Sold six micro-SaaS projects (e.g., Pitch 2.0 $2.5K, OneUp.ai ~$25K, YourCoverLetter $7K, RecapAI $34K, QuizBot $5K, WebDesigner.io $12K) plus SoftGen (grown $20K→$500K ARR, sold ~3x ARR) — ~$1M total.",
+  "key_lessons": "Ship fast and treat apps as assets to build and sell. Adapt and change perspective when situations change — a negative event (rescinded job) can become the opportunity to go all-in. Buyers care about ARR, gross margins, ARPU, LTV, CAC, and churn.",
+  "notable_quotes": [
+    "I started a challenge where I just build, scale, and sell projects.",
+    "I usually consider like a 15% of conversion rate on my landing page as a good [benchmark].",
+    "You need to package the business as an asset someone else can run."
+  ],
+  "domain": "AI Tools",
+  "published": "2025-10-21",
+  "business_model_detail": "subscription (build, scale, and sell)"
+}

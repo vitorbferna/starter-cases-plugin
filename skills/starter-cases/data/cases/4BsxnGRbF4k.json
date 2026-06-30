@@ -1,0 +1,86 @@
+{
+  "id": "4BsxnGRbF4k",
+  "title": "I Found a Business for Sale and Rebuilt It Into $20K/Month",
+  "url": "https://www.youtube.com/watch?v=4BsxnGRbF4k",
+  "business_name": "Scrape Creators",
+  "founder_names": [
+    "Adrian"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Developer tools / Web scraping API",
+  "business_model": "One-time / Product sales",
+  "revenue": {
+    "amount": "$20,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Technical; learned to code at App Academy bootcamp, worked as an engineer for 3 years, and studied scraping for 3 years. Node.js/JavaScript developer.",
+  "tools_used": [
+    "Node.js",
+    "JavaScript",
+    "impit (Apify HTTP package)",
+    "Evomi",
+    "Webshare",
+    "Massive (proxies)",
+    "render.com",
+    "AWS Lambda",
+    "Cursor",
+    "Supabase",
+    "Astro",
+    "React",
+    "Notion"
+  ],
+  "summary": "Adrian, a solo developer in Austin, found a scraping API business listed for sale on Acquire.com and, instead of buying it, rebuilt it himself into Scrape Creators making $20,000/month. It's a credit-based social-media scraping API. His playbook is to find pre-validated SaaS on a brokerage, reverse-engineer how they got customers, and replicate it.",
+  "idea_origin": "A Twitter follower DM'd him a listing on Micro Acquire/Acquire.com for a scraping API (because Adrian already had a social-media product). He saw the listing did $30K MRR, was 3 years old, had <100 customers, and got all customers from SEO — and realized he had the skill set to replicate it.",
+  "what_it_does": "Scrape Creators is an API that scrapes public social media data (Instagram, YouTube, Twitter) and ad libraries (Facebook, LinkedIn). It handles infrastructure, proxy rotation, etc. Used by link-in-bio tools and analytics/short-form-content trackers. Credit-based: $10/5,000 credits, $50/25,000, $500/500,000. Does ~20M API requests/month.",
+  "customer_acquisition": {
+    "cold_start": "His first customer came by accident: he scraped a company's site and posted about it, and the company's CTO commented on that post and became a customer. Got his first customer a few weeks after launching.",
+    "primary_channel": "Twitter presence + targeted commenting/outreach",
+    "channels": [
+      {
+        "channel": "Twitter",
+        "what_they_did": "Hangs out on Twitter posting content so people see him; his first customer came from a CTO commenting on a post about a site Adrian had scraped.",
+        "why_it_worked": "Existing presence and content visibility; demonstrates expertise in scraping.",
+        "results": "First customer acquired (by accident)",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Targeted outreach (free credits offer)",
+        "what_they_did": "Whenever someone posts a launch video involving scraping social media, he comments offering 10K free credits to try his API.",
+        "why_it_worked": "Free credits lower the barrier; targets people who already have a scraping need.",
+        "results": null,
+        "cost": "free (credits) / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO (the model being copied)",
+        "what_they_did": "The original business he copied got essentially all its customers from SEO; he identified this as the proven channel and planned to replicate it.",
+        "why_it_worked": "A scraping API doesn't need many customers for decent MRR (~12 customers pay the majority of his MRR).",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Has a presence on Twitter that he uses to attract customers and reasoned he could hit the revenue target via Twitter DMs even without SEO.",
+    "content_strategy": "Posts content on Twitter, including posts about companies he scrapes.",
+    "paid_vs_organic": "Entirely organic (Twitter, outreach, SEO model).",
+    "referral_virality": null,
+    "timeline": "Built MVP in a couple of weeks (had scrapers from prior 3 years' experience); first customer a few weeks after launch.",
+    "what_failed": "Earlier (before Scrape Creators) he freelanced, built a course, and built other products without success until he stuck with this one thing.",
+    "lessons": "Reverse-engineering how a target business acquired customers is the most important step — 'not so hard to build the product, but how are they getting customers?' Pick one thing and do something every single day to promote or improve it."
+  },
+  "growth_tactics": "Playbook: browse Micro Acquire, filter by SaaS and asking price (≥$300K) for pre-validated ideas, pick a niche you know, reverse-engineer the website and their acquisition channel, build it (don't copy word-for-word), and work on it daily. Reliability and easy founder contact differentiate the product.",
+  "challenges": "Scrapers break often, so reliability and responsive communication are key differentiators. Most cost goes to proxies (~$1,500/month).",
+  "outcome": "~$20,000/month from ~600 people who have paid (not all recurring); ~12 customers drive the majority of MRR. ~20M API requests/month. ~80% margin (proxies ~$1,500/mo, Philippines dev ~$500/mo, servers ~$400/mo).",
+  "key_lessons": "Don't wait for a genius idea — copy a proven model and execute better. The hard part is customer acquisition, not building. Stop bouncing between ideas; pick one thing and work on it every single day.",
+  "notable_quotes": [
+    "If something is working, you have a moral obligation to copy it.",
+    "Not so hard to build the product, but how are they getting customers? This is arguably the most important part.",
+    "Stop bouncing around ideas and just pick one thing. Do it every single day."
+  ],
+  "domain": "Developer Tools",
+  "published": "2025-10-19",
+  "business_model_detail": "credit-based / pay-as-you-go (one-time credit purchases)"
+}

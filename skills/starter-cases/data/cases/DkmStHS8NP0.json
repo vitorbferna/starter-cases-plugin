@@ -1,0 +1,78 @@
+{
+  "id": "DkmStHS8NP0",
+  "title": "My App Made $120K in 24 Hours",
+  "url": "https://www.youtube.com/watch?v=DkmStHS8NP0",
+  "business_name": "Flogga",
+  "founder_names": [
+    "Umberto"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Yoga / Wellness",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$9,000-$10,000",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "team",
+  "technical_background": "Non-developer; studied economics; former advertising/growth strategist; hired a developer to build the app",
+  "tools_used": [
+    "Flutter",
+    "Firebase",
+    "RevenueCat",
+    "Vimeo",
+    "OneSignal"
+  ],
+  "summary": "Umberto, a former growth strategist with no coding background, built Flogga, a yoga app for teachers and practitioners. He pre-launched it in May 2025 with a lifetime deal and generated over $120,000 in 24 hours, then transitioned to a subscription model now doing $9,000-$10,000/month.",
+  "idea_origin": "He and his girlfriend ran Play Pause Be, a physical yoga card-deck brand (launched on Kickstarter, $200K+ in the first month). About 1.5 years ago he felt the brand could evolve, and sketched an app to transform the physical product into a tech product without losing the mindful core.",
+  "what_it_does": "A yoga app for teachers and practitioners with a sequence builder — tap a yoga style, browse and select poses, filter by category/chakra/benefit, get AI suggestions for poses that flow well, personalize timers and sides, view detailed pose videos, and run a guided personalized practice.",
+  "customer_acquisition": {
+    "cold_start": "Warmed up an existing audience (from the physical product business) over a ~1-month-and-1-week pre-launch email sequence plus lead generation to reach new people, then launched a lifetime deal that generated $117K-$120K on day one (~500-600 early customers).",
+    "primary_channel": "Email pre-launch sequence to existing audience + lifetime deal launch",
+    "channels": [
+      {
+        "channel": "Email pre-launch sequence",
+        "what_they_did": "Ran a ~5-week pre-launch email sequence (also repurposed as blog posts): early emails used storytelling and built curiosity without revealing the product, then teased the physical product on the back and something new in front to create confusion/curiosity, then unveiled the app and linked to a YouTube walkthrough, then built toward the launch explaining the limited (in number and time) lifetime deal. Never revealed the price before launch day so buyers evaluated on features/vision, not price.",
+        "why_it_worked": "Curiosity and storytelling positioning, plus scarcity (limited spots and time frame) reduce procrastination; withholding price prevents price-based decisions during warm-up.",
+        "results": "Generated $117,000 by end of launch day (over $120,000 in 24 hours); ~500-600 early customers.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Lead generation (cold audience)",
+        "what_they_did": "Ran lead generation to reach people who had never heard of the brand, ahead of the launch.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "YouTube video walkthrough",
+        "what_they_did": "Recorded a YouTube video walking through exactly all features in the app, then linked it in emails; told viewers the app works like this now, more features coming, buy lifetime now with no refunds or wait for subscriptions.",
+        "why_it_worked": "Transparency about current state and roadmap built trust for the lifetime purchase decision.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — leveraged the existing customer base from his physical yoga-deck business (Play Pause Be) built via Kickstarter and prior launches.",
+    "content_strategy": "Storytelling/curiosity-driven email sequence over ~5 weeks, repurposed into blog posts; a feature-walkthrough YouTube video.",
+    "paid_vs_organic": "Mix — organic email to existing audience plus paid lead generation; ad creatives prepared as part of the launch machine.",
+    "referral_virality": "Created a Telegram group with early adopters (community, not a referral loop).",
+    "timeline": "Pre-launch lasted ~1 month and 1 week; launched May 5, 2025 at 2pm and generated $117K by end of day; now ~4,000 active users (paid + free) and $9-10K/month.",
+    "what_failed": null,
+    "lessons": "Validate before building (talk to 5-10 people in your target market without telling them why — read The Mom Test). Build a content buffer before promoting. Structure pricing into tiers ($109/$199/$349) so cheaper tiers anchor the expensive one. Be transparent about limitations, set no-refund and limited time/spots (5-7 days max) to force decisions. Never reveal price before launch day. Monetize as early as possible."
+  },
+  "growth_tactics": "Lifetime deal launch as capital-raising-from-customers; three price tiers to anchor; scarcity (limited time and spots); transparency and roadmap; early-adopter Telegram community for feedback.",
+  "challenges": "Non-linear path (failed 2012 startup, ski instructor, fashion photographer); not a developer (hired one); educating users on a new product category.",
+  "outcome": "$120K in 24 hours at launch; ~4,000 active users; now $9,000-$10,000/month recurring.",
+  "key_lessons": "Lifetime deals are the smartest early-stage move for bootstrappers — they convert assumptions into cash, raise capital without giving up equity, and produce committed users who give great feedback. Stop waiting for perfect; ship earlier and learn in public.",
+  "notable_quotes": [
+    "We pre-launched it in May 2025 with a lifetime deal, and we generated over $120,000 in just 24 hours.",
+    "Never show the price before the actual launch date.",
+    "You're basically raising capital from your customers without giving away equity, control, board seats, and getting amazing feedback."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2026-03-29",
+  "business_model_detail": "subscription (monthly, quarterly, yearly), launched with lifetime deal"
+}

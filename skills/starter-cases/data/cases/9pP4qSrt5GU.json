@@ -1,0 +1,88 @@
+{
+  "id": "9pP4qSrt5GU",
+  "title": "I Made $2.3M Writing Like a 5th Grader",
+  "url": "https://www.youtube.com/watch?v=9pP4qSrt5GU",
+  "business_name": "Copy MBA (copywriting freelance → agency → education company)",
+  "founder_names": [
+    "Mason (Cardinal Mason)"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Copywriting / Marketing education",
+  "business_model": "Service / Agency",
+  "revenue": {
+    "amount": "$2,300,000",
+    "period": "total (by age 21)",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": null,
+  "tools_used": [
+    "Google Domains",
+    "Carrd",
+    "MailTrack",
+    "Hunter.io",
+    "Instagram",
+    "TikTok",
+    "Slack"
+  ],
+  "summary": "Mason, a 21-year-old college dropout, taught himself copywriting and went from $10/hour packing boxes to $2.3M, peaking at $48K/month as a freelancer before building an email marketing agency (multiple six figures) and then an education company, Copy MBA. He got his first clients via cold email to companies he found through Instagram ads.",
+  "idea_origin": "He fell in love with copywriting 'at first sight' as an accessible skill anyone can do, and believed it was an underserved need — most of the 35M US small businesses lack good copy, while there are only ~45,000 freelance copywriters.",
+  "what_it_does": "Copywriting — writing marketing materials (emails, ads, social posts, texts) for businesses. Evolved from freelance copywriting to an email marketing agency to Copy MBA, an education/program company teaching people copywriting.",
+  "customer_acquisition": {
+    "cold_start": "His first clients came from cold email: since you can't Google 'companies that will pay me to write copy', he scrolled Instagram and waited for ads (roughly every 3-4 posts is an ad), found the companies running ads, identified the founder, found their email, and sent a cold email. One responded, got on a call, and he closed a $2,500/month retainer for emails/ads/blogs. His very first gig was a music blog paying ~1.5 cents/word (~$15 per 1,000 words).",
+    "primary_channel": "Cold email outreach (to companies found via Instagram ads)",
+    "channels": [
+      {
+        "channel": "Cold email outreach",
+        "what_they_did": "Scroll Instagram for ads (every ~3-4 posts), identify advertising companies, find the founder and their email, and send a cold email pitching copywriting services.",
+        "why_it_worked": "Companies already running ads are spending on marketing and need copy; targeting them directly surfaces buyers with budget and intent.",
+        "results": "Landed a client at $2,500/month (emails, ads, blogs)",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Job boards / cold scrolling (early)",
+        "what_they_did": "Scrolled constantly looking for any company that would hire him; landed a music blog at ~1.5 cents/word (~minimum wage).",
+        "why_it_worked": null,
+        "results": "~$15 per 1,000 words",
+        "cost": "free / time investment",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Networking / Partnerships",
+        "what_they_did": "Built relationships with well-connected people in the copywriting space — e.g., made a custom onesie for influencer Chase's newborn reading 'email marketing is dad' (a play on 'email marketing is dead'); the stunt started the relationship and Chase gave him one of his first big gigs.",
+        "why_it_worked": "A memorable, value-first gesture plus genuine offers to help built relationships with influential people who provided clients and credibility.",
+        "results": "Got one of his first major gigs from Chase",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "TikTok / Content (for the education company)",
+        "what_they_did": "Creates content daily — going live once or twice a day, making TikTok videos talking to students about copywriting — to build the Copy MBA audience.",
+        "why_it_worked": "Content builds an audience he can sell the education program to; he notes for every 100K views, ~5 people actually try copywriting.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Later leverages a content audience (TikTok, lives) and an email list to grow Copy MBA; early on he had no audience and relied on cold outreach.",
+    "content_strategy": "For the education company: daily content, going live 1-2x/day, TikTok videos talking to/about students and copywriting.",
+    "paid_vs_organic": "Entirely organic (cold email, networking, content).",
+    "referral_virality": null,
+    "timeline": "Within a few months of starting freelancing he was making a doctor's salary; peaked at $48K/month; Copy MBA 'did a millie in 96 days'.",
+    "what_failed": "Doing one-off gigs (e.g., 100 product descriptions for $1,000) then chasing the next client is a mistake versus recurring retainers.",
+    "lessons": "Get recurring agency-style retainers ($2-4K/month) instead of one-off gigs. Provide more value. Target businesses already running ads. A memorable, value-first gesture opens doors with influential people."
+  },
+  "growth_tactics": "Land recurring retainers, deliver lots of value, and keep adding clients (you'll find time to squeeze them in). Move up the value chain from freelancer to agency to education company. Build network via value-first gestures and use content to grow an audience to sell to.",
+  "challenges": "Imposter syndrome on first client ($2,500/month felt like a year's income); freelancer income caps around $30-40K/month, requiring building an agency/team to scale further; the $48K/month freelance peak 'wasn't sustainable'.",
+  "outcome": "$2.3M total by age 21. Peaked at $48K/month freelancing, built a multiple-six-figure email marketing agency, and now focuses on Copy MBA (education), which did $1M in 96 days. Still freelances a bit (writes for Chase as 'Alex in my Inbox') to stay sharp.",
+  "key_lessons": "Copywriting is an accessible, low-cost skill (~$40 to start) with huge demand and few serious practitioners. Get good fast by immersing yourself and writing constantly. Move from one-off gigs to recurring retainers, then build something bigger. Don't procrastinate; mistakes are never as bad as you fear.",
+  "notable_quotes": [
+    "I went to Instagram. I would just wait for ads... I figure out who the founder is and then figure out what their email is. And then I would just send them a cold email.",
+    "You only need four, five, six clients to make really solid money, like six figures.",
+    "Basically what people do is they don't understand that they can get like recurring sort of like agency style retainers... they just do these one-off gigs."
+  ],
+  "domain": "Education",
+  "published": "2023-08-23",
+  "business_model_detail": "freelance retainers, agency services, then education/program"
+}

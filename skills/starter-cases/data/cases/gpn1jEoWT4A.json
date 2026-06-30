@@ -1,0 +1,81 @@
+{
+  "id": "gpn1jEoWT4A",
+  "title": "How I Built It: $15K/month Mobile App",
+  "url": "https://www.youtube.com/watch?v=gpn1jEoWT4A",
+  "business_name": "HabitKit",
+  "founder_names": [
+    "Sebastian"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Productivity / Habit tracking",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$15,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Computer science degree (master's) and 3 years as a programmer at a mid-sized company before going solo",
+  "tools_used": [
+    "Flutter",
+    "Cursor",
+    "Astro (ASO keyword tool)",
+    "App Figures",
+    "RevenueCat",
+    "Raycast",
+    "1Password",
+    "Apple Search Ads"
+  ],
+  "summary": "Sebastian, a German developer, quit his job with 12 months of runway and after early failures built HabitKit, a visually appealing, privacy-first habit tracker (tile-based grid chart). It reached 300,000+ downloads and $15,000 MRR, driven mainly by building in public and App Store Optimization. He ranks top 5 for 'habit tracker' in multiple countries.",
+  "idea_origin": "He quit his job to become an indie app developer with no specific idea, just 12 months of runway. After ~6 months of little success, he built HabitKit (idea came in summer 2022) to solve his own problem - he builds apps that solve his own problems so he's always his first customer.",
+  "what_it_does": "A visually appealing, simple habit-tracking mobile app centered on a tile-based grid chart visualizing habit progress; privacy-first with all data stored locally on the device, no sign-in or authentication required.",
+  "customer_acquisition": {
+    "cold_start": "After quitting his job and 6 months in with less than a dozen downloads on earlier attempts, he started sharing HabitKit's development progress (screenshots) on social media; the positive reception to early screenshots told him to hurry the app to the store. He built and shipped the MVP in ~2 months.",
+    "primary_channel": "App Store Optimization (ASO), with building in public important early on",
+    "channels": [
+      {
+        "channel": "Build in public",
+        "what_they_did": "Shared his journey and development process across X, LinkedIn, Blue Sky, and Threads with authentic content about wins, failures, and successes.",
+        "why_it_worked": "Authentic build-in-public content created unexpected opportunities - podcast guesting, being featured in videos, and connections with other app developers.",
+        "results": "Led to podcast appearances, video features, and good connections to other app developers; a huge part of his early success.",
+        "cost": "free (time investment)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "App Store organic (ASO)",
+        "what_they_did": "Edited app store metadata - keywords, app name, subtitle, screenshots - to rank for target keywords. Put 'habit tracker' (his main keyword) right at the start of his app name. Did keyword research with the Astro tool. Gathered reviews by showing the native review dialogue right after a user's first success moment (checking off their first habit), so most gave five stars.",
+        "why_it_worked": "Ranking top spots for high-traffic keywords like 'habit tracker' drives huge organic download volume; asking for reviews at the success moment yields many five-star ratings that boost ranking.",
+        "results": "300,000+ downloads, 2,000+ reviews/ratings, top 5 for 'habit tracker' in multiple countries.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (Apple Search Ads)",
+        "what_they_did": "Ran a simple, low-budget Apple Search Ads campaign spending only $100/month.",
+        "why_it_worked": "Used mainly as a potential ranking-boost strategy on the hope that Apple favors developers who also run ads on its platform.",
+        "results": null,
+        "cost": "paid ($100/month)",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "Built a following and connections through build-in-public rather than leveraging a pre-existing audience.",
+    "content_strategy": "Authentic build-in-public posts (screenshots, wins/failures/successes) across X, LinkedIn, Blue Sky, and Threads.",
+    "paid_vs_organic": "Primarily organic (build in public + ASO); minimal paid ($100/month Apple Search Ads as a ranking nudge).",
+    "referral_virality": null,
+    "timeline": "First 6 months after quitting were challenging with little revenue; built HabitKit MVP in ~2 months; reached $3,000 MRR by end of 2023 and over $15,000 MRR by end of 2024; quit his job the second time at the start of 2024.",
+    "what_failed": "Earlier app attempts during his first 12-month runway had less than a dozen downloads, making him feel like a failure and forcing him to temporarily return to his old job.",
+    "lessons": "Build in public to create opportunities; do ASO (front-load your main keyword, gather reviews at the success moment) to compete with big brands without a marketing budget; you don't need a big marketing budget if you secure a good app store ranking."
+  },
+  "growth_tactics": "Building in public for early traction and connections; aggressive ASO (keyword-optimized metadata, review prompts at success moments); low-budget Apple Search Ads as a ranking nudge.",
+  "challenges": "First 6 months of low revenue and feeling like a failure (had to return to his old job after the initial 12-month deadline); lacked motivation to code on his own apps after 8-hour workdays, which is why quitting was the only way to start.",
+  "outcome": "300,000+ downloads, 2,000+ reviews, $15,000 MRR, solo founder full-time since early 2024; expenses very low (~$200-300/month plus RevenueCat's 1% revenue cut).",
+  "key_lessons": "Save money for a sabbatical and set a deadline to focus full-time on your app; start building anything to generate ideas; build apps that solve your own problems so you're your own first customer; ASO lets a solo dev compete with big brands.",
+  "notable_quotes": [
+    "I quit my job with no idea, just 12 months of runway.",
+    "If you manage to secure a good ranking on the app store, you don't need a big marketing budget and you can compete with bigger brands.",
+    "I will always be my first customer."
+  ],
+  "domain": "Productivity",
+  "published": "2025-06-21",
+  "business_model_detail": "subscription (in-app purchases / RevenueCat)"
+}

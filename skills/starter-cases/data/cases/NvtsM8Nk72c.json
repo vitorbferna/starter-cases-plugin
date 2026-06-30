@@ -1,0 +1,84 @@
+{
+  "id": "NvtsM8Nk72c",
+  "title": "How I Built It: $23K/month micro-saas",
+  "url": "https://www.youtube.com/watch?v=NvtsM8Nk72c",
+  "business_name": "Data Fetcher",
+  "founder_names": [
+    "Andy Cloak"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Developer tools / Data integration (Airtable)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$23,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Studied engineering, self-taught coder, former freelance React developer in London",
+  "tools_used": [
+    "TypeScript",
+    "React",
+    "Airtable Extension SDK",
+    "PostgreSQL",
+    "GraphQL",
+    "Node",
+    "Next.js",
+    "Tailwind",
+    "Shadcn",
+    "Heroku",
+    "Hetzner (HTNA)",
+    "Help Scout",
+    "Fastmail",
+    "Plausible",
+    "MailerLite",
+    "ChartMogul",
+    "Airtable",
+    "Exploding Topics",
+    "Claude"
+  ],
+  "summary": "Andy Cloak, a solo founder in London, built Data Fetcher, an Airtable extension that connects Airtable to any platform via APIs and scheduled imports, growing it to 600 paying customers and $23,000 MRR. He found the opportunity by spotting a proven Google Sheets add-on pattern and porting it to the fast-growing Airtable marketplace early. Growth came from being early on the marketplace plus content marketing on popular use cases.",
+  "idea_origin": "He saw a similar Google Sheets add-on ('API Connector') with ~100,000 users doing well, and having hit this data-pulling problem himself on Airtable (pulling financial data into Airtable for an IPOs newsletter), thought he could build the same for the fast-growing, newly-launched Airtable marketplace. Validated by reading Airtable forums for the pain point.",
+  "what_it_does": "Data Fetcher is an Airtable extension that connects Airtable to any other platform via APIs, letting users pull data in automatically on a schedule (e.g. Facebook Ads, Google Analytics, marketing/operations data) instead of manually.",
+  "customer_acquisition": {
+    "cold_start": "Got the first customer within a few days, thanks to being early on the Airtable marketplace, which provided a steady stream of qualified leads who trusted the tool because it was approved by the platform.",
+    "primary_channel": "Airtable marketplace distribution (being early), then content marketing",
+    "channels": [
+      {
+        "channel": "Marketplace (Airtable)",
+        "what_they_did": "Built on and listed in the Airtable marketplace very early on a fast-growing platform, borrowing the proven add-on pattern from Google Sheets and making it feel native to Airtable.",
+        "why_it_worked": "Being early on the marketplace of a fast-growing platform delivers a steady stream of highly qualified leads who trust you because the platform approved you; the niche is big enough to change his life but too small to attract well-funded competitors - a perfect indie-hacker sweet spot.",
+        "results": "First customer within a few days; grew to 600 paying customers and $23K MRR.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Content marketing / SEO",
+        "what_they_did": "Noticed certain use cases and APIs coming up repeatedly, so wrote blog posts and created YouTube videos about the most popular integrations/use cases; then later built no-code integrations for less technical users and continued the 'talk to customers, get feedback, build it, tell people via content' loop.",
+        "why_it_worked": "Targeting the specific high-demand use cases/integrations captured qualified search traffic; making it easier (no-code) expanded the addressable audience.",
+        "results": "Drove revenue to ~$1K MRR after a few months, $3K after a year, $10K after the first year (with no-code integrations), and $20K after 3 years.",
+        "cost": "free (time investment)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Blog posts and YouTube videos focused on the most popular integrations/use cases, driven by patterns he saw in customer usage.",
+    "paid_vs_organic": "Entirely organic (marketplace distribution + content marketing); no paid ads mentioned.",
+    "referral_virality": null,
+    "timeline": "First customer within a few days; ~$1K MRR after a few months; $3K after a year; $10K after the first year; $20K after 3 years; now $23K MRR.",
+    "what_failed": "Earlier side projects he kept chasing (he wasted ~6 months on side businesses) failed because he got bored/lost motivation as growth slowed, rationalizing it as platform risk or market saturation. His first real win, a TikTok influencer directory (scraping TikTok, selling data), reached a few thousand $/month and was sold.",
+    "lessons": "Build early on a fast-growing platform's marketplace for trusted, qualified distribution; do content marketing around your most popular use cases; focus over chasing shiny objects; do early and frequent user testing/customer conversations."
+  },
+  "growth_tactics": "Marketplace distribution + content marketing loop (spot popular use cases, write posts/videos, build no-code integrations to widen the audience); uses a six-step framework for finding platform opportunities; uses Claude as a 'business coach' to stay focused and resist launching new things.",
+  "challenges": "Platform risk (tool becoming redundant if Airtable builds it natively); his own tendency to chase shiny new projects and lose focus (wasted ~6 months); not talking to users for almost a year early on.",
+  "outcome": "600 paying customers, $23,000 MRR, solo founder, 85% margins; biggest cost is hosting ~$2,500/month, SaaS tools ~$1,000/month, co-working ~$150/month.",
+  "key_lessons": "Find platform opportunities via a six-step framework (find a growing platform via Exploding Topics, find a pain point in forums/Reddit/Twitter, borrow a proven add-on pattern, check integration/API availability, do napkin math on opportunity size, assess whether the platform will crush you). Focus beats chasing shiny objects; do proper user testing early and often.",
+  "notable_quotes": [
+    "The main benefit I guess is distribution... you've just got this steady stream of super qualified leads and they trust you because you've been approved by the platform themselves.",
+    "I use Claude as kind of like a business coach... make me focus on the thing that's working.",
+    "Speak to the people that are using what you've built."
+  ],
+  "domain": "Developer Tools",
+  "published": "2025-08-13",
+  "business_model_detail": "subscription (micro-SaaS on the Airtable marketplace)"
+}

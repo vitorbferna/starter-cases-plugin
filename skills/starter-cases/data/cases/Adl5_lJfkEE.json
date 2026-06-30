@@ -1,0 +1,67 @@
+{
+  "id": "Adl5_lJfkEE",
+  "title": "How I Grew My App to $13K/month (Even Though I Hate Marketing)",
+  "url": "https://www.youtube.com/watch?v=Adl5_lJfkEE",
+  "business_name": "SiteGPT",
+  "founder_names": [
+    "Bhanu"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI / Customer Support",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$13,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Technical — software engineer who quit his job to build; built two SaaS products",
+  "tools_used": [
+    "Ahrefs",
+    "Cursor",
+    "Claude Code",
+    "cal.com",
+    "PostHog",
+    "Bento",
+    "Featurebase",
+    "Mintlify",
+    "ChartMogul",
+    "Sibyl AI"
+  ],
+  "summary": "Bhanu, a solo builder from India, grew SiteGPT (an AI chatbot for your website's content) to $13K MRR using 'engineering as marketing' — building ~50 free tools that rank on Google and funnel traffic to the product. Over a million visitors have come with zero paid marketing.",
+  "idea_origin": "While running his first SaaS (Feather), Bhanu saw AI tools popping up on Twitter and spent a weekend learning by building. With 100 Feather customers who all had blogs, he built a chatbot to answer questions about their blog content, then realized it shouldn't be limited to Feather users and spun it out as SiteGPT.",
+  "what_it_does": "SiteGPT ('GPT for your site') gives a website its own 24/7 AI assistant/chatbot that answers everything about the business's content; customers pay a monthly fee based on chatbots, content, or message volume. ~130 businesses.",
+  "customer_acquisition": {
+    "cold_start": "Launched SiteGPT (built in two weeks from his existing Feather customer base context) and it hit ~10K MRR within the first month. Ongoing acquisition is dominated by 'free tools marketing' — building dozens of small free tools that rank on Google and funnel users to SiteGPT.",
+    "primary_channel": "Free tools marketing / SEO (engineering as marketing)",
+    "channels": [
+      {
+        "channel": "SEO / free tools marketing",
+        "what_they_did": "Built ~50 free tools (e.g., PDF-to-markdown, chatbot name generator) each targeting a low-difficulty, high-volume keyword, with a CTA below each tool funneling users to SiteGPT. Uses Ahrefs Keywords Explorer (with the blank-search trick), filters by keyword difficulty (<10) and volume (>1,000), lists keywords in Notion, and uses Cursor to spin up a new tool in <5 minutes by copying existing ones.",
+        "why_it_worked": "Each tool ranks easily for low-competition keywords and is relevant enough that users are potential SiteGPT customers; AI makes producing new tools nearly free, so it's a low-effort, low-cost traffic engine ideal for builders who hate marketing.",
+        "results": "1M+ total website visitors; ~50,000 Google clicks/month (~90% from free tools); ~300 leads/month; ~50,000 visitors/month converting ~200 leads, ~60 trials, 25-40% to customers; ~$1,700-$1,800 LTV",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Initially leveraged his existing 100 Feather customers to seed/validate the chatbot idea, then built SiteGPT's own organic traffic engine.",
+    "content_strategy": "~50 free SEO tools relevant to the product, each with a CTA to SiteGPT; new tools built in <5 minutes with Cursor by cloning existing ones.",
+    "paid_vs_organic": "100% organic — no paid marketing ever; 60-70% of traffic from Google, ~90% of which comes from the free tools.",
+    "referral_virality": null,
+    "timeline": "Two weeks from idea to launch; ~10K MRR within the first month; now $13K MRR (~$500K total revenue since March 2023 launch).",
+    "what_failed": null,
+    "lessons": "Engineering as marketing / free tools marketing is the easiest, lowest-cost, lowest-effort way for builders to drive traffic. 7-step playbook: blank Ahrefs keyword search, filter by include keyword, KD <10, volume >1,000, list keywords in Notion, design a CTA to your product for each, then prioritize by volume/difficulty/effort/relevance. Don't spend months launching — ship the core feature and let user feedback guide direction."
+  },
+  "growth_tactics": "Building a portfolio of ~50 free SEO tools that funnel to the product; high LTV (~$1,700-$1,800) supporting growth; using AI (Cursor) to mass-produce tools cheaply.",
+  "challenges": "SiteGPT got so much traction it left no time for his original product Feather, which he sold for $250,000 to focus on SiteGPT; dislikes traditional marketing (sales, cold email, content).",
+  "outcome": "$13K MRR, ~$500K total revenue since March 2023, ~130 businesses, 1M+ visitors all organic; previously sold Feather (6K MRR) for $250,000.",
+  "key_lessons": "If you hate marketing, do engineering as marketing — build free tools instead of doing sales/cold email. Don't spend months launching; ship the core feature and let user feedback guide the product direction.",
+  "notable_quotes": [
+    "Almost 1 million people have visited my website, thanks to this strategy.",
+    "If I want to create a new tool, it takes less than 5 minutes for me to do it because I already have all these tools.",
+    "I'm a builder, I'm not a marketer."
+  ],
+  "domain": "AI Tools",
+  "published": "2026-01-07",
+  "business_model_detail": "subscription"
+}

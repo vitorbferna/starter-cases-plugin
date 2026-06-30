@@ -1,0 +1,68 @@
+{
+  "id": "Fk2J2U7669o",
+  "title": "How To Build A $100M Podcast Empire",
+  "url": "https://www.youtube.com/watch?v=Fk2J2U7669o",
+  "business_name": "The Danny Miranda Podcast",
+  "founder_names": [
+    "Danny Miranda"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Podcasting",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": null,
+    "period": null,
+    "type": "unknown"
+  },
+  "team": "solo",
+  "technical_background": "non-technical (podcaster/interviewer)",
+  "tools_used": [
+    "Shure MV7",
+    "Zoom",
+    "Anchor"
+  ],
+  "summary": "Danny Miranda started a podcast from his parents' basement in September 2020 with just a laptop and microphone, growing it to 30,000-50,000 downloads a month and 359 episodes in 2.5 years. He landed huge guests like Gary Vaynerchuk by reaching out on Twitter and breaks down how podcasting is an underrated business opportunity.",
+  "idea_origin": "He loved having great phone conversations and wanted to record and share them, and wanted an excuse to talk for an hour with people who fascinated and inspired him (authors like Kamal Ravikant, Gay Hendricks).",
+  "what_it_does": "A long-form interview podcast where Danny interviews fascinating and influential people; revenue avenues include advertising, courses/newsletter funnels, consulting (helping others build podcasts and connecting them to guests), and potential conferences.",
+  "customer_acquisition": {
+    "cold_start": "Started by sending DMs to people he was interested in and recording conversations, putting out three episodes a week from September 2020. For early guests he recommends starting with friends you're comfortable with for the first ~10 episodes.",
+    "primary_channel": "Twitter (for landing guests) + clipping content across platforms (for audience)",
+    "channels": [
+      {
+        "channel": "Twitter / DM outreach (guest acquisition)",
+        "what_they_did": "Sent 100+ DMs/messages to dream guests; used Twitter as the key channel because thoughtful people are there and everyone checks their mentions. Landed Gary Vaynerchuk by tweeting at him, posting a screenshot of a 2009 blog post he wrote about Gary; Gary followed him, he tweeted about the follow, and followers urged Gary to come on — and he did.",
+        "why_it_worked": "Most thoughtful/influential people are on Twitter and check mentions; people underestimate how many will say yes. Public tweets create social momentum (followers nudging the guest).",
+        "results": "Landed Gary Vaynerchuk for episode 39 and other big guests (Andy Frisella).",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Content clipping / multi-platform distribution",
+        "what_they_did": "Chops long episodes into short clips tied to bigger conversations (e.g. entrepreneurship) so people who don't know him will watch. Daily output: at least one full-length/1min+ YouTube video, 2+ YouTube shorts, 3+ Instagram reels, and 5+ Twitter clips per day.",
+        "why_it_worked": "Tapping into bigger conversations reaches people who aren't interested in the hosts themselves; high volume of clips starts many conversations.",
+        "results": "Grew to 30,000-50,000 downloads a month.",
+        "cost": "time investment (later hired an editor)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Three full episodes per week consistently (359 episodes in 2.5 years); daily clips across YouTube (1 long + 2 shorts), Instagram (3 reels), and Twitter (5 clips); tie content to bigger conversations.",
+    "paid_vs_organic": "Organic only.",
+    "referral_virality": null,
+    "timeline": "Started September 2020; 359 episodes in ~2.5 years; 30,000-50,000 downloads/month.",
+    "what_failed": null,
+    "lessons": "Just send more messages — people underestimate how many will say yes; don't reject yourself before asking. Marketing/clipping is mandatory; a big guest alone won't bring listeners. Tap into bigger conversations. Care more than everyone else about your guests and clips. Be consistent — treat each episode like going to the gym."
+  },
+  "growth_tactics": "High-volume content clipping across platforms tapping into bigger conversations; relentless consistency (3 episodes/week); caring more than competitors; can also niche down on a topic.",
+  "challenges": "Getting people to actually listen (the hardest part); standing out among countless podcasts.",
+  "outcome": "30,000-50,000 downloads/month, 359 episodes in 2.5 years, landed major guests; positioned as a potential 'next Joe Rogan.'",
+  "key_lessons": "Anyone with a laptop and internet can start a podcast. Send 100 messages to land guests. Care more than anyone else. Be consistent to become a better communicator. Podcasting is an early, underrated business opportunity with many monetization avenues.",
+  "notable_quotes": [
+    "What people don't realize when they're starting a podcast is they underestimate the amount of people who will say yes to them.",
+    "Twitter is the most untapped resource there is for getting guests.",
+    "If everyone has a podcast the person who cares the most about their podcasts and their guests are gonna win long term."
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2023-06-21",
+  "business_model_detail": "advertising / sponsorships, consulting, courses/newsletters"
+}

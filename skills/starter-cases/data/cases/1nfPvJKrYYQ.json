@@ -1,0 +1,73 @@
+{
+  "id": "1nfPvJKrYYQ",
+  "title": "Our simple app made $100K in 90 days",
+  "url": "https://www.youtube.com/watch?v=1nfPvJKrYYQ",
+  "business_name": "Natural Write",
+  "founder_names": [
+    "Nikita",
+    "Yevgeny (Yini)",
+    "Alexander"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI Writing / Education",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$100,000",
+    "period": "3 months",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Technical; team member Alexander handles all tech; founders code (built product in 2 weeks)",
+  "tools_used": [
+    "Next.js",
+    "PostgreSQL",
+    "Coolify",
+    "NextAuth",
+    "Resend",
+    "TikTok"
+  ],
+  "summary": "Nikita (Serbia) and Yevgeny/Yini (Poland), with tech teammate Alexander, built Natural Write, an AI humanizer writing tool, and took it from zero to $100K in revenue in 3 months using a single TikTok account, all from their bedrooms. They found the idea growth-first (noticing humanizer videos already going viral), built the product in 2 weeks, and grew via copying viral TikTok formats one video per day.",
+  "idea_origin": "During research they noticed many videos about 'humanizers' already going viral on TikTok and figured they could do the same since it's a hot topic that's easy to promote. They decided to spend two weeks building the product and start promoting — a growth-first idea.",
+  "what_it_does": "An AI writing tool: the user pastes AI-generated text, clicks 'humanize,' and receives 100% human-written text that bypasses most AI detectors. Popular with students in schools and universities, and also used by businesses and marketers.",
+  "customer_acquisition": {
+    "cold_start": "After a failed attempt paying influencers, they created their own TikTok accounts and filmed themselves, posting videos every day. They got their first sale from the very first video, then things snowballed.",
+    "primary_channel": "Organic TikTok (copying viral niche formats, one video/day)",
+    "channels": [
+      {
+        "channel": "TikTok content",
+        "what_they_did": "A programmer's step-by-step playbook: (1) Niche research before coding — confirm competitors exist on TikTok and have viral videos, using TikTok search and Creator Search Insights. (2) Create a TikTok account — if outside target location, use a VPN, an iPhone, a phone number from the target location, a new email and Apple ID; first account must be registered on the phone number. (3) Warm up: 30-50 min/day for 3-5 days engaging with niche content (like, comment, follow, search). (4) Recreate what works: make 1:1 high-quality copies of viral niche videos, adding captions in the TikTok editor. (5) Post one video per day at optimal time (usually second half of the day). (6) Innovate with own ideas once you understand the platform. (7) Scale with more accounts and hired creators.",
+        "why_it_worked": "Copying already-proven viral formats in a hot niche removed guesswork; clear problem-solution framing (e.g., the essay-deadline skit) plus daily posting drove high-converting traffic.",
+        "results": "~9 million total TikTok views across all accounts; ~300K total visits; 250K signups; ~80% visit-to-signup conversion; $100K revenue (month 1 $41K, month 2 $32K, month 3 $27K). One Jim Carrey-themed video hit 4M views; a copied video got 1.5M views vs the original's 150K",
+        "cost": "free / time investment (plus ~$5/month VPN, ~$5/month per US phone number)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid influencers",
+        "what_they_did": "First tried hiring and paying influencers to make videos for them.",
+        "why_it_worked": "It didn't — generated some views but almost no conversions.",
+        "results": "Some views, almost no conversions",
+        "cost": "paid",
+        "verdict": "failed"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Copy proven viral formats in the niche (e.g., a Jim Carrey comedy clip framed as 'you have 1 minute to submit your essay'), show the problem then the solution clearly and funnily, add captions, post one video per day at optimal time.",
+    "paid_vs_organic": "Paid influencers failed; organic self-made TikTok content succeeded. Advice: start yourself organically before delegating/hiring.",
+    "referral_virality": null,
+    "timeline": "2 weeks to build the product; first sale from the first video; $100K revenue in 3 months",
+    "what_failed": "Hiring/paying influencers up front generated views but almost no conversions.",
+    "lessons": "Start your TikTok journey yourself to find what works before delegating or hiring; don't overcomplicate — skip inventing your own format and replicate what's already going viral; do niche research (proof of viral competitors) before even coding."
+  },
+  "growth_tactics": "Growth-first idea selection, a programmer's TikTok playbook (research, warm-up, 1:1 copy of viral formats, daily posting, then scale with more accounts and creators), all from a single account initially.",
+  "challenges": "English is not their first language; paid influencers failed initially; needed VPN/phone-number setup to target the right location.",
+  "outcome": "$100K revenue in 3 months (250K downloads/signups), ~80% visit-to-signup conversion, very low costs (~$35/month server, ~$20/month Resend, ~$5/month VPN, ~$5/month per phone number).",
+  "key_lessons": "Start TikTok yourself before hiring; don't overcomplicate; replicate what's already viral; validate the niche on TikTok before building.",
+  "notable_quotes": [
+    "In the beginning, we didn't expect like this video will reach 4 million views.",
+    "Once it gets viral, we start getting a lot of sales immediately.",
+    "Skip inventing your own Tik Tok format and just replicate what's already going viral."
+  ],
+  "domain": "Education",
+  "published": "2025-09-06",
+  "business_model_detail": "subscription"
+}

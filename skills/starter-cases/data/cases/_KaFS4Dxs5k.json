@@ -1,0 +1,75 @@
+{
+  "id": "_KaFS4Dxs5k",
+  "title": "I Copied a $100M SaaS, Undercut Their Prices, and Hit $10K/Month",
+  "url": "https://www.youtube.com/watch?v=_KaFS4Dxs5k",
+  "business_name": "Youform (EUform)",
+  "founder_names": [
+    "Abhishek"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Productivity / Forms (Typeform alternative)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$11,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Technical; experienced developer who has worked with Laravel for ~10 years. Built it himself; wife later created the landing page.",
+  "tools_used": [
+    "Laravel",
+    "AWS",
+    "Cloudflare",
+    "Stripe",
+    "OpenAI",
+    "SiteGPT/Slite (help docs)",
+    "Gmail",
+    "Simple Analytics",
+    "Canny",
+    "Mailgun"
+  ],
+  "summary": "Abhishek built Youform (originally EUform), a simpler, cheaper alternative to Typeform, after noticing Typeform raised its pricing. Over two years he grew it to ~$11,000 MRR with ~35,000 registered users and ~500 paying customers. His strategy is to find a validated big product, identify the gaps, and build a micro version that fills them.",
+  "idea_origin": "While running his previous SaaS (a no-code chatbot builder called Botflow with ~200 users), he found most users wanted a conversational form as a Typeform alternative. He noticed Typeform had raised pricing and, after searching Twitter, Reddit, and Typeform's forum, found additional unmet feature requests — a clear gap in the market.",
+  "what_it_does": "Youform is an online form builder (Typeform alternative). Users collect data via fields (name, email, star rating) and export as CSV. A landing-page feature lets users paste their Typeform URL to auto-generate a Youform in seconds for one-click migration. ~90%+ of features are free (freemium).",
+  "customer_acquisition": {
+    "cold_start": "He had ~200 users on his previous chatbot builder (Botflow) who were using it as a conversational-form/Typeform alternative; he pivoted that audience and need into Youform. He reached out to users wanting a Typeform alternative with a basic landing page explaining his solution.",
+    "primary_channel": "Targeting 'X alternative' demand (search/social) + organic traffic",
+    "channels": [
+      {
+        "channel": "Communities / Social search ('X alternative')",
+        "what_they_did": "Search Twitter and Reddit with keywords like 'Typeform alternative', identify users complaining about pricing/missing features, and reach out to them with a basic landing page explaining the solution.",
+        "why_it_worked": "Messaging that resonates with the ideal customer; targets users already looking to switch from an expensive incumbent.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "One-click migration tool (product-led)",
+        "what_they_did": "Built a landing page where a user pastes their Typeform URL and it generates a Youform within seconds, removing switching friction.",
+        "why_it_worked": "Lets prospects immediately see what they'd get and removes the migration barrier from a competitor.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leveraged ~200 existing users from his previous product (Botflow) who already wanted a Typeform alternative.",
+    "content_strategy": null,
+    "paid_vs_organic": "Primarily organic; gets ~35,000 unique visitors/month. Stresses not neglecting marketing.",
+    "referral_virality": "Good product and customer support keep existing customers and lead them to refer others.",
+    "timeline": "MVP built in 2 weeks; grown to ~$11K MRR over ~2 years (launched 2023).",
+    "what_failed": null,
+    "lessons": "Messaging is key — what your product does should resonate with your ideal customer. Don't neglect marketing. Don't build things just because you can; first find what people are looking for, then build it."
+  },
+  "growth_tactics": "Find a validated incumbent, undercut on price and fill feature gaps, target 'alternative' searchers, and reduce switching friction with a one-click migration tool. Strong product + customer support drives retention and referrals.",
+  "challenges": "Freemium model attracts bad/fraudulent users, so they use OpenAI heavily for fraud detection.",
+  "outcome": "~$11,000 MRR, ~35,000 registered users, ~500 paying customers, ~1.5-2% conversion rate, ~35,000 unique visitors/month, 4M+ form submissions crossed. Monthly costs <$1,200.",
+  "key_lessons": "As a bootstrapper, don't invent — approach an already-validated market with big players and find the gap (pricing or missing features). Messaging and customer support are critical. Avoid social media/marketplace ideas as an indie hacker.",
+  "notable_quotes": [
+    "In my opinion, the best approach to build a SAS is you should not invent things.",
+    "If you can fill that gap you can definitely get users.",
+    "Don't build things because you can... you should first search for what people are looking for and then build it."
+  ],
+  "domain": "Productivity",
+  "published": "2025-08-02",
+  "business_model_detail": "subscription (freemium)"
+}

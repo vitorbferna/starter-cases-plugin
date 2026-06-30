@@ -1,0 +1,80 @@
+{
+  "id": "8kM-JcKpcDs",
+  "title": "How I grew my mobile app to $17K per month",
+  "url": "https://www.youtube.com/watch?v=8kM-JcKpcDs",
+  "business_name": "Wrestle AI",
+  "founder_names": [
+    "George Lampropolis",
+    "Kaden"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Fitness / Wrestling",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$17,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical — 18-year-old college freshman who can't code at all; vibe-coded the app with AI tools and hired developers",
+  "tools_used": [
+    "Rork",
+    "Supabase",
+    "OpenAI",
+    "ChatGPT",
+    "Expo",
+    "Fiverr"
+  ],
+  "summary": "George, an 18-year-old college student who couldn't code, vibe-coded Wrestle AI — an AI wrestling coach that analyzes match videos — using Rork, going idea-to-App-Store in one month. He grew it to $17K/month almost entirely through influencer marketing, launching with his wrestling-influencer co-founder.",
+  "idea_origin": "George understands viral app systems and conversions. He focuses on ideas with uniqueness, helpfulness, and a 'gotcha moment.' Wrestle AI's gotcha moment (upload a match video, get an AI breakdown) was novel enough to stop scrollers — unlike a parallel non-novel app he launched that flopped.",
+  "what_it_does": "Wrestle AI is an AI wrestling coach: users upload videos of their matches and it breaks down what they did right/wrong, scores performance out of 10, and gives drills and training plans. Also includes a calorie tracker, practice mode with live coaching, training programs, match calendar, and weight journal. Pricing $9.99/month or $59.99/year.",
+  "customer_acquisition": {
+    "cold_start": "George's co-founder is one of the biggest influencers in the wrestling space, so they launched with him. They set up a pre-order to hit the top charts, and on release day the app was #18 on the App Store purely from his influence (3,000-4,000 pre-orders). Once that audience saturated (~month two), they began paying other influencers.",
+    "primary_channel": "Influencer marketing",
+    "channels": [
+      {
+        "channel": "Influencer marketing (co-founder's audience)",
+        "what_they_did": "Launched with the co-founder (a top wrestling influencer) driving a large first push; ran a pre-order to climb the charts.",
+        "why_it_worked": "An influential co-founder gave instant credibility and reach in the niche; pre-orders concentrated downloads on launch day to hit top charts.",
+        "results": "#18 on the App Store on release day; 3,000-4,000 pre-orders",
+        "cost": "free (co-founder) / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid influencer marketing (outreach)",
+        "what_they_did": "After saturating the co-founder's audience, invested ~$500+ paying influencers. Playbook: DM 100 people/day with 'paid promo?' as the first words; move conversations to a phone call to negotiate; close deals at 20-50% upfront for 4-5 videos with a view guarantee based on $2-5 CPM (e.g., $225 for videos with a 100K-view guarantee, ~$50-100 upfront); hire a VA to mass-DM when starting out.",
+        "why_it_worked": "'Paid promo' as the first two words captures influencers flooded with DMs; phone negotiation closes far better than text; CPM-based view guarantees de-risk spend; once the brand is known, response rates jump.",
+        "results": "~$13K for the month from this push; 2M+ social impressions, ~17,000 downloads overall",
+        "cost": "paid — ~$500+ (started with $500, adding ~$250 more)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Organic social (gotcha moment content)",
+        "what_they_did": "Created short-form clips (TikTok/YouTube Shorts) built around the app's 'gotcha moment' to stop scrollers.",
+        "why_it_worked": "A novel, eye-catching gotcha moment ('purple cow') makes creatives convert; a parallel non-novel app got ~100 downloads off 1.8M impressions because it lacked this.",
+        "results": "Over 2 million impressions on social media",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — co-founder Kaden is one of the biggest wrestling influencers, providing the entire initial audience and launch-day push.",
+    "content_strategy": "Short-form videos engineered around the app's gotcha moment to stop scrolling; influencer-created content scaled via outreach.",
+    "paid_vs_organic": "Started with the co-founder's organic influence + pre-orders, then scaled with paid influencer deals (~$500+). Organic virality of the creative validates before paid scaling.",
+    "referral_virality": "Designs apps with how users could organically share them in mind, so growth isn't all ad spend.",
+    "timeline": "Idea to App Store in 1 month; launched Sept 26; co-founder's audience carried month one, paid influencers from month two; $17K/month within ~6 months.",
+    "what_failed": "A parallel app ('Green') launched with a million-follower influencer got ~100 downloads off 1.8M impressions because the idea wasn't novel/eye-catching (no purple-cow gotcha moment).",
+    "lessons": "A viral idea (uniqueness + helpfulness + gotcha moment) matters even more than distribution. For influencer outreach: lead DMs with 'paid promo,' get on the phone to negotiate, structure CPM-based deals with view guarantees, and use a VA to mass-DM early. Build novel apps so creatives convert."
+  },
+  "growth_tactics": "6-step vibe-coding process; pre-orders to chart-rank on launch day; influencer marketing playbook; high-converting onboarding (educate, personalize, create FOMO, show gotcha moment behind a paywall) leveraging sunk-cost fallacy; reinvesting all profit (won't take money out until 100K MRR).",
+  "challenges": "Earlier failed self-improvement app (lost all money after agencies took 1.5 years and the hype died); had to work at TJ Maxx; the AI API went down at 11:30pm right before the midnight launch and was only fixed at 5am; Apple rejections.",
+  "outcome": "$17,000/month (8K from monthly subs, rest from yearlies), ~17,000 downloads, 2M+ social impressions, ~6 months after launch; now expanding past vibe coding into product quality.",
+  "key_lessons": "Anyone can build a mobile app with AI tools (Rork) + hiring out gaps. A novel 'gotcha moment' idea is essential. Copy proven high-converting onboarding flows. Hire well and sell people on your vision. Reinvest profits and stay disciplined.",
+  "notable_quotes": [
+    "Yeah, I literally don't know how to code at all.",
+    "if you don't have a viral idea in nature, distribution doesn't matter",
+    "step one, if you're just starting out, DM 100 people a day"
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-12-14",
+  "business_model_detail": "subscription"
+}

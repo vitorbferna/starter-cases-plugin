@@ -1,0 +1,99 @@
+{
+  "id": "7pCgbhUWW54",
+  "title": "I Turned One Website Into $1M/Year",
+  "url": "https://www.youtube.com/watch?v=7pCgbhUWW54",
+  "business_name": "Swim University",
+  "founder_names": [
+    "Matt"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Pool & Hot Tub Care / Education",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": "$1M",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "self-taught web designer/developer (hand-codes HTML); 'terrible' writer by his own admission",
+  "tools_used": [
+    "WordPress",
+    "Asana",
+    "Google Drive",
+    "Semrush",
+    "Rank Math",
+    "Lasso",
+    "ChatGPT",
+    "Klaviyo",
+    "YouTube",
+    "AdSense"
+  ],
+  "summary": "Matt runs Swim University, a media/education company teaching homeowners how to care for pools and hot tubs via content (blog, YouTube ~225K subscribers, newsletter ~100K). It hit $1M/year (~$100K+/month), monetized through AdSense, affiliate marketing, courses, and a physical book — run as a three-person family business.",
+  "idea_origin": "While working as a marketing director at a pool company, customers kept asking him for water-testing advice and which chemicals to buy. He realized he could deliver that same guidance at scale as blog posts and videos, recommending products to buy.",
+  "what_it_does": "An online education media company that teaches homeowners how to care for their pools and hot tubs through blog posts (SEO), a YouTube channel, and a newsletter; sells courses (3 pool, 1 hot tub) and a physical book.",
+  "customer_acquisition": {
+    "cold_start": "Built the site himself in pure HTML while working at a pool company; his boss found out and fired him, so he went all-in. Made $20,000 the first year, $40,000 the second, supplementing with website design work.",
+    "primary_channel": "Content / SEO (one piece of content repurposed across all platforms)",
+    "channels": [
+      {
+        "channel": "SEO / Blog content",
+        "what_they_did": "Writes blog posts (repurposed from video scripts) that rank on Google, recommending products with affiliate links. Uses Semrush and Rank Math.",
+        "why_it_worked": "Consistent, helpful content ranks and drives ongoing organic traffic in a low-competition 'boring' niche.",
+        "results": "Part of reaching $1M/year",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube",
+        "what_they_did": "Posts one long-form video a week plus three short-form videos a week; one PowerPoint-based pool-care video has dominated every year despite no script. Channel has ~225,000 subscribers.",
+        "why_it_worked": "It doesn't matter how polished the video is — only that the content is good; YouTube drives AdSense revenue and audience.",
+        "results": "~225,000 subscribers; one evergreen video dominates yearly",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Short-form content (cross-platform)",
+        "what_they_did": "Repurposes the long-form video into 3 short-form videos/week posted on YouTube, Instagram, TikTok, Pinterest, Twitter, LinkedIn — 'anybody that will take a short form video'.",
+        "why_it_worked": "Maximizes reach from a single content production effort.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email newsletter",
+        "what_they_did": "Funnels traffic into an email list (~100,000 pool owners) and sends 2-3 emails a week (seasonally), via Klaviyo.",
+        "why_it_worked": "Owned audience to drive course/book sales repeatedly.",
+        "results": "~100,000 subscribers",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Runs ads to supplement and amplify the content/funnel.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "Built a large owned audience over ~20 years (YouTube 225K, newsletter 100K) used to sell courses and books.",
+    "content_strategy": "One long-form YouTube video/week, three short-form videos/week distributed across all platforms, scripts turned into ranking blog posts, all feeding the email list — 'the same exact thing I've been doing since day one'.",
+    "paid_vs_organic": "Primarily organic content/SEO/YouTube/email; paid ads supplement.",
+    "referral_virality": null,
+    "timeline": "Built while employed; $20K year one, $40K year two; ~20 years to reach $1M/year — a slow grind.",
+    "what_failed": "Moved away from AdSense early because ads looked irrelevant to his content; a $50 PDF didn't sell until he lowered the price step by step to find the $24-29 price point.",
+    "lessons": "Keep making content — every blog post, video, short, or email moves the business; when you stop, it suffers because it's a content business; content quality matters more than production polish."
+  },
+  "growth_tactics": "Repurpose one piece of content across all platforms; funnel everything to an email list; build products (PDF, then handbook, then video courses, then physical book) with price testing; pick a boring, low-competition niche.",
+  "challenges": "Slowness — like pushing a boulder uphill for ~20 years; repeated burnout from pushing too hard; not always wanting to write/talk about pools; making the right decisions (talks to ChatGPT for help).",
+  "outcome": "$1M/year (~$100K+/month) media business; three-person family business (Matt, his wife, his brother) who all get paid the same; deliberately keeps it small for lifestyle.",
+  "key_lessons": "Just keep making content — it is the entire business model; pick a niche you're at least a little interested in for when it gets hard; prioritize lifestyle over maximizing money; content quality beats production value.",
+  "notable_quotes": [
+    "my boss found out about that and fired me ... I was like oh okay I'm going to put everything I have into making this work",
+    "it doesn't matter how good your video is it just matters if the content is good",
+    "think about lifestyle over business ... I don't think about money as the outcome"
+  ],
+  "domain": "Education",
+  "published": "2024-05-04",
+  "business_model_detail": "ads (AdSense) + affiliate marketing + online courses + physical book"
+}

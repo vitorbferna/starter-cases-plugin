@@ -1,0 +1,74 @@
+{
+  "id": "7LZ0MTkNr34",
+  "title": "I Make $1M/Year With One Website",
+  "url": "https://www.youtube.com/watch?v=7LZ0MTkNr34",
+  "business_name": "Finvsfin (Fin versus Fin)",
+  "founder_names": [
+    "Alex"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Health & Wellness (product review / affiliate)",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": "$1M+",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Non-technical founder who learned WordPress; background as a marketer at early-stage companies",
+  "tools_used": [
+    "WordPress"
+  ],
+  "summary": "Alex founded Finvsfin.com, a health and wellness product review/comparison site that earns affiliate commissions by driving shoppers to brands. Started as a 2018 side hustle while he worked a full-time job, it grew into a seven-figure-revenue business and a portfolio of about six affiliate sites.",
+  "idea_origin": "Working at a fintech company, Alex first conceived a fintech comparison site ('fin versus fin'). He pivoted after seeing huge VC funding flow into telemedicine companies with no content online about them, recognizing a considered-purchase niche where shoppers needed help deciding which to trust.",
+  "what_it_does": "A product review and comparison site that helps web visitors compare health and wellness options (especially telehealth/telemedicine), acting as a middleman that drives shoppers to brands and earns a commission on referred purchases.",
+  "customer_acquisition": {
+    "cold_start": "Alex wrote the first 60 articles himself while learning WordPress, anticipating the queries shoppers would search and meeting that demand with content. After ~6 months of significant organic traffic, he reached out to the brands he was driving traffic to and pitched direct partnerships.",
+    "primary_channel": "Organic SEO (low-competition long-tail keywords in a new niche)",
+    "channels": [
+      {
+        "channel": "SEO",
+        "what_they_did": "Targeted low-competition long-tail, high-intent keywords by being first to review new telehealth/telemedicine brands; wrote the first and best content online for each query, sometimes more in-depth, sometimes more concise, to best match search intent.",
+        "why_it_worked": "Being among the first in the world to review these now-household-name platforms in an uncrowded, high-margin, high-momentum niche; you can't win crowded spaces when new, but you can win queries nobody has written for",
+        "results": "Significant organic traffic after ~6 months; grew to seven-figure revenue / $1M+/year",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Direct brand partnerships",
+        "what_they_did": "Once driving meaningful traffic, reached out directly to the brands he was sending shoppers to, pitching that he was likely driving them sales and could do more if they worked together; brands named their price per customer.",
+        "why_it_worked": "Compelling pitch backed by real traffic; direct deals beat generic affiliate rates and create economies of scale across the portfolio",
+        "results": "Income replaced his $150K salary; enabled going full-time",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Diversified traffic by pitching partners on paid media: a test spend of a few thousand dollars outside their normal organic approach.",
+        "why_it_worked": "Diversifies traffic away from Google dependence; extremely scalable if it works since few competitors do the work",
+        "results": null,
+        "cost": "paid",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Anticipate shopper queries, write the first and best content online about a brand/topic, keep content fresh within your area of expertise (topical authority); refresh as rankings erode",
+    "paid_vs_organic": "Primarily organic SEO; began diversifying into paid media as the business matured, recommending every online entrepreneur diversify traffic",
+    "referral_virality": null,
+    "timeline": "Started 2018 as a side hustle; ~6 months to significant organic traffic; ~1 year to feel income could be replaced; went full-time after ~2 years",
+    "what_failed": null,
+    "lessons": "Pick a new niche that isn't crowded with high-margin products and ongoing momentum. Write the first and best thing online about a topic. Don't expect to stay at the top of Google forever - keep content fresh and stay in your lane (topical authority). Diversify traffic (e.g., into paid) before you have to."
+  },
+  "growth_tactics": "Built a portfolio of ~6 narrower-niche affiliate sites to gain economies of scale (one brand partner placed across multiple sites); diversified into paid media; refreshed stale content to maintain rankings; hired out writing, then a VA, full-time editor, designer, and web developer to focus on partnerships.",
+  "challenges": "Made $0 for months early on; fear over whether the income was legitimate and would last while deciding to quit his job; rankings erode over time and big publishers (Forbes, Healthline) compete; buying out his original partner who wanted to keep it a side hustle.",
+  "outcome": "Seven-figure ($1M+/year) business; portfolio of ~6 affiliate sites; Alex went full-time after ~2 years and is now working on selling the business.",
+  "key_lessons": "Keep a true 9-to-5 to free energy for side hustling. Don't quit until your income is replaced (he waited until matching his $150K salary). Just get started - where you begin won't be where you end; you'll have to pivot. Find a partner who matches your intensity and adds complementary skills.",
+  "notable_quotes": [
+    "You can't win in a crowded space when you're young and new and your site isn't authoritative on any level but you can win queries that nobody has ever written something for.",
+    "I need a true 9 to 5 I need to be able to close my work laptop at 5 so that I can side hustle.",
+    "Just get started because where you start is not going to be where you end by any means."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2024-03-30",
+  "business_model_detail": "affiliate / referral commissions"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "DiRxTfnHTaY",
+  "title": "We Built This $20K/Month App While In College",
+  "url": "https://www.youtube.com/watch?v=DiRxTfnHTaY",
+  "business_name": "3AK (track & field app)",
+  "founder_names": [
+    "Christian",
+    "Braylon"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Sports / Fitness (track & field training)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$20,000",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "team",
+  "technical_background": "non-technical; zero coding experience, built entirely with AI tools",
+  "tools_used": [
+    "RevenueCat",
+    "Apple Developer",
+    "Claude",
+    "Claude Code",
+    "Supabase",
+    "ChatGPT-style AI coding tool ('Work')"
+  ],
+  "summary": "3AK is an all-in-one track & field training app built by two college student-athletes, Christian and Braylon, with zero coding experience using AI tools. It analyzes running form, tracks workouts, nutrition, and progress. Started Dec 16, it made ~$70,000 in about six months (~$20K/month) with ~40,000 users and a 4.7 App Store rating — driven almost entirely by their existing track & field social following.",
+  "idea_origin": "They found a niche with little competition: lots of people run track but there were no apps specifically for track and field. They decided to put their app where they already had influence — their own niche.",
+  "what_it_does": "An all-in-one track & field app for sprinters: AI analyzes your running form (gives a score and breakdown of biomechanics, stride length, posture, arm swing), tracks workouts, analyzes meals/nutrition, and has a community to track progress.",
+  "customer_acquisition": {
+    "cold_start": "They already had built up hundreds of thousands of followers in track and field from their videos (with no marketing). Before launching the app, they subliminally put '3AK' into their videos, on their website (e.g., '3AK method'), and in their bio — leveraging their existing Shopify/e-commerce presence. When they dropped the app, it blew up; the first month made $10,000.",
+    "primary_channel": "Existing social media following in the track & field niche",
+    "channels": [
+      {
+        "channel": "Existing social following",
+        "what_they_did": "Had built hundreds of thousands of track & field followers from their own videos with no paid marketing. Pre-seeded the brand by subliminally featuring '3AK' in videos, in their bio, and on their existing Shopify website (e.g., '3AK method') before the app launched, then dropped the app to the warm audience.",
+        "why_it_worked": "They placed the app exactly where they already had influence — a passionate, underserved niche audience that already knew the brand.",
+        "results": "Hundreds of thousands of followers; first month after launch made $10,000; ~$70,000 in ~6 months; ~40,000 users; 4.7 App Store rating",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — a large pre-built track & field social following from their own organic videos, plus an existing Shopify e-commerce store, which they used to pre-seed the 3AK brand before launch.",
+    "content_strategy": "Organic track & field videos on social media that built their following; subliminally embedded the 3AK brand in video content and bio ahead of launch.",
+    "paid_vs_organic": "Entirely organic — built the audience and launched with no marketing spend.",
+    "referral_virality": "Built-in community feature in the app; not described as a formal referral loop.",
+    "timeline": "Started Dec 16; app built in ~2 weeks; first month made $10,000; ~$70,000 total over ~6 months.",
+    "what_failed": null,
+    "lessons": "Put your app where you already have influence — pick a niche you're part of and pre-seed the brand to your existing audience. Build something in a space you're genuinely passionate about so you'll keep at it. Find an underserved niche (no existing apps)."
+  },
+  "growth_tactics": "Leveraged a large existing organic track & field following and prior e-commerce/Shopify brand; pre-seeded the app brand in content before launch; priced low ($10/month, $30/year) for a young demographic that spends on small amounts (V-bucks, Robux) rather than $60-70 training programs.",
+  "challenges": "No coding experience; extreme time management as student-athletes (going days without sleep, ~50-60 hour stretches, e.g., not sleeping for 4 days launching their football app); difficult personal backgrounds (both lost a parent young); Christian dropped out of college to focus on the apps.",
+  "outcome": "~$70,000 in ~6 months (~$20K+/month), ~40,000 users, 4.7 App Store rating; running multiple niche apps (also a football app); Christian dropped out of college to build full-time.",
+  "key_lessons": "The barrier to building is gone — you can build a niche app with AI and zero coding experience for under $500. Monetize something you already do day-to-day and are passionate about (you'll stick with it longer than someone in it for money). Find a problem you'll likely have in the future and solve it now. Don't be a solo founder while in school — partner up and take shifts.",
+  "notable_quotes": [
+    "we had built up hundreds of thousands of followers in track and field alone with our videos, no marketing.",
+    "We built the app in like 2 weeks, and the first month we made $10,000.",
+    "Do something that you're already doing in your day-to-day life and make it profitable."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2026-06-28",
+  "business_model_detail": "subscription ($10/month, $30/year)"
+}

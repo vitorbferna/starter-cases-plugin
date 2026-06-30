@@ -1,0 +1,102 @@
+{
+  "id": "nsn94Ad47GY",
+  "title": "Our Mobile App Made $85K in 8 months",
+  "url": "https://www.youtube.com/watch?v=nsn94Ad47GY",
+  "business_name": "Coherence",
+  "founder_names": [
+    "Jack Sweeney",
+    "Nick Sweeney"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Health / Wellness",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$11,000",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "team",
+  "technical_background": "Non-technical founders; built the app with AI coding tools (Cursor, Claude Code, Codex) — 'didn't write a single line of code'",
+  "tools_used": [
+    "React Native Expo",
+    "Supabase",
+    "Cursor",
+    "Claude Code",
+    "Codex",
+    "Mixpanel",
+    "RevenueCat",
+    "Vercel",
+    "Next.js",
+    "Figma",
+    "Spline",
+    "ManyChat"
+  ],
+  "summary": "Brothers Jack and Nick Sweeney built Coherence, a breathwork app to regulate your nervous system, doing it content-first: they made content they cared about on X/Instagram/TikTok, found what went viral, then reverse-engineered the app from the winning content. In 8 months it reached 15,000 downloads, 2,000+ users, and ~$85,000 in revenue (averaging ~$11K/month, peak $22K).",
+  "idea_origin": "Nick recovered from a career-ending skiing injury using breathwork (walked within 3 months) and began coaching people to reverse chronic conditions; he wanted to scale breathwork to more people. The specific app idea came when Jack's 'Vortex breath' tweet went viral, validating demand for the topic.",
+  "what_it_does": "A breathwork mobile app designed to help you relax, focus, and sleep better through breathing. Has a streak counter and gamification plus six techniques (coherence breathing, vortex energy, focus, stress relief, sleep) with simple timer/volume screens that play sounds for inhale and exhale.",
+  "customer_acquisition": {
+    "cold_start": "They started with content, not the app. They made content about topics that genuinely excited them (Jack on spiritual/esoteric threads, Nick on breathwork) on X, using X as an 'idea battleground.' When a piece got traction (the viral 'Vortex breath' tweet), they treated it as validated, then built the app around the proven content.",
+    "primary_channel": "Organic short-form content (Instagram, TikTok) reverse-engineered from validated X posts",
+    "channels": [
+      {
+        "channel": "X / Twitter (validation)",
+        "what_they_did": "Wrote threads/posts on topics they cared about and used X as an idea battleground; when a post got traction it was a 'validated piece of content.'",
+        "why_it_worked": "Cheap, fast way to test which ideas resonate before investing in building; making content they genuinely cared about surfaced what worked.",
+        "results": "The 'Vortex breath' tweet went viral and gave them the app idea",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Instagram & TikTok content",
+        "what_they_did": "Took validated X posts, turned them into short-form scripts, and replicated them on Instagram and TikTok. Framed content in polarizing ways (e.g., 'Do you want to know something that they don't want you to know?'). Posted relentlessly every day, batching ideas weekly and filming 30-60 videos in bulk; amplified winners.",
+        "why_it_worked": "Content was pre-validated on X; polarizing hooks and high volume; the founder being the face posting daily; turning winners into series.",
+        "results": "One piece launched in July got ~8 million views across all platforms and 'changed a lot' for the app; it became a series",
+        "cost": "free / time investment (plus ~$2.5K/month video editors)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube",
+        "what_they_did": "Moved upstream: content that did well on Instagram/TikTok was made into longer, more impactful YouTube videos. Jack previously grew a YouTube channel to ~20,000 subscribers in university.",
+        "why_it_worked": "Progressively moving validated content to longer, higher-impact formats.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Step in their playbook: put spark money / meta ad money behind the winning content pieces to test whether people are willing to pay.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Influencers / partnerships",
+        "what_they_did": "Just getting into influencers/partnerships, spending ~$1-2K on it.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid (~$1-2K/month)",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Jack had content experience (a ~20,000-subscriber YouTube channel in university) and Nick had a breathwork coaching background; they built topic audiences through content rather than starting with a large pre-built following.",
+    "content_strategy": "Content-first: pick a painful niche, batch ideas weekly, film 30-60 videos in bulk, amplify winners (with ad spend), and out-market everyone by posting daily as the face; reverse-engineer the product from winning content.",
+    "paid_vs_organic": "Primarily organic content (the core model relies on video editors and daily posting); paid ads and influencers used to amplify validated winners.",
+    "referral_virality": null,
+    "timeline": "Content-first validation, then coded MVP in a few weeks, finished MVP February 2025 and launched; ~$11K/month average over 8 months, biggest month $22K",
+    "what_failed": "Some content pieces flop (expected); Jack's first couple of no-code web apps totally flopped before this. Some content drives views but few installs.",
+    "lessons": "Stop coding and start creating — validate content and what the market wants before you build; pick a painful niche; batch and film in bulk; amplify winners; out-market everyone; with software you have huge leverage, so find a technical (or AI) way to build once content is validated."
+  },
+  "growth_tactics": "Content-first validation funnel (X to IG/TikTok to YouTube), polarizing hooks, daily high-volume posting as the face, turning winners into series, then amplifying with paid ads and clippers/editors.",
+  "challenges": "Jack's earlier no-code apps flopped; Nick's career-ending injury; some viral content drives views but not installs; fully bootstrapped operating at ~50% margin with $5-6K/month costs.",
+  "outcome": "15,000 downloads, 2,000+ users, ~$85,000 revenue in 8 months (avg ~$11K/month, peak $22K), ~50% profit margin.",
+  "key_lessons": "Validate content before building; reverse-engineer the product from what resonates; keep meditating/breathing and move around (don't sit coding 12 hours a day); having a sibling co-founder lets you cover for each other.",
+  "notable_quotes": [
+    "Instead of building the app first and then trying to market it, they did the exact opposite. Content before product.",
+    "I didn't actually write a single line of code in this entire codebase.",
+    "We made content that we cared about and that's how we learned what was actually resonating. Once we saw what went viral, then we built the app."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-11-20",
+  "business_model_detail": "subscription ($10/month or $40/year with 3-day free trial)"
+}

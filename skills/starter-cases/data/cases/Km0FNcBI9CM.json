@@ -1,0 +1,72 @@
+{
+  "id": "Km0FNcBI9CM",
+  "title": "Zero to $1.1B from Flipping Websites",
+  "url": "https://www.youtube.com/watch?v=Km0FNcBI9CM",
+  "business_name": "Epic International (M&A advisory)",
+  "founder_names": [
+    "Thomas"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "M&A / Business Brokerage (buying & selling online businesses)",
+  "business_model": "Service / Agency",
+  "revenue": {
+    "amount": "$1,000,000,000+",
+    "period": null,
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "non-technical; explicitly not technical, can make only basic edits",
+  "tools_used": [],
+  "summary": "Thomas went from flipping websites in his college dorm room for ~$100 to founding an M&A advisory firm that has helped people sell over $1 billion of online businesses. He bootstrapped using a credit card, wrote a book/course that funded the firm, and accidentally stumbled into M&A when course buyers asked him to sell their businesses. The firm now regularly closes eight-figure transactions.",
+  "idea_origin": "As a broke college student around 2008-2009 he discovered buying and selling domain names, then realized established websites were businesses that made money and could be bought and sold for more. He accidentally fell into M&A when readers of his book/course asked him to sell their businesses for them — a service that didn't exist (no brokers or banks would touch small online businesses).",
+  "what_it_does": "An M&A advisory / brokerage firm that helps people buy and sell online businesses (websites, SaaS, blogs, e-commerce), handling deals from tens of thousands up to eight figures and beyond.",
+  "customer_acquisition": {
+    "cold_start": "His very first revenue came from flipping: bought a domain/website (~$100 on his credit card), grew its monthly income, then sold it for more (~$100 into $500). For the firm, the first M&A clients came inbound from people who had bought his book/course on flipping websites and asked him to sell their businesses for them.",
+    "primary_channel": "Inbound from his book/course audience, then referrals",
+    "channels": [
+      {
+        "channel": "Self-publishing (book / course)",
+        "what_they_did": "Because he couldn't make a full living just flipping, he wrote a book and course about buying/selling websites and domains (a popular topic at the time). It funded rent and made ~$30,000, which he reinvested to start the firm.",
+        "why_it_worked": "The topic was popular and there was no playbook elsewhere; the audience it built became his first M&A client pipeline.",
+        "results": "Made ~$30,000 from the course, which seeded the firm",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Inbound from content/course audience",
+        "what_they_did": "Course/book buyers and membership members who had businesses asked him to sell their businesses for them, which is how he entered M&A without spending his own money.",
+        "why_it_worked": "He already understood the process and offered a service no one else did (no M&A firms or brokers served small online businesses).",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Referrals",
+        "what_they_did": "Grew larger deals via referrals from past clients; their first eight-figure (>$10M) deal came from a past client referral who trusted them despite never having sold something that big.",
+        "why_it_worked": "Trust transfers through referrals; M&A compounds — once you've done one deal you attract more and bigger ones.",
+        "results": "First deal over $10M came from a past-client referral; now regularly closes eight-figure transactions",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — he built an audience via his book, course, and membership area on flipping websites, which became his first source of M&A clients.",
+    "content_strategy": "Wrote a book and produced course videos and a membership area on buying/selling websites and domains.",
+    "paid_vs_organic": "Organic — content (book/course) and referrals; no paid acquisition mentioned.",
+    "referral_virality": "M&A deal flow compounds through client referrals; reputation from each deal attracts the next, bigger client.",
+    "timeline": "Bought first domain ~2008-2009; founded Epic International 2010 after graduating; business partner Ismail joined and they got the firm off the ground from ~2012; eventually broke into eight-figure deals and over $1B in total transactions.",
+    "what_failed": "Early on he spread himself across four parts of the business; ~80% of his time went to things making only ~20% of the money (Pareto), so they cut the low-value activities and focused on what made money.",
+    "lessons": "To find businesses to buy: set a budget first, pick a business model you're comfortable with, then email/reach out to owners in a human, specific way (don't send generic messages; explain you're looking to acquire and why theirs fits). Start small to learn the process; the goal of early deals is just to make some profit and build a track record, not a living."
+  },
+  "growth_tactics": "Bootstrapped via credit card and a book/course; reinvested course revenue into the firm; hired to scale beyond freelancing; became data-driven (applied Pareto — dropped low-revenue activities); business partner applied investment-bank M&A processes to small deals; grew deal size via referrals and reputation compounding.",
+  "challenges": "Had no money — financed early flips on a credit card racing to sell before interest accrued; no playbook/resources existed 15 years ago; not technical, so had to hire for the technical side; spreading too thin across multiple business lines.",
+  "outcome": "Firm has helped sell over $1 billion in online businesses; regularly closes eight-figure (>$10M) transactions from a Manhattan office with a large team.",
+  "key_lessons": "Learn the process on small deals before scaling — the same negotiation and selling skill that turns $100 into $200 turns $1M into $2M. Focus on what makes the money (Pareto) and hire for what you're not best at. Buying an existing business avoids the risk of an idea not working; buy something your skill set can add to. In negotiation, decide what matters most to you and pick your battles rather than fighting every point.",
+  "notable_quotes": [
+    "My first deal was something like a hundred dollars into 500.",
+    "you are not going to make your living long-term buying things for a hundred dollars and selling them for 200 but you will do if you can apply that same skill to buy for a million and sell for two million.",
+    "I was spending 20 of my time on the thing that made 80 of the money so we said... let's stop doing them and focus on the things that are working."
+  ],
+  "domain": "Finance",
+  "published": "2023-04-17",
+  "business_model_detail": "commission / brokerage fees (15% on small deals, tiering down for larger)"
+}

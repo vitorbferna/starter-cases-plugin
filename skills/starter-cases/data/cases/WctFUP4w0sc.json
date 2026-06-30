@@ -1,0 +1,93 @@
+{
+  "id": "WctFUP4w0sc",
+  "title": "I Built A $1M SaaS In 87 Days",
+  "url": "https://www.youtube.com/watch?v=WctFUP4w0sc",
+  "business_name": "ListKit",
+  "founder_names": [
+    "Andre Haykal Jr",
+    "Daniel",
+    "Christian",
+    "Oliver"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Sales / Lead Generation / Cold Email",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$200,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "non-technical founder (CEO); has a CTO co-founder; previously ran a lead-gen agency",
+  "tools_used": [
+    "Apollo (competitor referenced)"
+  ],
+  "summary": "Andre Haykal Jr and four co-founders built ListKit, a B2B cold-email lead-generation SaaS, going from launch to $1M ARR in 87 days and roughly $200K MRR within a year. They de-risked it by first running it as a productized service (manually fulfilled lead lists) before building the actual software. The business grew on the back of their existing agency and coaching audience plus paid ads.",
+  "idea_origin": "Andre and his cousin Dan ran a lead-generation agency to $100K/month using cold email, then partnered on a coaching program (Client Ascension). They saw an opportunity to productize the lead-list service they already did for clients, and modeled the product on Apollo while fixing its biggest flaw (unverified leads).",
+  "what_it_does": "ListKit helps salespeople, business owners, freelancers and solopreneurs find verified email addresses and send cold-email pitches. Pricing is credit-based, starting at $97/month.",
+  "customer_acquisition": {
+    "cold_start": "They launched (relaunched) to an existing list of paying customers gathered from their coaching program, their agency, and the earlier productized-service version of ListKit. They had been tweeting their story the whole time (from product-as-service through the failed build to the relaunch), so the audience was primed. At launch they 'just sent a couple of emails, did a couple of live calls, put some tweets out and everyone rushed to support us.' First 1,000 paying customers within the first 6 months.",
+    "primary_channel": "Cold email (their own product / target-market channel)",
+    "channels": [
+      {
+        "channel": "Existing audience / email list (coaching, agency, prior service customers)",
+        "what_they_did": "Built a list of paying customers across their agency, coaching program (Client Ascension) and the productized-service version of ListKit; asked them what they wanted in the final SaaS; tweeted their whole story; at launch sent emails, did live calls and tweets so the warm audience rushed in.",
+        "why_it_worked": "The audience had followed the rollercoaster of the company and had been specifically asking for the product being built, so launch demand was pre-sold.",
+        "results": "First 1,000 paying customers in the first 6 months; over 1,500 paying customers within a year; $1M ARR in 87 days",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold email",
+        "what_they_did": "Used cold email as the core channel since it is what their target market wants. Instead of pitching the product, they used a lead magnet: emailed prospects offering 50 free leads ('respond and tell us who you want leads of, we'll send 50 from ListKit'), then converted them to paid.",
+        "why_it_worked": "Cold email was their bread and butter; the free-leads lead magnet sidestepped the difficulty of selling a low-ticket product directly via cold email. Competitors later copied the tactic.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Ran paid ads to scale past a point. Because the product is low-ticket, they created a 'setup offer' (come into your business, set up your cold-email system like ours, deliver leads on a recurring basis) to justify a sales team. Tested ~20 new creatives weekly (10 static images, 10 video variations with different headlines/copy/people); refresh creatives once spend passes $300-$400/day.",
+        "why_it_worked": "Higher-ticket setup offer makes a sales team economical for an otherwise low-ticket SaaS; constant creative testing fights ad fatigue.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Content marketing & affiliates",
+        "what_they_did": "Grew through content marketing and affiliates as additional channels.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": null,
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Existing product ecosystem",
+        "what_they_did": "Cross-promoted through their existing ecosystem of the coaching program and agency business.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": null,
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes. Years of building an agency to $100K/month, a coaching program (Client Ascension), and a Twitter presence where Andre documented the whole journey. This warm audience drove the explosive launch.",
+    "content_strategy": "Tweeted the story throughout; ran heavy paid-ad creative testing (~20 new creatives/week). No detailed organic content cadence given.",
+    "paid_vs_organic": "Started organic via warm audience and cold email; scaled with paid ads beyond a certain point.",
+    "referral_virality": null,
+    "timeline": "First 1,000 paying customers within first 6 months; $1M ARR in 87 days from launch; ~$200K MRR about a year in.",
+    "what_failed": "No free trial — Andre believes free trials attract freebie seekers / the wrong buyer. They used a money-back guarantee instead (framed like a free trial but collects money up front).",
+    "lessons": "Build with a productized service first to prove demand, gather market research and build cash flow before coding. Use a lead magnet (free leads) instead of selling the product directly in cold email. Talk to every customer via 1:1 onboarding calls to reduce churn. Pick complementary co-founders (marketing, sales, tech, leader)."
+  },
+  "growth_tactics": "Productized-service-first model to validate and fund the build; cold-email lead magnet (50 free leads); paid ads with a higher-ticket 'setup offer' to fund a sales team; constant creative testing (~20/week); 1:1 onboarding calls with every customer to keep churn low; cheap offshore team (Ukraine devs, Lebanon CS).",
+  "challenges": "Spent tens of thousands of dollars on developers and designers who never delivered a working product; nearly shut down the business before a coaching student (Oliver) flew out and helped finally build it.",
+  "outcome": "Profitable B2B SaaS at ~$200K MRR (over $2.4M ARR), 1,500+ paying customers, ~40 team members; total monthly cost to run $150K-$175K including ads.",
+  "key_lessons": "Entrepreneurship is a patience/consistency game (7 years, first 4-5 not successful). Control inputs, not outputs. Build a productized service to de-risk a SaaS. Assemble co-founders with complementary skills.",
+  "notable_quotes": [
+    "The biggest secret to all this success is my team of co-founders.",
+    "It's an inputs game I like to say over an outputs because you can control the inputs you can't always control the outputs.",
+    "The way we built SaaS is the way I think everyone should build a SaaS is find something that's already proven."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2024-07-22",
+  "business_model_detail": "subscription"
+}

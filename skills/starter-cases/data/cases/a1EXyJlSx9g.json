@@ -1,0 +1,86 @@
+{
+  "id": "a1EXyJlSx9g",
+  "title": "My app makes $41K/month",
+  "url": "https://www.youtube.com/watch?v=a1EXyJlSx9g",
+  "business_name": "Weightly",
+  "founder_names": [
+    "Joe"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Restaurant tech / Waitlist & reservations",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$40,000+",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Computer science degree; former software engineer and engineering manager at Shutterfly; learned iOS as a side project",
+  "tools_used": [
+    "Google Firebase",
+    "Node.js",
+    "Swift",
+    "ReactJS",
+    "RevenueCat",
+    "Apple Search Ads",
+    "Stripe",
+    "SurveyMonkey",
+    "Hive",
+    "Freshdesk",
+    "Claude Code",
+    "ChatGPT",
+    "Calendly"
+  ],
+  "summary": "Joe, a solo founder and former Shutterfly engineering manager, built Weightly, a waitlist and reservations platform for restaurants, as a side project. It grew slowly over years to over $40,000 MRR (on pace for $500K+ this year), with 700 paying customers and 15,000+ businesses having tried it.",
+  "idea_origin": "In 2017, Joe was put on a brunch waitlist; a text link forced him to download Yelp and sign up just to see his wait time, and by the time he finished, his table was ready. He thought the link should just show the wait time — his wife suggested he build a waitlist app.",
+  "what_it_does": "A waitlist and reservations platform for any business with waiting customers. Staff add a guest (name, party size, estimated wait, phone, seating preference); the guest gets a text with a link to see their wait time (no app download needed) and a second text when the table is ready.",
+  "customer_acquisition": {
+    "cold_start": "Launched in the App Store and got just 10 downloads in the first week (year 1, free version, no money). Real growth came after launching in-app purchases ~2 years in.",
+    "primary_channel": "Apple Search Ads",
+    "channels": [
+      {
+        "channel": "Apple Search Ads",
+        "what_they_did": "Run ads on certain keywords to drive app downloads.",
+        "why_it_worked": "Clear ROI — CAC ~$130 vs. LTV of $750-$1,000, so as much as can be spent profitably is spent.",
+        "results": "CAC ~$130; LTV $750-$1,000; currently spending ~$500/month (fluctuates seasonally).",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email nurture",
+        "what_they_did": "Nurture trial customers with onboarding emails: getting-started tips, quick-start videos, Zoom onboarding, staff training if needed, and end-of-trial promotions to convert to first purchase.",
+        "why_it_worked": "Hands-on onboarding and timely promotions push trial users to convert.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth / industry expansion (COVID retail)",
+        "what_they_did": "During COVID, retail chains with limited in-store capacity wanted a waitlist so people could wait outside; Weightly was deployed in 700+ locations across the US.",
+        "why_it_worked": "The simplicity of a pure waitlist product made it adaptable to other industries during a sudden need.",
+        "results": "700+ locations; 10x'd the business that year.",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": null,
+    "paid_vs_organic": "Mix — paid Apple Search Ads as the main driver, plus email nurture and organic/word-of-mouth industry expansion.",
+    "referral_virality": null,
+    "timeline": "Idea 2017; ~6 months to a prototype; ~1.5-2 years to App Store launch (10 downloads first week); in-app purchases ~2 years in; year 2 $14,500; year 3 ~$116K; year 4 $186K; year 5 $307K; year 6 $354K; year 7 $445K; on pace for $500K+ this year.",
+    "what_failed": null,
+    "lessons": "Compete with giants on price, simplicity, and customer service. Nurture trials with hands-on onboarding and end-of-trial promotions. Spend on paid acquisition as long as LTV far exceeds CAC."
+  },
+  "growth_tactics": "Compete with Yelp/OpenTable on price ($100/month flat vs. hundreds + cover fees), simplicity (waitlist works for other industries), and instant customer service; expanded to retail during COVID (10x year).",
+  "challenges": "Slow early growth (10 downloads first week, no revenue year 1); competing against billion-dollar companies; self-doubt as a solo founder.",
+  "outcome": "$40,000+ MRR (on pace for $500K+ this year); 700 paying customers in US/Canada; 15,000+ businesses have tried it; 59M+ parties waitlisted.",
+  "key_lessons": "You don't need a new idea — improve on existing solved problems and find an underserved niche within a giant's market. Use AI to build an MVP fast, get early customer feedback, and expect the unexpected. Keep going through self-doubt.",
+  "notable_quotes": [
+    "I competed with the giants like Open Table and found a little niche within that industry where I can serve the small restaurants that are underserved.",
+    "Cost to acquire a customer for us is about $130. The lifetime value of those customers is between $750 and $1,000.",
+    "You don't need a new idea. There's plenty of ideas out there, problems that have been solved that you could improve upon."
+  ],
+  "domain": "Food & Beverage",
+  "published": "2025-09-13",
+  "business_model_detail": "subscription ($100/month flat fee)"
+}

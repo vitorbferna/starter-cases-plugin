@@ -1,0 +1,65 @@
+{
+  "id": "wqN-gjnpns8",
+  "title": "He's Launching A New $1M Business Every Month",
+  "url": "https://www.youtube.com/watch?v=wqN-gjnpns8",
+  "business_name": "Assembly (Hey Friends, Off Menu, Viral Cuts, Keyframe)",
+  "founder_names": [
+    "Hunter Hammonds",
+    "Sahil Bloom"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Creator-led B2B Productized Services",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1M run rate per business (multiple seven figures each)",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "non-technical; 15 years building agencies and startups; built a startup to 3.2M users",
+  "tools_used": [],
+  "summary": "Hunter Hammonds runs Assembly, building creator-led B2B productized service businesses with a goal of one company hitting $1M run rate within 30 days. In four months he launched four agencies (Hey Friends with Ali Abdaal, Off Menu, Viral Cuts with Sam Parr/Codie Sanchez, Keyframe with Dan Koe), each doing seven figures. His unfair advantage is partnering with trusted creators for instant distribution.",
+  "idea_origin": "After burning out and selling his agency Everest, Hunter took a six-month sabbatical. He and Sahil Bloom, who'd become friends, both came to a call wanting to work together; they aligned on partnering with creators to build B2B businesses and set a goal of 12 businesses in 12 months for diversified revenue and cash to make bigger bets.",
+  "what_it_does": "Assembly builds and operates productized service agencies partnered with creators: Hey Friends (done-for-you YouTube agency), Off Menu (full-service design), Viral Cuts (premium short-form video), Keyframe (animation studio). Customers pay a predefined monthly price for a defined service (e.g., $10K/month for 6 YouTube videos).",
+  "customer_acquisition": {
+    "cold_start": "Each business launches by partnering with a trusted creator who provides a massive boost of distribution at the start. There's no big sales pitch - Hunter leverages his existing network ('just talking to our friends and seeing if it makes sense to build a business together'). They enter a crowded market with a great brand, populated with success stories/case studies, a concierge premium experience, and the creator's audience.",
+    "primary_channel": "Creator distribution (partnering with established creators/influencers)",
+    "channels": [
+      {
+        "channel": "Creator partnerships / distribution",
+        "what_they_did": "Partner with a trusted creator who has 'product-audience fit' (e.g., Ali Abdaal for a YouTube agency since he taught thousands how to succeed on YouTube) as an actual equity partner, then bring Assembly's playbook, team, expertise, and recruiting engine.",
+        "why_it_worked": "Creator provides instant distribution and credibility; product-audience fit; entering a crowded market with a strong brand and case studies lets them win quickly; equity partnership aligns incentives.",
+        "results": "Four companies in four months, all over $1M ARR, three doing multi-to-full seven figures; on track for ~$1M/month combined by year-end; Off Menu projected to crack $5M run rate by end of October.",
+        "cost": "equity (partner share) / time",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Referral incentives (recruiting, not customers)",
+        "what_they_did": "Offers strong referral incentives to hire editors fast (e.g., for Viral Cuts/Hey Friends needing 50 video editors).",
+        "why_it_worked": "Being a generous employer plus referral incentives scales hiring quickly.",
+        "results": "Scaled from 3 to 50+ people in four months.",
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Core strategy is leveraging creators' pre-built audiences for distribution; Hunter also leveraged his own long-built network of high-trust relationships (built by giving without asking for years).",
+    "content_strategy": "Creators serve as the content/distribution engine; Hunter regrets not building his own audience over the past decade.",
+    "paid_vs_organic": "Primarily organic via creator distribution and network; no paid customer acquisition mentioned.",
+    "referral_virality": "Over-deliver value to drive customer referrals (needed for long-term growth) and uses employee referral incentives for hiring.",
+    "timeline": "Started launching companies four months before filming; goal is $1M run rate within 30 days per company; Keyframe was born three weeks after the initial dinner with Sahil.",
+    "what_failed": "A prior startup reached 3.2M users but never monetized and was sold for assets; his earlier agency Everest grew to eight figures but he burned out and grew to hate running it.",
+    "lessons": "Partner with trusted creators with product-audience fit for instant distribution. Enter a crowded market with a strong brand, case studies, and a concierge premium experience. Build your network for years by giving without asking. Over-deliver to earn referrals. Build a real scalable business, not freelancing in disguise. Set a super-clear value prop and clear volume expectations (avoid 'unlimited')."
+  },
+  "growth_tactics": "Creator-led launches for instant distribution; productized concierge model with clear $10K/month price points; equity partnerships with creators; 'move fast and break everything' then clean up; aggressive hiring via network + referral incentives; viewing productized services as phase-one cash engine to fund products/SaaS in phase two.",
+  "challenges": "Burnout from running Everest; a previous startup that never monetized; cutting corners to scale from 3 to 50+ people in four months; the finite/churn nature of productized service projects.",
+  "outcome": "Four creator-led agencies all over $1M ARR (three at multi-to-full seven figures), team grown 3 -> 50+ in four months, on track for ~$1M/month combined; Off Menu projected $5M run rate by end of October. Goal: 12 businesses in 12 months as a launchpad to bigger products/SaaS.",
+  "key_lessons": "Distribution via trusted creator partners is the unfair advantage. Build genuine long-term relationships by giving. Make the value prop crystal clear and set volume expectations. Over-deliver for referrals. Build a scalable business, not disguised freelancing. Create content / build an audience early.",
+  "notable_quotes": [
+    "we're building one company a month with the goal that each company hits a million dollar run rate within the first 30 days",
+    "really what we're doing at the end of the day is just talking to our friends and seeing if it makes sense for us to build a business together",
+    "I slowly over years just built my network by never asking for anything just always giving"
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2023-09-20",
+  "business_model_detail": "productized service (monthly retainer / subscription) with creator equity partnerships"
+}

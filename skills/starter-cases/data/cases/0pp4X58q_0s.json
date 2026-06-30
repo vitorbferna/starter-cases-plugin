@@ -1,0 +1,89 @@
+{
+  "id": "0pp4X58q_0s",
+  "title": "I Built a $100K/Month Android App",
+  "url": "https://www.youtube.com/watch?v=0pp4X58q_0s",
+  "business_name": "Joinable",
+  "founder_names": [
+    "Steve"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Health & Fitness / Nutrition",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$125,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "technical / data-driven team; co-founders; built in the Google ecosystem",
+  "tools_used": [
+    "Firebase",
+    "GA4",
+    "BigQuery",
+    "GCP",
+    "Google Play",
+    "Google Ads",
+    "RevenueCat",
+    "Claude Code",
+    "Claude Co-Work",
+    "OpenAI",
+    "GitHub Copilot",
+    "CodeRabbit",
+    "Fixer",
+    "n8n",
+    "AppFollow",
+    "Webflow"
+  ],
+  "summary": "Steve and his co-founder built Joinable, an AI calorie counter / nutrition assistant, bootstrapping it from under $1,000 to over $100,000/month in about a year, with ~80% of users and revenue coming from Android. Growth was driven almost entirely by Google Ads (App campaigns) targeting Android, chosen because Android CPMs are ~4x cheaper than iOS while converting nearly as well. The whole business is run methodically off data.",
+  "idea_origin": "Both founders went through their own weight-loss journeys (Steve dropped 45kg/100lbs by tracking calories religiously), used many competitor apps, and found the space too complex — so they built the same best-in-class value with far less complexity, focused on simplicity.",
+  "what_it_does": "Joinable is an all-in-one AI nutrition assistant: you type or photograph what you ate and it returns calories and macros per ingredient plus totals; tracks exercise, weight over time, daily streaks, and gives insights.",
+  "customer_acquisition": {
+    "cold_start": "Launched on Product Hunt as day-zero marketing, got featured on the front page, which produced a couple hundred installs and two subscriber conversions — enough to validate that people would pay.",
+    "primary_channel": "Google Ads (Android App campaigns / Play Store ads)",
+    "channels": [
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Launched on Product Hunt as day-zero distribution and got featured on the front page.",
+        "why_it_worked": "Front-page feature drove initial installs and validated paid demand.",
+        "results": "A couple hundred installs; 2 converted to subscribers",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Meta ads (Android)",
+        "what_they_did": "Ran Meta ad campaigns on Android in the US because, bootstrapped, they couldn't afford iOS campaigns.",
+        "why_it_worked": "Android conversion rate was just as good as iOS at far lower cost; got spillover installs into iOS.",
+        "results": "Android conversion comparable to iOS at much lower cost",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Google Ads (Android App campaigns / Play Store ads)",
+        "what_they_did": "Set up attribution/measurement to send install/paywall/purchase events to Google Ads; ran install campaigns flooded with 10 copy assets (5 headlines, 5 descriptions) plus up to 20 images and 20 videos (stock at first); optimized assets with big swings; updated Play Store assets (screenshots, title, description); then ran tCPA (target CPA) campaigns at ~10x CPI daily budget and scaled as conversion rate climbed.",
+        "why_it_worked": "Android CPMs are ~4x cheaper than iOS (per RevenueCat 2025 report iOS only converts ~20% better); Google App campaigns push one ad across Google's entire network (Search, Display, YouTube, Discover, Play Store), and the Play Store ad ranks them #1 for keywords like 'calorie counter'.",
+        "results": "Spent just under $500,000 on Google Ads; made almost the same in attributed revenue (~100% break-even); scaled to $125K/month revenue, ~80K MRR, just under $1M ARR, 30K+ active subscribers, ~1M Android downloads",
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; growth was paid-ads-driven. Founder noted regret at not building content/personal brand.",
+    "content_strategy": "None during growth; founder's #1 piece of advice in hindsight was to start documenting the journey and get good at making content.",
+    "paid_vs_organic": "Almost entirely paid (Google Ads on Android), running at roughly break-even ROAS by necessity as a bootstrapped company; recommends Android paid ads for capital-constrained founders.",
+    "referral_virality": null,
+    "timeline": "App launched ~18 months before interview; grew from <$1,000/month to $100K+/month over about a year.",
+    "what_failed": "iOS ad campaigns were too expensive to run profitably while bootstrapped (CPMs ~4x Android), so they pulled back and focused on Android.",
+    "lessons": "Follow the data, not internet hype: Android is undervalued (cheaper CPMs, less saturation). Set up attribution first, feed Google's algorithm with install campaigns and tons of assets, take big creative swings, optimize Play Store assets, budget ~10x your CPI, and scale budgets only as conversion rate climbs."
+  },
+  "growth_tactics": "A six-step Google Ads playbook for Android: (1) set up attribution/measurement, (2) launch install campaigns flooded with assets, (3) asset optimization phase with big swings + update Play Store assets, (4) run tCPA campaigns once assets are strong, (5) budget ~10x CPI for 10 target events/day, (6) scale budgets while continuously optimizing the paywall/pricing/conversion rate.",
+  "challenges": "Bootstrapped and capital-constrained from day one, forcing break-even ROAS; couldn't afford iOS ads; constant need to keep conversion rate climbing to scale budgets.",
+  "outcome": "$125K revenue in the past 28 days, ~$80K MRR, just under $1M ARR, 30K+ active subscribers (~40K total), nearly 1M Android downloads; ~80% of users and revenue from Android.",
+  "key_lessons": "Make decisions from your own data, not internet advice — ~80% of decisions should be based on your own data. Android is an untapped opportunity (cheaper acquisition, less saturation than iOS). Keep it simple, find niche overlaps of problems, and build a methodical data-driven ads system.",
+  "notable_quotes": [
+    "We tested both platforms and Android performed better every single time.",
+    "iOS is way more expensive than Android ... the cost per view is almost four times as high on iOS than it is on Android",
+    "80% of the decisions that you make should be based on your own data"
+  ],
+  "domain": "Health & Fitness",
+  "published": "2026-03-25",
+  "business_model_detail": "subscription (premium; monthly and annual)"
+}

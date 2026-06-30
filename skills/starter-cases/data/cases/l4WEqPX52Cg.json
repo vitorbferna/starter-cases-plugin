@@ -1,0 +1,101 @@
+{
+  "id": "l4WEqPX52Cg",
+  "title": "How This $250K/Month SaaS Got Its First 100 Users (Steal This Playbook)",
+  "url": "https://www.youtube.com/watch?v=l4WEqPX52Cg",
+  "business_name": "Super Demo",
+  "founder_names": [
+    "Joseph"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Sales / Marketing (Demo Automation)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$250,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "serial founder/builder since age 14; technical team",
+  "tools_used": [
+    "Super Demo",
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Linear",
+    "Slack",
+    "AWS",
+    "Postmark",
+    "Intercom",
+    "Ahrefs",
+    "Clay",
+    "Zapier"
+  ],
+  "summary": "Joseph built Super Demo, an AI-powered interactive demo automation tool, to over $250K MRR / $3M+ ARR and 150,000+ users in about 2.5 years. He got the first 100 customers via low-hanging-fruit SEO content, free ungated tools, and personally creating free demos for founders on Reddit and Indie Hackers.",
+  "idea_origin": "Across many prior businesses, Joseph repeatedly hit the problem of how hard it is to demonstrate a product's value (out-of-date Looms, recordings). He validated by talking to 100+ B2B SaaS founders who all hated creating product demos.",
+  "what_it_does": "Creates interactive demos — guided, clickable, realistic clones of your product that can be embedded anywhere (website, docs) so prospects experience the 'aha moment' without signing up or talking to sales.",
+  "customer_acquisition": {
+    "cold_start": "Captured existing demand with SEO content (competitor comparison pages, free tools, programmatic interactive-demo pages) and personally created free Super Demos for founders who posted their product URLs on Reddit and Indie Hackers, commenting the interactive demo inline so they could duplicate it and sign up.",
+    "primary_channel": "SEO / content (plus LLM citations)",
+    "channels": [
+      {
+        "channel": "SEO",
+        "what_they_did": "Full-funnel content: bottom-of-funnel detailed comparison pages pitting Super Demo against every competitor to piggyback their traffic; identified which competitor pages were getting cited/traction and optimized those. Mid-funnel: built dozens of free tools in adjacent spaces (screenshots, SOPs). Top-of-funnel: programmatic SEO pages for thousands of workflows/keywords (e.g. 'how to export Figma to PDF', 'how to merge cells on Excel') with Super Demos embedded.",
+        "why_it_worked": "Targets people already searching for a solution; comparison pages piggyback competitor traffic; embedding the product in answers puts it front and center for the ICP. Pages also got cited in LLMs early.",
+        "results": "SEO and AI/LLMs drive roughly 30-40% of visitors.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Free tools (ungated product)",
+        "what_they_did": "Made parts of the product experience ungated/free — no account or trial required to take screenshots or create tutorials — so visitors find value instantly.",
+        "why_it_worked": "Removing the signup barrier lets people experience value immediately, then convert.",
+        "results": "Free tools bring ~20% of all traffic and convert ~15-20% of visitors into signups.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reddit / Indie Hackers (do things that don't scale)",
+        "what_they_did": "Personally offered to create free Super Demos for founders who posted their product URL on Reddit and Indie Hackers; built the demo and commented it inline on their post so they could sign up and duplicate it instantly.",
+        "why_it_worked": "Public proof — other readers see the demos and links, click, and either ask for their own or sign up themselves ('hand-to-hand combat').",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth / viral loop (watermarks & referrals)",
+        "what_they_did": "Users create Super Demos and share them with others; watermarks and shared demos create a viral loop and referrals.",
+        "why_it_worked": "Each shared demo exposes new viewers to the product.",
+        "results": "~30% of traffic comes from word of mouth, watermarks, and referrals.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Building in public on LinkedIn / Indie Hackers",
+        "what_they_did": "Shared product updates and the company story, building in public on LinkedIn and Indie Hackers, and direct outreach.",
+        "why_it_worked": "Be a megaphone where founders pay attention.",
+        "results": "~20% of traffic from building in public on LinkedIn.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Programmatic, full-funnel SEO content (comparison pages, free tools, thousands of how-to pages with embedded demos), plus building-in-public updates on LinkedIn/Indie Hackers.",
+    "paid_vs_organic": "Primarily organic/product-led; no major paid acquisition mentioned. 'There's no magic channel anymore' — the strategy is distribution density across many channels.",
+    "referral_virality": "Built-in viral loop: shared demos and watermarks drive ~30% of traffic via word of mouth/referrals.",
+    "timeline": "Launched ~2.5 years ago; named G2's #5 fastest-growing product in 2025.",
+    "what_failed": null,
+    "lessons": "Capture the low-hanging fruit / obvious demand first. Do things that don't scale ('hand-to-hand combat') to get the first 100. Be everywhere your users are — chase distribution density across SEO, communities, and building in public. Launch yesterday; don't chase perfection."
+  },
+  "growth_tactics": "Product-led growth (most traffic from starter/premium tier); distribution density across SEO+LLMs, communities, word-of-mouth viral loop, and building in public.",
+  "challenges": "Differentiating from free tools like Loom; no single magic distribution channel.",
+  "outcome": "$250K+ MRR, $3M+ ARR, 150,000+ users, G2's #5 fastest-growing product 2025, growing every month.",
+  "key_lessons": "If you can get the first 100 paying customers, you can get thousands. Capture obvious demand first, do things that don't scale, be everywhere your users are. Stop obsessing over competition — just start building; most companies die by internal combustion, not competition.",
+  "notable_quotes": [
+    "When it comes to the first 100 customers, capture the low-hanging fruits.",
+    "There's no magic channel anymore. There's no gotchas. So, for us it was all about, how do we get distribution density?",
+    "The only advantage you have over an incumbent is urgency and speed."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2026-03-11",
+  "business_model_detail": "subscription (product-led growth)"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "HBCwzfFbopE",
+  "title": "This App Makes $25,000/Month",
+  "url": "https://www.youtube.com/watch?v=HBCwzfFbopE",
+  "business_name": "Stage Timer (stagetimer.io)",
+  "founder_names": [
+    "Lucas Herman"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Events / Video Production (countdown timer)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$25,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "technical; software developer since 2007, CS degree",
+  "tools_used": [
+    "JavaScript",
+    "Vue.js",
+    "Node.js",
+    "Airtable",
+    "Postmark",
+    "Google Ads",
+    "Claude (LLM)",
+    "Sublime Text"
+  ],
+  "summary": "Stage Timer is a web-based countdown timer for live events and video productions, built by German solo developer Lucas Herman (run as a family business with his wife). It reached $25,000/month with 20,000 users (4,400 paying) and 86,000 monthly unique visitors. He validated it with a single Reddit post and grew via SEO, word of mouth, and a free tier.",
+  "idea_origin": "By accident — he was in a friend's studio and saw him use an old flash timer app that required getting up, walking into another room to hit a button, and walking back. His web-developer mind thought 'surely there's a better way.'",
+  "what_it_does": "A shared countdown timer for live events: one person clicks start on a control interface and the timer displays on a big screen so speakers (e.g., at a TED talk) can see how much time they have left; also sends messages like 'hold your microphone closer.'",
+  "customer_acquisition": {
+    "cold_start": "He validated on Reddit. Since he was building for video-production people he didn't know, he searched for the right (hidden, small, niche) subreddit, then made a single post sharing a link with no price attached: 'Hey, try it out. Give me some feedback. What do you think? Is this useful to you?' People left detailed feature-request lists ('No, do this... I've been waiting for such an app'). One Reddit post with 58 upvotes changed everything and got his first paying customers.",
+    "primary_channel": "SEO / Google organic search (about 50% of traffic)",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Found the small, hidden niche subreddit for video production, made ONE post per subreddit (no spam) sharing a link with no price attached and asking for feedback.",
+        "why_it_worked": "No price attached signaled he wasn't just after money, so it got genuine engagement; the niche audience hangs out in one small subreddit.",
+        "results": "A single Reddit post with 58 upvotes got his first paying customers and validated the idea",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO (niche long-tail keywords)",
+        "what_they_did": "Grabbed things people already do in the niche and combined the tool with them — e.g., for 'countdown timer Stream Deck companion' created a precise documentation page showing how to use the tool with that physical device, plus a YouTube video. Found keywords by publishing docs/articles, watching what people actually click, and doubling down.",
+        "why_it_worked": "People searching these concrete, super-niche keywords have a specific problem and high purchase intent, so they convert far better even at low search volume.",
+        "results": "About 50% of all traffic comes from Google; 86,000 unique visitors per month",
+        "cost": "free (time)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth / Product-led growth",
+        "what_they_did": "Built Dropbox-style product-led growth: put the logo (with the readable name 'stagetimer.io' written in it) on every shared link/timer. Used a freemium model so freelancers use it at events; an attendee sees it, needs a timer, pulls up Stage Timer, hits a limit, and converts.",
+        "why_it_worked": "The branded timer is seen by everyone at an event; the name is easy to remember; freelancers spread it across events and free users hit limits and upgrade.",
+        "results": "About one-third of traffic comes from people recommending/sharing the tool",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube",
+        "what_they_did": "Created videos for niche integrations (e.g., the Stream Deck companion) so people searching YouTube for a solution to their concrete problem find it.",
+        "why_it_worked": "Searchers want their specific question answered and are more likely to purchase.",
+        "results": "Low view counts but high-intent viewers",
+        "cost": "free (time)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (Google Ads)",
+        "what_they_did": "Wife runs Google Ads; they spend $1,400/month on paid ads.",
+        "why_it_worked": null,
+        "results": "$1,400/month spend",
+        "cost": "paid",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; relied on finding the niche community on Reddit.",
+    "content_strategy": "Publish documentation pages, integration guides/articles, and YouTube videos targeting super-niche keywords; observe what gets clicked and double down.",
+    "paid_vs_organic": "Mostly organic — ~50% Google organic, ~33% word of mouth — plus $1,400/month Google Ads.",
+    "referral_virality": "Built-in product-led growth loop: every shared link/timer carries the branded 'stagetimer.io' logo; free-tier users spread it at events and convert on hitting limits.",
+    "timeline": "First commit Nov 2020 (MVP built in 3 days); took 224 days to earn the first dollar; $3K/month and quit job in 2022; $10K/month by Sept 2023; $25K/month at time of interview.",
+    "what_failed": null,
+    "lessons": "Use Reddit to validate — you don't need an audience; your customers may all be hanging out in one small subreddit. Post once per subreddit (no spam) with no price attached. Build with technologies you already know to ship fast. Bake the brand into every shared artifact for word-of-mouth. There are tons of $1M niche opportunities with 1999-era interfaces; the hard part is just finding them."
+  },
+  "growth_tactics": "Niche long-tail SEO around integrations, branded shareable timers for product-led/word-of-mouth growth, a free tier that converts at usage limits, and Google Ads run by his wife.",
+  "challenges": "Slow start — 224 days to first dollar; building in only ~1 hour per evening as a side project; German fear of regulation/taxes; explaining why anyone would pay for a 'simple timer.'",
+  "outcome": "$25,000/month revenue, 20,000 users (4,400 paying), 86,000 monthly unique visitors, 80-90% profit margin (costs ~$280 infra + $250 tools + $1,400 ads per month); a family business with his wife after he quit his job in 2022.",
+  "key_lessons": "There are more opportunities than we think — many $1M niches have ugly 1999-era interfaces people complain about; the only hard part is finding them. Just get started; don't let fear of regulation stop you. Ship a simple MVP fast with familiar tech and build up slowly.",
+  "notable_quotes": [
+    "This single Reddit post with 58 ups changed everything.",
+    "it took me 224 days to actually get my first dollar. And that's totally okay.",
+    "I believe there's so many like $1 million niches with little apps that you can build. The only hard thing is to find them."
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2025-06-25",
+  "business_model_detail": "subscription (freemium with free tier)"
+}

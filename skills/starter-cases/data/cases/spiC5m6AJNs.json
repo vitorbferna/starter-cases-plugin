@@ -1,0 +1,76 @@
+{
+  "id": "spiC5m6AJNs",
+  "title": "I Make $250K/Month From 13 Businesses (After Losing Everything to AI)",
+  "url": "https://www.youtube.com/watch?v=spiC5m6AJNs",
+  "business_name": "Indexsy / Local Rank / Adviso / Trackings.ai (portfolio)",
+  "founder_names": [
+    "Jackie Chow"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "SEO / Marketing (local SEO, AI SEO)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$250,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Technical/SEO background; builds software products; argues AI now makes building easy",
+  "tools_used": [
+    "YouTube",
+    "x.com",
+    "newsletter (email lead magnets)"
+  ],
+  "summary": "Jackie Chow runs a portfolio of 13 small internet businesses doing ~$250K/month, including an SEO agency (Indexsy), B2B SaaS products (Local Rank, Adviso, Trackings.ai), and several smaller revenue sources. After Google's helpful content update and AI overviews destroyed his content sites, daily YouTube videos became his insurance policy and primary distribution channel.",
+  "idea_origin": "Started an SEO agency in 2015 and built a portfolio of content sites. After Google's late-2023 algorithm updates and AI overviews wiped out his content business, he took what he knew from local SEO and built Local Rank, hitting $20K/month right out of the gate.",
+  "what_it_does": "A diversified portfolio: Indexsy (SEO agency, ~$85K/month), Local Rank (local SEO SaaS, ~$50K/month), Adviso (~$25K/month avg from $300K/12mo), Trackings.ai ($25-30K/month), plus 7-8 smaller sources ($170-$5K/month each).",
+  "customer_acquisition": {
+    "cold_start": "After his content sites collapsed, he leveraged 2-3 years of daily YouTube posting. His Local Rank launch drove 80% of its initial $20K MRR from a single YouTube video that got only 1,800 views.",
+    "primary_channel": "YouTube (daily uploads to a small but highly valuable niche audience)",
+    "channels": [
+      {
+        "channel": "YouTube",
+        "what_they_did": "Posts daily (one long-form, one short-form) in a narrow niche (local SEO / AI SEO) using a stream-of-consciousness style; hooks viewers in the first 5 seconds; solves problems the audience already has (e.g., 'How do I rank on ChatGPT'); optimizes for trends and new LLM topics; ends with a CTA to the relevant product.",
+        "why_it_worked": "Daily uploads build deep audience trust and niche authority; a low-view but high-intent audience converts far better than high-impression viral content; being first to cover new AI/LLM topics ranks easily",
+        "results": "Local Rank launch: 80% of its $20K MRR came from a 1,800-view YouTube video; daily uploads now get 1-2K views; first-ever video got 30 views in 24 hours",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "X / Twitter",
+        "what_they_did": "Posted the Local Rank launch tweet on x.com, which got ~30K views (15x the YouTube impressions).",
+        "why_it_worked": "High impressions but low conversion - audience far less qualified than YouTube subscribers",
+        "results": "~30K views but only 20% of launch revenue (vs 80% from YouTube's 1.8K views)",
+        "cost": "time investment",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Email newsletter / funnel",
+        "what_they_did": "Every video links to his newsletter (show notes + helpful docs as a lead magnet); collects emails, then nurtures with value before pitching services/products later.",
+        "why_it_worked": "Provides value first, builds a captive list he can pitch any time",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built a YouTube audience over 2-3 years that became his 'insurance policy,' saving the business when content sites died",
+    "content_strategy": "Daily uploads (one long-form + one short-form) in a tightly owned niche; stream-of-consciousness style; hook in first 5 seconds; solve audience problems; jump on AI/LLM trends first",
+    "paid_vs_organic": "Entirely organic (YouTube, X, newsletter); diversification across income streams is the explicit recommendation",
+    "referral_virality": null,
+    "timeline": "Started SEO agency 2015; content sites wiped out late 2023; Local Rank launched March (prior year), hit $20K/month at launch; YouTube posting for 2.5 years",
+    "what_failed": "Content/affiliate sites (foodie blog etc.) were destroyed by Google's helpful content update and AI overviews (zero-click); X launch tweet had 15x the impressions of YouTube but drove only 20% of launch revenue",
+    "lessons": "Diversify revenue - don't focus on one thing. Start in a niche you can completely own (narrow is better). Commit to daily uploads (~6 months) to lower standards and ship. Solve problems your audience already has. Hook in the first 5 seconds. Optimize for trends/search. Build a simple newsletter funnel with each video."
+  },
+  "growth_tactics": "Revenue diversification across 13 income streams as resilience against AI disruption; daily YouTube content as a compounding distribution engine; lead-magnet newsletter funnel; being first to cover emerging AI/LLM topics for easy ranking.",
+  "challenges": "Google's helpful content update plus AI overviews (zero-click search) 'completely destroyed' his content-site business; low view counts on YouTube; pressure from others to focus on one thing.",
+  "outcome": "Portfolio of 10-13 online businesses doing ~$250K/month; came roaring back after the AI/algorithm collapse thanks to YouTube and diversification.",
+  "key_lessons": "Diversification is the only way to survive the AI age - ignore people telling you to focus on one project. YouTube can be a powerful, durable distribution channel even at tiny view counts. A small, high-intent niche audience beats large impressions.",
+  "notable_quotes": [
+    "Everyone tells you to focus on one thing. I'm living proof that that's terrible advice.",
+    "Google's helpful content update plus AI overviews completely destroyed my business.",
+    "80% of our Local Rank 20k MRR launch came from YouTube. It only did 1.8k views."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2026-03-22",
+  "business_model_detail": "subscription (SaaS) + agency services"
+}

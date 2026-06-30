@@ -1,0 +1,91 @@
+{
+  "id": "8BtHk-oNlN0",
+  "title": "I cloned 3 apps and now make $35K/month",
+  "url": "https://www.youtube.com/watch?v=8BtHk-oNlN0",
+  "business_name": "Usimus / Story Short (StoryShort.ai) / Capacity.so",
+  "founder_names": [
+    "Samuel Rondot"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Marketing / Creator tools (LinkedIn scraping, AI video generation, AI coding)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$35,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Former optician with zero coding experience; self-taught via a 15-hour YouTube course while building a real tool. Not from a software engineering background.",
+  "tools_used": [
+    "Next.js",
+    "Node.js",
+    "Ahrefs",
+    "SEObot",
+    "Outrank.so",
+    "Vercel",
+    "Stripe",
+    "Google Ads",
+    "Meta Ads",
+    "Story Short"
+  ],
+  "summary": "Samuel Rondot, a former optician who taught himself to code on YouTube, runs three SaaS apps making $35K/month. His strategy is to find apps already working on Twitter/communities and build his own simpler version, then launch ads immediately. His apps are Usimus (LinkedIn scraping), Story Short (AI video generator), and Capacity.so (AI coding tool).",
+  "idea_origin": "He finds ideas by browsing Twitter communities (solopreneur, build-in-public) for products that are already working and that he personally likes, then clones a simpler version. Story Short came from seeing a post about a tool that automates posting faceless videos to YouTube/TikTok with crazy numbers.",
+  "what_it_does": "Usimus (us.com) is a LinkedIn scraping tool (~$15K/month, ~10,000 customers). StoryShort.ai is an AI video generator for TikTok and YouTube (~$20K/month, ~4,000 customers). Capacity.so is a brand-new AI coding tool (~$900/month, ~50 users).",
+  "customer_acquisition": {
+    "cold_start": "For Story Short he validated the demand first (saw an existing tool whose traffic all came from Facebook ads), then built the tool and immediately launched ads — because with Facebook ads 'you just have to start it and you have the traffic,' he could replicate the model within a week.",
+    "primary_channel": "Paid ads (Google + Meta), then SEO",
+    "channels": [
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Always start by running ads on Google and Meta (depending on which works better for the product). It's the fastest way to validate and test the market.",
+        "why_it_worked": "Instant traffic; when you copy a product whose traffic came from Facebook ads, you can replicate the success literally in a week.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "As soon as ads gain traction, move to SEO. Use Ahrefs for analysis and AI tools (SEObot, now Outrank.so) to automate writing articles posted to the blog.",
+        "why_it_worked": "Once it works it's almost free traffic that compounds over time; also valuable if you later sell the tool.",
+        "results": null,
+        "cost": "time investment / low cost",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Faceless YouTube/TikTok/Instagram channels (UGC)",
+        "what_they_did": "Use faceless YouTube channels to grow apps; built a feature inside Story Short that automatically publishes daily UGC-style videos about your product across multiple YouTube/TikTok/Instagram channels on autopilot.",
+        "why_it_worked": "Daily automated content compounds attention over time depending on niche.",
+        "results": "'can bring crazy results over time'",
+        "cost": "time investment (automated)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Affiliate / Referral",
+        "what_they_did": "Run an affiliate program for all three apps, especially Story Short. People make YouTube videos and write articles about the product to earn commissions.",
+        "why_it_worked": "Brings clients at a fixed cost and creates virality — people are more likely to share if they earn a commission.",
+        "results": null,
+        "cost": "paid (commission-based, fixed cost)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Has a small presence/uses Twitter communities to find ideas, but acquisition is primarily ads/SEO rather than a pre-built audience.",
+    "content_strategy": "Automated daily UGC-style faceless videos across YouTube/TikTok/Instagram, plus AI-written SEO blog articles.",
+    "paid_vs_organic": "Start with paid ads to validate fast, then build SEO for compounding free traffic. Too many apps rely only on ads and never get a single visitor from Google.",
+    "referral_virality": "Affiliate program drives virality since affiliates create content promoting the product to earn commissions.",
+    "timeline": "Story Short 'grew very fast'; able to replicate an ad-driven model within a week.",
+    "what_failed": "His first app Usimus (an email-finding tool) was a mistake — he built it without his strategy, it competed with big names (Apollo, Lemlist), and was very difficult and expensive to maintain.",
+    "lessons": "Launch ASAP and skip boring parts (password reset, settings pages); run ads to test demand immediately; once traction comes, build SEO for compounding free traffic; automate posting and content creation."
+  },
+  "growth_tactics": "Grow stack: (1) start with ads, (2) build SEO once there's traction, (3) use faceless YouTube/TikTok/Instagram channels, (4) run an affiliate program for virality and fixed-cost customers.",
+  "challenges": "His first app (Usimus email finder) was extremely hard and expensive to maintain because it competed with big incumbents. Apps requiring running instances (Usimus, Capacity) are costly.",
+  "outcome": "Three apps totaling ~$35K/month: Usimus ~$15K/month (~10,000 customers), Story Short ~$20K/month (~4,000 customers), Capacity.so ~$900/month (~50 users). Costs: Usimus ~$4K/month, Story Short ~$5K/month.",
+  "key_lessons": "You don't need to innovate — find what's already working in communities/forums and build your own simpler alternative. Simple, boring tools make the most money. Use AI coding tools, learn ads, launch fast, then layer SEO and automation.",
+  "notable_quotes": [
+    "Never build something that doesn't already exist and isn't already successful or at least getting some traction.",
+    "You don't need to innovate. You just need to see what is working... and build your own alternative.",
+    "Simple boring tools are what makes the most of money I think."
+  ],
+  "domain": "Developer Tools",
+  "published": "2025-07-26",
+  "business_model_detail": "subscription"
+}

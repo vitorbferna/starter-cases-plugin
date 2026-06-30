@@ -1,0 +1,83 @@
+{
+  "id": "-VlJIgj6gM4",
+  "title": "I Built a $10K/Month App With This One System",
+  "url": "https://www.youtube.com/watch?v=-VlJIgj6gM4",
+  "business_name": "Flame",
+  "founder_names": [
+    "On Neill"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Relationships / Couples",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$10,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "non-technical founder background (built fitness chain and scaled a German startup); builds app with AI tools and a small team",
+  "tools_used": [
+    "Claude Code",
+    "Claude Design",
+    "RevenueCat",
+    "Mixpanel",
+    "TikTok analytics",
+    "Hexfield",
+    "Nano Banana",
+    "Kling",
+    "Seedance",
+    "work.ru (UGC)"
+  ],
+  "summary": "On Neill built Flame, a daily-ritual app for couples, and grew it from $3,000 to $10,000 MRR in under 8 months using almost entirely organic TikTok — 50M+ organic views, 250K downloads. His system is the VSC framework (Viral, Scalable, Convertible) for choosing content/ideas, executed at extreme volume (up to 150 pieces a day to test one hook) with comment-seeding for conversion.",
+  "idea_origin": "Noticed there were many apps to find a partner but almost none to make a relationship better afterward; built it with his then-girlfriend (now wife), using the app on their own relationship.",
+  "what_it_does": "Flame is a daily-ritual app for couples that gives a question a day (you can't see your partner's answer until you answer), an AI relationship coach trained on your answers, plus shared bucket lists and a private memory timeline — built for the 80% of couples who say their relationship needs work but won't pay $200 for therapy.",
+  "customer_acquisition": {
+    "cold_start": "Grew from $3,000 to $10,000 MRR purely through organic TikTok, posting massive volumes of short-form content selected via the VSC framework and seeding comments to drive conversions.",
+    "primary_channel": "Organic TikTok (short-form video at high volume)",
+    "channels": [
+      {
+        "channel": "Organic TikTok (VSC framework)",
+        "what_they_did": "Use the VSC framework to pick content: Viral (format hit 100K+ views on multiple similar pieces from accounts under 5,000 followers), Scalable (can produce 100+ without burning out, via AI-generated content or cheap UGC), Convertible (comments show people asking for the product). Produce huge volumes (up to 150 pieces/day to test a single hook); use slideshow formats (e.g. Nano Banana images with text overlays) and reaction videos; iterate hooks daily, tweaking wording/placement (discovered putting text on a reactor's neckline performed best).",
+        "why_it_worked": "Virality from sub-5K-follower accounts proves the content itself works (not reach); volume + daily iteration finds winners; convertible formats with product intent drive trials.",
+        "results": "Grew $3K to $10K MRR in <8 months; ~58M cumulative organic views over a year; 250,000 downloads; one 120K-view video produced 8-9 trials; comment-seeding led to ~1% conversion (high for organic social)",
+        "cost": "free / low (AI content; ~$1 per 60-sec UGC video)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cheap UGC (Eastern Europe / Russia)",
+        "what_they_did": "Hired UGC creators out of Eastern European countries and Russia via channels like work.ru ('the Fiverr of Russia') for about $1 per 60-second video to keep content volume scalable.",
+        "why_it_worked": "Extremely cheap UGC lets them maintain the volume the system demands.",
+        "results": "~$1 per 60-second video",
+        "cost": "paid (very low)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Comment seeding across owned accounts",
+        "what_they_did": "Run a portfolio of 15-20 TikTok accounts across multiple phones; after posting, drop seeded comments (from the posting account and other owned accounts) onto incoming comments to drive conversions when organic traffic is low.",
+        "why_it_worked": "Seeding product-intent comments pushes viewers toward the product and lifts conversion.",
+        "results": "Contributed to ~1% conversion rate on content",
+        "cost": "free (owned account infrastructure)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; built distribution through a portfolio of 15-20 TikTok accounts run at high volume.",
+    "content_strategy": "Massive-volume organic short-form on TikTok (slideshows and reaction videos), tracked in a detailed spreadsheet (accounts, warm-up status, channel, views, likes, daily notes on what works), with daily hook iteration; pick content that is viral, scalable, and convertible.",
+    "paid_vs_organic": "Almost entirely organic TikTok; only paid spend is very cheap UGC (~$1/video) to fuel content volume.",
+    "referral_virality": null,
+    "timeline": "Took the app from $3,000 to $10,000 MRR in less than 8 months.",
+    "what_failed": "Content that is viral and scalable but not convertible (people comment 'lol' or don't ask about the product) does not produce trials and isn't worth it.",
+    "lessons": "Distribution is the moat. Don't chase the 'right' content — create enough content (volume), track everything, find what's working, and double down. Validate ideas/content via the VSC framework before building or scaling; check comments for product intent to gauge convertibility."
+  },
+  "growth_tactics": "VSC framework (Viral, Scalable, Convertible) to select content; extreme content volume (up to 150 pieces/day to test one hook); a portfolio of 15-20 TikTok accounts; comment-seeding for conversion; detailed spreadsheet tracking and daily hook iteration.",
+  "challenges": "The app nearly died the prior year before the VSC system saved it; managing the operational complexity of producing huge content volume across many accounts.",
+  "outcome": "Flame at $10,000+ MRR, 250,000 downloads, 50M+ organic views; founder married the partner he built the app with.",
+  "key_lessons": "Distribution has become the moat and should be every founder's focus. Put systems in place; create enough content (volume) rather than chasing the perfect piece; double down on what works. Make anything work — even a non-novel idea (couples apps) — through relentless content distribution.",
+  "notable_quotes": [
+    "We took the app from 3,000 to 10,000 MRR in less than 8 months.",
+    "Every phone has two to five TikTok accounts. You're looking at 15 to 20 TikTok accounts right now.",
+    "you need to create enough content. Make more content, push out more volume, understand what's working ... double down on it"
+  ],
+  "domain": "Consumer & Lifestyle",
+  "published": "2026-06-21",
+  "business_model_detail": "subscription"
+}

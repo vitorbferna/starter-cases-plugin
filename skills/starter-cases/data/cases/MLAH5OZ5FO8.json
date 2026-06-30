@@ -1,0 +1,74 @@
+{
+  "id": "MLAH5OZ5FO8",
+  "title": "How I Built a $4M Business (Simple Strategy)",
+  "url": "https://www.youtube.com/watch?v=MLAH5OZ5FO8",
+  "business_name": "Alia",
+  "founder_names": [
+    "Sean",
+    "Cory",
+    "Bill"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "E-commerce marketing (pop-ups)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$4M",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": null,
+  "tools_used": [],
+  "summary": "Sean co-founded Alia, a SaaS that sells email-capture pop-ups to e-commerce brands. After a year of no product-market fit with only ~20 customers, reading the book 'Obviously Awesome' led them to reposition from a vague 'loyalty/education tool' into simply 'pop-ups,' and revenue exploded from $0 to $4M ARR in about a year. They now serve ~1,500 brands including Nike Strength and TOMS.",
+  "idea_origin": "Sean built the initial product in college for a fintech club on campus and decided to try it as a business in e-commerce; it began as a loyalty program / customer education tool before being repositioned as a pop-up tool.",
+  "what_it_does": "Alia provides the email-capture pop-ups you see on e-commerce sites (e.g. 'enter your email to get 15% off'); they deliberately do nothing but pop-ups.",
+  "customer_acquisition": {
+    "cold_start": "First two customers were a co-founder's cousin and a girl from Sean's university class. It took about 6 months to go from two customers to about 20. Sean set tiny sequential goals: just get a third customer, then a fourth, then a fifth, and learn how each was won.",
+    "primary_channel": "Inbound demand created by tight positioning ('Alia = pop-ups'), expressed through sales calls, content, website, and word-of-mouth referrals in communities",
+    "channels": [
+      {
+        "channel": "Sales calls",
+        "what_they_did": "Opened every call with 'Hey, I'm Sean, I'm the CEO. We do pop-ups.' Tested the pop-up positioning on calls before changing anything else.",
+        "why_it_worked": "Crystal-clear positioning gave prospects immediate context for why they were there, making calls shorter, more succinct, and higher-closing.",
+        "results": "Calls were shorter, more succinct, and closed more often after adopting the pop-up positioning.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Content (social / X)",
+        "what_they_did": "Wrote content explicitly about being a pop-up company; pinned a bookmark post ('We're at 3.5 million ARR. Pop-ups. That's all we do.') to the profile so anyone looking him up immediately associates Sean/Alia with pop-ups.",
+        "why_it_worked": "Repeated, single-message association sticks in people's heads and creates inbound demand.",
+        "results": "Content performed better than their previous (unfocused) content.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth / communities",
+        "what_they_did": "By owning the 'best pop-up tool' association, when people ask in tweets and Slack channels 'what's the best pop-up tool?', every reply names Alia.",
+        "why_it_worked": "Strong category association means the community recommends you by default.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Create content specifically about the repositioned identity (pop-ups); pin a single clear message to the founder's profile to drive inbound demand.",
+    "paid_vs_organic": null,
+    "referral_virality": "Community word-of-mouth: being the default answer to 'what's the best pop-up tool?'",
+    "timeline": "~6 months from 2 to ~20 customers with no PMF; then $0 to $4M ARR in about one year after repositioning.",
+    "what_failed": "Their earlier vague positioning as a 'customer education tool' / 'loyalty tool' - customers couldn't tell what it was or where it fit in their stack, resulting in no PMF, no revenue, and no happy customers.",
+    "lessons": "Position around how your best customers already perceive and pay you for the product. Roll positioning out gradually across sales calls, content, website, and internal language; do one thing and do it phenomenally."
+  },
+  "growth_tactics": "Repositioning via four levers: (1) website copy/tagline ('the next generation of pop-ups', 'pop-up features'), (2) focused content, (3) sales-call framing, (4) internal team language - rolled out one at a time after each proved it worked. Leveraged startup speed and urgency against slow incumbents.",
+  "challenges": "A year with no product-market fit, only ~20 customers, and uncertainty/fear about narrowing the product down to a single small feature; the hard pill of admitting customers saw them differently than they wanted.",
+  "outcome": "$4M ARR, ~1,500 brands (including Nike Strength and TOMS), bootstrapped, team of 12 with 3 co-founders.",
+  "key_lessons": "Read 'Obviously Awesome' and do the positioning exercises; reposition around how best customers perceive you; do one thing phenomenally; use a startup's speed advantage against incumbents; set small sequential customer goals.",
+  "notable_quotes": [
+    "We went from $0 in revenue to 4 million ARR once we figured out our position.",
+    "Do one thing and do that one thing phenomenally.",
+    "Alia equals pop-ups. Pop-ups equals Alia."
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2025-08-27",
+  "business_model_detail": "subscription (B2B SaaS sold to e-commerce brands)"
+}

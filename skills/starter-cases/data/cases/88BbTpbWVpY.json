@@ -1,0 +1,88 @@
+{
+  "id": "88BbTpbWVpY",
+  "title": "I rebuilt a $1B app and now make $14K/month",
+  "url": "https://www.youtube.com/watch?v=88BbTpbWVpY",
+  "business_name": "Yodafone",
+  "founder_names": [
+    "Dennis"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Communications / VoIP / International Calling",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$14,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "no technical background; trained diplomat, self-taught coder (learned in 2 months from books/courses)",
+  "tools_used": [
+    "Cursor",
+    "Next.js",
+    "Vercel",
+    "Ahrefs",
+    "Stripe",
+    "Twilio",
+    "ChatGPT"
+  ],
+  "summary": "Dennis, a self-taught developer and trained diplomat, built Yodafone — a browser-based international calling service — over a weekend after Microsoft announced Skype's shutdown. He launched on Reddit and X and got his first sales in minutes, growing to ~$14K/month and 10,000 registered users in under 7 months.",
+  "idea_origin": "He traveled a lot and relied on Skype for cheap international calls to offices/banks/authorities. When Microsoft announced Skype's closure in March 2025 and Peter Levels tweeted encouraging people to build a Skype alternative, Dennis thought 'why not me?' — a validated market with proven demand.",
+  "what_it_does": "Lets people make and receive cheap international calls right in the browser using VoIP, charging cents per call instead of $50-100 for a 10-minute call. Pay-as-you-go credits for travelers/expats and shared central credit balances for businesses.",
+  "customer_acquisition": {
+    "cold_start": "Built a quick prototype over a weekend and launched it on Reddit and X; got his first sales within minutes of his first Reddit post — the first post was just screenshots of the clean web dialer interface plus a couple sentences.",
+    "primary_channel": "Reddit",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Posted screenshots of the core dialer functionality with a compelling story (a lone engineer standing up to a giant company). First targeted traveler subreddits (got blocked fast but not before users saw it), then posted regularly in entrepreneur subreddits where you can self-promote and post links without getting blocked.",
+        "why_it_worked": "Reddit can get millions of impressions without followers; a clean interface, compelling David-vs-Goliath story, and the validated Skype-shutdown timing created virality.",
+        "results": "First sales within minutes; 150 users in the first week",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "X (Twitter)",
+        "what_they_did": "Launched the prototype on X alongside Reddit (despite only ~60 followers for years).",
+        "why_it_worked": "Tied into the viral Skype-shutdown news event.",
+        "results": null,
+        "cost": "free",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "SEO / Outreach to bloggers",
+        "what_they_did": "Targeted keywords like 'Skype alternative', found blog posts ranking for them, found the authors (via X, LinkedIn, or email), and asked them to mention Yodafone or replace Skype with Yodafone in their articles. Also did technical SEO (fixed a sitemap missing the www prefix that was blocking Google indexing).",
+        "why_it_worked": "When a big competitor leaves, its mentions in high-authority articles become rankable opportunities; replacing a giant brand name draws a lot of traffic.",
+        "results": "Drew a lot of traffic by replacing Skype in articles",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Direct outreach to customers (feedback/retention)",
+        "what_they_did": "Texted every single paying customer for 6 months asking for feedback ('Hey, I'm Dennis, the founder...how was your experience?') to learn user segments and catch bad reviews early.",
+        "why_it_worked": "Catches bad experiences before public bad reviews and reveals which segments the app serves best.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No audience — had only ~60 Twitter followers for years; relied entirely on Reddit's reach mechanics.",
+    "content_strategy": "Posted screenshots of core functionality with a compelling founder story on Reddit/X; SEO content and outreach over time.",
+    "paid_vs_organic": "Almost entirely organic (Reddit, X, SEO); advises doing SEO from day one and being patient.",
+    "referral_virality": "Virality came from the Skype-shutdown news event amplifying related posts rather than a built-in referral loop.",
+    "timeline": "Built prototype in a weekend; first sales in minutes; 150 users in week one; 10,000 registered users and ~$14K/month in under 7 months.",
+    "what_failed": "Got blocked quickly in traveler subreddits (demotivating) — though users saw the post before the block.",
+    "lessons": "Find a market where competitors are slow-moving dinosaurs; build an MVP fast and post everywhere with a compelling story; do SEO from day one and be patient; create a B2B plan ASAP (bigger checks, lower churn); keep texting customers for feedback."
+  },
+  "growth_tactics": "Pick validated markets with old, slow competitors; nail design/usability fast; exploit competitor-departure SEO; add a B2B/enterprise plan (one enterprise client pays ~$1,000/month, coded overnight in a panic before a demo); stay solo using AI for support tooling.",
+  "challenges": "Many earlier projects were ugly and had no users; got blocked on Reddit; built an enterprise plan overnight in panic mode before a live demo; Twilio (call handling) costs ~35% of monthly earnings.",
+  "outcome": "$14K/month (peaked $13,300 in month 6, $10,800 by month 3), 10,000 registered users, 4,500 paying individuals, 20 enterprise clients, 27,000 calls in September — all in ~7 months as a solo founder.",
+  "key_lessons": "Build in proven markets where competitors are slow; an MVP doesn't need to be perfect but must nail the core feature, design, and a compelling story; do SEO from day one; skills compound across many projects.",
+  "notable_quotes": [
+    "The thing about Reddit is that you can get millions of impressions without having any followers at all",
+    "find a market where your competitors are dinosaurs. They are old-fashioned and slowmoving",
+    "I think the key thing about this idea is that it's not an idea at all. It's a validated market"
+  ],
+  "domain": "Consumer & Lifestyle",
+  "published": "2025-10-16",
+  "business_model_detail": "pay-as-you-go (credits / top-ups) for B2C; credit packs for B2B (vs competitors' subscriptions)"
+}

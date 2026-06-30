@@ -1,0 +1,102 @@
+{
+  "id": "XifgHi9R5Rc",
+  "title": "How My App Hit $60K/Month in 2 Months",
+  "url": "https://www.youtube.com/watch?v=XifgHi9R5Rc",
+  "business_name": "Cleo",
+  "founder_names": [
+    "Lara Acosta",
+    "Jake",
+    "Rob"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Content Creation / Marketing",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$62,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "non-technical founders (marketing/agency/info-product background); built with AI (Claude, Claude Code)",
+  "tools_used": [
+    "Claude",
+    "Claude Code",
+    "Next.js",
+    "TypeScript",
+    "Vercel",
+    "Vercel chats",
+    "Clerk",
+    "Slack",
+    "Loops",
+    "Calendly",
+    "Polar"
+  ],
+  "summary": "Lara Acosta and co-founders launched Cleo, a B2B AI ghostwriter for LinkedIn, in October 2025 and went from 0 to $30K MRR in four days, reaching ~$62K MRR (900+ subscribers) within two months. They did it by reversing the usual launch: building hype via content and a waitlist, then converting through email sequences and webinars.",
+  "idea_origin": "Lara built two businesses off LinkedIn content over ~3 years and met co-founder Jake in a similar position. Combining her marketing/agency/info-product expertise (FOMO, waitlists, emails, webinars) with her co-founders' software skills, they applied info-product launch tactics to SaaS.",
+  "what_it_does": "An AI 'ghostwriter in your pocket' for founders growing on LinkedIn — it thinks like you, writes like you, and creates content for you.",
+  "customer_acquisition": {
+    "cold_start": "Educated on LinkedIn to drive demand to a waitlist (no public buy button — you must join the waitlist for scarcity/FOMO). Nurtured the waitlist with 10+ pre-launch emails over 4 weeks, then opened beta-only 'mini launches' to the waitlist, hitting $30K MRR in the first four days.",
+    "primary_channel": "LinkedIn content → waitlist → email + webinars",
+    "channels": [
+      {
+        "channel": "LinkedIn content",
+        "what_they_did": "Lara, Jake, and a separate account ('The LinkedIn Creator') posted 'edu-selling' content — educational posts that answer the audience's biggest problems with no CTA or direct product plug, simply building awareness and taking mindshare, leading people to the waitlist. Recommended cadence: post 4x/week, 3 content pillars (educational, storytelling, sales/lead-magnet), targeting both ICP (ideal client) and IFP (ideal follower) — the '4321' framework.",
+        "why_it_worked": "Educating without selling builds trust and mindshare; LinkedIn has far more consumers than creators, so it's easy to stand out.",
+        "results": "Drove thousands onto the waitlist (specific number not stated).",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Waitlist + Email",
+        "what_they_did": "Built a waitlist with no public buy button to create scarcity/FOMO. 4 weeks before launch, warmed the list with 10+ emails emphasizing the problem (e.g. 'The problem with AI content and why we're different') without selling. At launch sent 'Cleo 2.0 is live, try it now' with the CTA in the first line. Nurtured (never let the list go cold).",
+        "why_it_worked": "Emails reach buyers directly without competing against an algorithm; pre-built trust and urgency meant the launch email converted immediately.",
+        "results": "Emails were 'the reason' they hit 30K then 60K MRR; over 10 emails sent before the drop.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Webinars / LinkedIn Live",
+        "what_they_did": "For launch one, ran a single LinkedIn Live: ~20 min educating on a topic, ~20 min product walk-through/demo, then pitch with the buy link. Can also use Zoom webinars. Showing up as a human builds connection.",
+        "why_it_worked": "Live human presence builds connection and trust that converts.",
+        "results": "Helped hit $30K in four days.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Scarcity / lifetime-discount incentives",
+        "what_they_did": "Offered only 500 spots and a 50%-off lifetime discount for buying now, using scarcity, curiosity, and FOMO to push immediate action.",
+        "why_it_worked": "Scarcity and exclusivity push faster purchase decisions; people don't value things that are too easily available.",
+        "results": "Scarcity worked best at the start (tried curiosity, scarcity, and FOMO).",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "White-glove onboarding / do-things-that-don't-scale",
+        "what_they_did": "Ran VIP white-glove onboarding calls walking customers through the product, recorded calls to spot patterns/bugs, and co-founder Rob gave his personal phone number to every user for support.",
+        "why_it_worked": "Most churn comes from users not understanding the product; hands-on onboarding retains customers and turns them into evangelists, plus drives fast iteration.",
+        "results": "Customers stayed longer, gave testimonials, became 'Cleo evangelists.'",
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Founders were LinkedIn-native creators with established personal brands built over ~3 years, used to drive the waitlist.",
+    "content_strategy": "LinkedIn 'edu-selling' posts, 4x/week, three pillars (educational, storytelling, sales/lead-magnets), plus lead magnets (free Google doc/Loom in exchange for an email). Build the email list in the background while building in public.",
+    "paid_vs_organic": "Launch was organic (content, waitlist, email, webinars); no paid ads mentioned.",
+    "referral_virality": null,
+    "timeline": "~6 months to a year building trust/waitlist; 4 weeks of email warm-up pre-launch; 0 to $30K MRR in 4 days; ~$60-62K MRR in under 2 months.",
+    "what_failed": "Notes the common mistake of building a waitlist and never nurturing it, and of launching-then-promoting (the opposite of their approach).",
+    "lessons": "Build hype before you launch (waitlist first, product second). Nurture your list with value-first emails before you need it. Emails convert better than viral content because you're not fighting an algorithm. Do things that don't scale. Build a personal brand on LinkedIn and an email list."
+  },
+  "growth_tactics": "Reverse launch (content/waitlist first), email nurture sequences, LinkedIn Lives/webinars, scarcity (500 spots) and lifetime discounts, white-glove onboarding, recording calls to iterate fast.",
+  "challenges": "Overcoming the objection 'how is this better than free ChatGPT/Claude' (positioned as a differentiation problem, not an AI problem); reducing churn through onboarding.",
+  "outcome": "$62K MRR, 932 active subscriptions (1,000+ total) within two months; clients reportedly hit 50-70K following the same playbook.",
+  "key_lessons": "Crack distribution by creating content and building an audience. Reverse the launch — build demand and a waitlist before the product. Nurture an email list before you need it. Build a personal brand on LinkedIn (low competition). Do things that don't scale.",
+  "notable_quotes": [
+    "We literally launched it in October of 2025, and we've gone from 0 to $60,000 a month in less than 2 months.",
+    "Everybody's expecting viral content to work and convert, but it's actually emails where the customers are.",
+    "You need to be doing the things that don't scale if you want to scale faster."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2026-01-11",
+  "business_model_detail": "subscription"
+}

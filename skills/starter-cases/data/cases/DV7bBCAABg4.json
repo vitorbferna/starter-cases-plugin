@@ -1,0 +1,81 @@
+{
+  "id": "DV7bBCAABg4",
+  "title": "I built a $100K/month AI app",
+  "url": "https://www.youtube.com/watch?v=DV7bBCAABg4",
+  "business_name": "Magi (Match AI)",
+  "founder_names": [
+    "Dustin"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI / Productivity",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "almost $100,000",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "solo",
+  "technical_background": "non-technical (not a developer); self-taught no-code via an online course; prior WordPress plugin and digital product experience",
+  "tools_used": [
+    "Bubble",
+    "Stripe",
+    "ConvertKit",
+    "OpenRouter",
+    "Fal.ai",
+    "OpenAI API",
+    "Google Analytics",
+    "Ahrefs"
+  ],
+  "summary": "Dustin, a non-developer, taught himself no-code and built Magi (an AI chat platform giving access to all top AI models in one subscription) in 8 weeks. It had customers on day one, hit $10K/month by month three, $30K/month after a year, and now does almost $100K/month (over $1M total revenue) in ~2.5 years. Growth came from his 10-year personal brand audience, a generous recurring affiliate program, and industry relationships.",
+  "idea_origin": "As an early ChatGPT user, Dustin noticed missing quality-of-life features (couldn't search chats, no folders) and that people were burnt out on needing five or six AI subscriptions; he set out to solve that with one subscription giving access to all models.",
+  "what_it_does": "Magi is a chat app like ChatGPT/Claude but gives access to all top AI models (GPT-5, Claude, etc.) plus image and video models (Dolly, Flux, GPT Image, Ideogram) in one subscription and dashboard.",
+  "customer_acquisition": {
+    "cold_start": "Had customers on the first day he released it by launching to a built-in audience — a 10-year-old personal blog with over 100,000 email subscribers — and building in public.",
+    "primary_channel": "Existing personal brand / email audience (built over 10 years)",
+    "channels": [
+      {
+        "channel": "Existing personal brand / email audience",
+        "what_they_did": "Leveraged a personal blog built over 10 years with 100,000+ accumulated email subscribers; launched the product to that built-in audience while building in public, doing no advertising and no real marketing.",
+        "why_it_worked": "A large pre-built, engaged audience that follows the journey converts immediately on launch.",
+        "results": "$3,000 month 1, $4,000 month 2, $10,000 month 3, $30,000/month after one year, ~$100,000/month at 2.5 years",
+        "cost": "free (audience built over 10 years)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Referral / affiliate program",
+        "what_they_did": "Built a very generous affiliate program into the product based on recurring revenue — if an affiliate refers a customer who pays 12 times, the affiliate gets paid 12 times.",
+        "why_it_worked": "Recurring (not one-time) commissions strongly incentivize affiliates and contributed to initial momentum.",
+        "results": null,
+        "cost": "paid (recurring commissions)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Industry relationships / word of mouth",
+        "what_they_did": "Leveraged relationships with great marketers and friends in the industry built over years.",
+        "why_it_worked": "Genuine relationships and being an extrovert who cares about people led to organic support and promotion.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — a 10-year personal blog with 100,000+ email subscribers built by building in public, which became a built-in launch audience.",
+    "content_strategy": "Building in public via a personal blog for 10 years; sharing the journey even when not polished.",
+    "paid_vs_organic": "Entirely organic — no advertising and no real marketing aside from building in public.",
+    "referral_virality": "Built-in affiliate program paying recurring commissions on referred subscribers.",
+    "timeline": "Built MVP in 8 weeks; had customers on day one; $10K/month by month 3; $30K/month by year 1; ~$100K/month by 2.5 years.",
+    "what_failed": null,
+    "lessons": "Build a personal brand and build in public for years so you have a built-in audience at launch; bake a generous recurring affiliate program into the product; nurture genuine industry relationships."
+  },
+  "growth_tactics": "Launch to a long-built personal email audience, build in public, run a generous recurring-commission affiliate program, and leverage genuine relationships with industry marketers.",
+  "challenges": "Was broke with no money to hire developers when he had the idea; prior to Magi he had two products that 'completely failed' and crashed his confidence.",
+  "outcome": "Magi does almost $100,000/month and has crossed over $1M in total revenue in ~2.5 years; priced at $20/month solo and $40/month team plans (no freemium).",
+  "key_lessons": "Don't let past failures define you — people reject the products, not you. Build fast with no-code instead of spending months learning to code or hiring developers; build a personal brand over the long term.",
+  "notable_quotes": [
+    "I made $3,000 in that first month.",
+    "for the last 10 years, I had a personal blog that had over 10 years accumulated over 100,000 email subscribers. So, when I launched a product, I had a built-in audience.",
+    "People rejected the products, they didn't reject you."
+  ],
+  "domain": "Productivity",
+  "published": "2025-10-11",
+  "business_model_detail": "subscription (paid only, no freemium)"
+}

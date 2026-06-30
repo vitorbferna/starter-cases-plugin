@@ -1,0 +1,68 @@
+{
+  "id": "T_wEmB5MapE",
+  "title": "How I Built A $1M Business From This Starbucks",
+  "url": "https://www.youtube.com/watch?v=T_wEmB5MapE",
+  "business_name": "Starter Story",
+  "founder_names": [
+    "Pat Walls"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Entrepreneurship / Business education",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1,000,000",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Former six-figure software engineer (wrote code at a 9-to-5 job in NYC) who started the business as a side project",
+  "tools_used": [
+    "starterstory.com domain",
+    "newsletter",
+    "Reddit"
+  ],
+  "summary": "Pat Walls built Starter Story, a site of 4,000+ case studies and breakdowns of online businesses, starting from a Starbucks while working a six-figure NYC job. Using 2 hours of daily deep work, he grew it into a million-dollar-a-year business monetized first through newsletter sponsorships and affiliate revenue. A $12,000 sponsorship from Klaviyo validated the model and pushed him to quit his job and go all in.",
+  "idea_origin": "While dreaming of starting his own business, Pat couldn't find online info on how to find a good idea and make money. His lightbulb moment: turn those questions into a product by researching successful businesses, writing about the findings on a blog, and sharing them with others who want to learn.",
+  "what_it_does": "Starter Story publishes case studies and business breakdowns (4,000+) of successful online businesses started by ordinary people, showing exactly how much they make and how they got started.",
+  "customer_acquisition": {
+    "cold_start": "Launched starterstory.com (domain bought for $12/year) with a few stories; a few hundred people visited. Published dozens more stories over the first two months, started a newsletter and got the first 100 subscribers, building a tiny audience before any revenue.",
+    "primary_channel": "Reddit (a story going viral there was the first big break) plus content/SEO over time",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "About 4 months in, started working on marketing; one of his stories went viral on Reddit.",
+        "why_it_worked": "Viral distribution to a large relevant audience interested in business stories.",
+        "results": "Thousands of people crashed his site and joined the newsletter; this made him feel the idea was validated.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email",
+        "what_they_did": "Started a newsletter early and grew subscribers from the published stories; later monetized it with sponsorships.",
+        "why_it_worked": "Built a direct, owned audience that sponsors would pay to reach.",
+        "results": "First 100 subscribers in first two months; later landed a $12,000 newsletter sponsorship from Klaviyo.",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; built a newsletter audience from scratch by publishing case studies.",
+    "content_strategy": "Regularly research successful businesses and publish written case studies/stories on the blog plus a newsletter; build-in-public progress sharing.",
+    "paid_vs_organic": "Entirely organic (Reddit virality, content, newsletter).",
+    "referral_virality": "A single story going viral on Reddit drove thousands of newsletter signups.",
+    "timeline": "Name and concept after 1 month; first 100 subscribers and a routine after 2 months; first Reddit viral break and validation after 4 months; first monetization (sponsorship + affiliate) after 6 months.",
+    "what_failed": null,
+    "lessons": "Take action and put in the work daily to 'give yourself a chance to become lucky'; build an audience by sharing genuinely useful content, then monetize via sponsorships once you have traction."
+  },
+  "growth_tactics": "Daily 2-hour deep work sessions (per Cal Newport's 'Deep Work'), consistent publishing of case studies, building a newsletter, and studying businesses a few steps ahead to copy their monetization (sponsorships).",
+  "challenges": "Crippling self-doubt and fear of starting; procrastinating for months (walking past the Starbucks daily); fear of whether the first big sponsorship was a fluke; the hard decision to quit a safe six-figure job.",
+  "outcome": "Grew Starter Story into a million-dollar-a-year business; Pat quit his job and hasn't had a regular paycheck in 5+ years.",
+  "key_lessons": "Build focus through deep work and daily action; learn monetization by studying businesses just a few steps ahead of you; when validation comes, commit fully.",
+  "notable_quotes": [
+    "I was giving myself a chance to become lucky.",
+    "I wanted to build something for myself and not someone else's dream.",
+    "The most important thing that I did was just going inside that Starbucks getting to work and taking action every single day."
+  ],
+  "domain": "Education",
+  "published": "2024-01-01",
+  "business_model_detail": "newsletter sponsorships and affiliate revenue (later subscriptions/case-study platform)"
+}

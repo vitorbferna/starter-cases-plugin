@@ -1,0 +1,70 @@
+{
+  "id": "PSx0vcUY-sk",
+  "title": "I Got Rejected From YC, Then Built a $200M Startup",
+  "url": "https://www.youtube.com/watch?v=PSx0vcUY-sk",
+  "business_name": "VEED (veed.io)",
+  "founder_names": [
+    "Saba",
+    "Tim"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Video editing / Creator tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$40,000,000+",
+    "period": "year (revenue, scaled 10/20/30/40M)",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "Saba studied design (graphics/Photoshop, then university design); technical and self-described 'really technical person.' Co-founder Tim met via a global hackathon. Later hired engineers.",
+  "tools_used": [
+    "PostHog",
+    "Crisp (chat)",
+    "YouTube",
+    "SEO landing pages"
+  ],
+  "summary": "Saba and co-founder Tim bootstrapped VEED, a browser-based video editing tool, through two years of no money, no funding, and multiple YC rejections. After being rejected by Y Combinator, Saba focused obsessively on SEO — building a landing page for every search term — and grew revenue from $0 to over $40M, reportedly a $200M startup.",
+  "idea_origin": "Both were passionate about video. Inspired by Giphy's simple GIF editor (upload, add text, trim, done), they asked: can we build basic video editing tools in the browser? They reasoned 'if other people have done it, why are they so special? Why can't we do it?'",
+  "what_it_does": "VEED is browser-based video editing — basic tools like trimming, cropping, and adding text to video, online without downloads.",
+  "customer_acquisition": {
+    "cold_start": "Two years of brute-force iteration with almost no progress, going through the full build cycle (domain, backend, landing page) repeatedly. They eventually grew from zero to 30,000 monthly users in ~9 months, though users weren't paying yet.",
+    "primary_channel": "SEO (programmatic landing pages for every search term)",
+    "channels": [
+      {
+        "channel": "SEO",
+        "what_they_did": "After YC rejection, Saba focused only on growth via SEO. People search for things like 'trim video', 'crop video' — about 500 such search terms — so he built a dedicated landing page for every single one.",
+        "why_it_worked": "Captured high-intent search demand at scale for free; the only channel they could afford with no money.",
+        "results": "Drove growth from $0 to $1M in first year, then $2M, $3M, $6M, scaling to $10/20/30/40M revenue",
+        "cost": "free / time investment (brute force)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube (content)",
+        "what_they_did": "Recorded a YouTube video for every single landing page / search term to support the SEO strategy.",
+        "why_it_worked": "Reinforced the per-keyword landing pages with matching video content.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Built ~500 SEO landing pages (one per search term) plus a YouTube video for each — pure brute force despite the founder being dyslexic.",
+    "paid_vs_organic": "Entirely organic (no money for paid); SEO was the only option.",
+    "referral_virality": null,
+    "timeline": "~2 years of no progress / no money; 0 to 30,000 monthly users in ~9 months; then $0 to $1M in first year of the growth phase, $1M to $6M shortly after, scaling to $40M+.",
+    "what_failed": "Many early product ideas failed over 2-3 years. Applied to YC with 30,000 monthly users and got rejected twice (even after implementing YC's feedback to charge users over a weekend and getting 20 paid users).",
+    "lessons": "Pick one marketing channel you can afford and brute-force it. The company could have failed at many points (interns quitting, running out of money, getting kicked out of office, YC rejection) but persistence each time kept it alive."
+  },
+  "growth_tactics": "Post-YC, focus only on growth: make traffic and revenue higher than the prior day/week. Brute-force SEO with ~500 keyword landing pages and a YouTube video per page. Use PostHog analytics to study and iterate.",
+  "challenges": "Two years of no money, no validation, no funding; kicked out of a VC's office; both interns quit the same day; had to sell crypto to keep going; couldn't afford the train or to see friends; rejected by YC multiple times.",
+  "outcome": "Grew from $0 to over $40M in revenue (reported $200M startup). Used the YC rejection as motivation; SEO was the breakout skill that 'made it fly'.",
+  "key_lessons": "Persistence and brute force over polish. If others have done it, you can too. With no money, master one free channel (SEO) and execute relentlessly. Rejection can be fuel.",
+  "notable_quotes": [
+    "If other people have done it, why are they so special? Why can't we do it?",
+    "There's actually about 500 of these search terms. So, I built a landing page for every single one of those things.",
+    "It was just brute force, like absolutely brute force."
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2025-05-07",
+  "business_model_detail": "subscription"
+}

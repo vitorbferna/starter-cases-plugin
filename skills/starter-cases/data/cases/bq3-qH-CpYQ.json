@@ -1,0 +1,74 @@
+{
+  "id": "bq3-qH-CpYQ",
+  "title": "I Made $1.5M From An App You've Never Heard Of",
+  "url": "https://www.youtube.com/watch?v=bq3-qH-CpYQ",
+  "business_name": "Parakeet Chat",
+  "founder_names": [
+    "Jordan"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Niche communities / Prison communication & AI learning",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$300,000",
+    "period": "year (2025); $1.5M lifetime",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Highly technical; master's of science, worked on a moon rover and robotics, ~a decade of software experience before this project. Now uses AI to write all his code.",
+  "tools_used": [
+    "TypeScript",
+    "React",
+    "Postgres",
+    "Redis",
+    "Auth0",
+    "Prisma",
+    "Zod",
+    "Docker",
+    "ChatGPT (AI APIs)"
+  ],
+  "summary": "Jordan, a solo bootstrapper with a robotics/engineering background, built Parakeet Chat — an AI learning and communication app for incarcerated people — after a client was sent to prison and described how overpriced and poor prison services are. It made over $300K in 2025 and $1.5M lifetime, reaching ~30,000 incarcerated users (20% of the US federal prison population), almost entirely through word of mouth.",
+  "idea_origin": "While freelancing in SF, a client he was building a mobile app for was suddenly sent to prison. Staying in touch via paper letters for years, the client told Jordan how prison services are a massive scam — poor quality at very high prices — so Jordan figured he could build something better.",
+  "what_it_does": "Parakeet Chat is an AI learning/communication app for incarcerated people. Through the internal prison email system, users email a specific address; the bot processes it and replies — letting them talk to ChatGPT/other AI (mostly to research their own legal rights and case law) and communicate with family. There is no downloadable app. The incarcerated are the users; their families on the outside are the paying customers ($15-20/month, discount for yearly).",
+  "customer_acquisition": {
+    "cold_start": "Since prison is a closed ecosystem, validating the idea and building the MVP were the same step. He talked to his prison contacts, described the better/cheaper product he envisioned, got strong feedback, and people told other people — reaching 200 paying users within one month, profitable from the first month.",
+    "primary_channel": "Word of mouth",
+    "channels": [
+      {
+        "channel": "Word of mouth",
+        "what_they_did": "Told a few contacts on the inside about the project; they showed it to other people, who showed it to others. Built a good product that resonated so users became 'zealots' who talk about it.",
+        "why_it_worked": "Prison is a closed ecosystem where outside marketing doesn't reach, but a genuinely better/cheaper product spreads via passionate users who advocate for it.",
+        "results": "200 paying users within the first month; ~30,000 total users over time (20% of US federal prison population); ~9M messages sent",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Referral (internal recruitment system)",
+        "what_they_did": "Built an internal referral system: if a customer recruits another customer who signs up and pays, the referrer gets about a month of free credits.",
+        "why_it_worked": "Incentivizes existing users to bring in new paying users, amplifying word of mouth.",
+        "results": null,
+        "cost": "free (free-credit incentive)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": null,
+    "paid_vs_organic": "Entirely organic — no paid acquisition; pure word of mouth plus a referral incentive.",
+    "referral_virality": "Internal recruitment system rewards customers with ~1 month of free credits for referring paying customers.",
+    "timeline": "~1 month to build prototype (validation), ~1 more month to build the payment system; 200 users within the first month, profitable from the first month.",
+    "what_failed": "Earlier, unrelated ventures over a decade involved many mistakes, but no specific acquisition tactic failed for Parakeet Chat.",
+    "lessons": "You must validate (be willing to let your idea die); validation isn't a specific framework. Treat growth like a scientist — experiment, fail, get data, iterate. Build a genuinely good product and users will advocate for it."
+  },
+  "growth_tactics": "Build a genuinely superior product for an underserved niche so users evangelize it; add a referral incentive (free credits) to amplify word of mouth. Approach growth as experiments.",
+  "challenges": "Prison is a closed ecosystem — can't send links, collect emails, or market normally; had to build the MVP to validate. Built the product around the constraints of the internal prison email system.",
+  "outcome": "Over $300K revenue in 2025, $1.5M lifetime; ~30,000 total users (20% of US federal prison population), ~100,000 family connections enabled, ~9M messages sent. Solo bootstrapped.",
+  "key_lessons": "The best ideas solve a real problem for a very niche customer almost nobody builds for. You must validate and be willing to let your idea die. There's no overnight success — his decade of prior mistakes is why this worked. Just start now, even with a 'stupid' idea.",
+  "notable_quotes": [
+    "It's just all word of mouth. Honestly... I know people want like a cooler answer, but no, it's just all word of mouth.",
+    "Accept that you must validate and you must be willing to let your idea die.",
+    "If you create a good product and it resonates with people, people will be your zealots."
+  ],
+  "domain": "Education",
+  "published": "2026-04-12",
+  "business_model_detail": "subscription"
+}

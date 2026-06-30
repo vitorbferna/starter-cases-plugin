@@ -1,0 +1,85 @@
+{
+  "id": "qeY283nBhIA",
+  "title": "I Built a $10K/Month App from My Mom's Basement",
+  "url": "https://www.youtube.com/watch?v=qeY283nBhIA",
+  "business_name": "Curiosity Quench, PostBridge",
+  "founder_names": [
+    "Jack Friks"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Productivity / Digital wellbeing & social media tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$10,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "self-taught coder; learned via ChatGPT/AI; non-technical background (dropped out of college, ex-McDonald's worker)",
+  "tools_used": [
+    "Next.js",
+    "React Native",
+    "Expo",
+    "ShipFast boilerplate",
+    "Supabase",
+    "CapCut",
+    "TikTok",
+    "Instagram",
+    "X / Twitter",
+    "Twitter API",
+    "Apple Notes",
+    "Trello"
+  ],
+  "summary": "Jack Friks taught himself to code with AI and built two products from his mom's basement that together make $10K/month: Curiosity Quench (an app to help people scroll less) and PostBridge (a social media scheduling tool). His core growth engine is one hour a day of organic short-form content using a simple repeatable template, which has driven hundreds of millions of views and 60-70K signups. He solves his own problems and ships fast.",
+  "idea_origin": "Solve your own problems: Curiosity Quench came from his own phone-scrolling problem (offering hobbies/action plans instead); PostBridge came from spending 30 min/day cross-posting content and finding existing tools 10x too expensive.",
+  "what_it_does": "Curiosity Quench is a consumer app that helps people scroll less by giving them hobbies/action plans ($30/year, 7-day trial, 100K+ downloads). PostBridge is a web app that lets you post social media content to many platforms quickly from one place (from $9/month).",
+  "customer_acquisition": {
+    "cold_start": "Validated Curiosity Quench by posting a 60-second point-and-shoot TikTok talking to camera; ~15 people commented 'I need this.' He kept making videos, the same happened, so he built the thing hundreds of people said they wanted.",
+    "primary_channel": "Organic short-form content (TikTok / Instagram), 1 hour a day",
+    "channels": [
+      {
+        "channel": "Organic short-form (TikTok / Instagram)",
+        "what_they_did": "Spends 1 hour a day marketing with no ad spend: warm up new accounts by scrolling 15 min/day for 2 days, save viral videos, comment/follow in niche; then make ~6-second videos in CapCut using a repeatable simple '2x2 images' caption template with a pinned comment/caption call-to-action ('go download our app'); deliberately seed engagement (e.g. astrology vs astronomy mix-up) to drive comments; posts same-day to iterate fast across multiple accounts.",
+        "why_it_worked": "6-second videos maximize watch-time (100-200%); content provides value/entertainment rather than being a direct ad; CTA in caption/first comment instead of the video keeps watch-time high; daily iteration finds winning templates fast.",
+        "results": "Posted the 2x2 template 300+ times across two accounts, driving 60-70K signups and hundreds of millions of views; Curiosity Quench reached 100K+ downloads; ~300M+ total views claimed",
+        "cost": "free (1 hour/day time)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Multiple accounts (Instagram/TikTok)",
+        "what_they_did": "Runs three Instagram accounts to split videos, spacing posts 3-4 hours apart with always-different videos/metadata to avoid looking like spam to the algorithm.",
+        "why_it_worked": "Spreading unique content across accounts avoids spam detection and multiplies reach.",
+        "results": null,
+        "cost": "free (time)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Building in public on X / Twitter",
+        "what_they_did": "Shares what he's actually building/doing (not aphorisms) to grow a personal brand and following.",
+        "why_it_worked": "Sharing tangible work you're actually doing is more relatable and authentic than generic quotes.",
+        "results": null,
+        "cost": "free",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "No major pre-built audience initially; built following organically through the same short-form content engine.",
+    "content_strategy": "One hour a day of organic short-form: 6-second videos from proven viral formats spun with his app, using a repeatable template, posted same-day across multiple accounts to iterate quickly; double down on winning formats ('milk it till it's dry').",
+    "paid_vs_organic": "100% organic, no ad spend.",
+    "referral_virality": null,
+    "timeline": "Curiosity Quench took 4 months to build (while learning to code); PostBridge hit $7K MRR after 4.5 months (~$40K in first 5 months).",
+    "what_failed": null,
+    "lessons": "Anyone can get thousands of downloads with 1 hour/day of organic marketing and no ad spend. Make content that provides value/entertainment, not a direct ad; keep videos ~6 seconds; put the CTA in the caption/first comment; post daily to iterate fast; find a winning format and double down."
+  },
+  "growth_tactics": "Repeatable 6-second '2x2 image' video template posted 300+ times across multiple warmed-up accounts; same-day posting for fast iteration; CTA in caption/pinned comment; building in public on X.",
+  "challenges": "Learning to code from scratch (everything broke; pasted errors into ChatGPT); overcoming fear of putting himself out there publicly; the slow multi-month grind even after building the app.",
+  "outcome": "Two products making a combined $10K/month: Curiosity Quench ~$3K MRR (100K+ downloads, $60K in a year) and PostBridge ~$7K MRR ($40K in first 5 months); ~95%+ margins (~$400/month costs plus $200/month Twitter API).",
+  "key_lessons": "Solve your own problems — both successful products were problems he personally had. Keep going and keep trying different things; success may take 3-4 years. Ship fast, market 1 hour a day, iterate daily, and build products sticky enough that users need them in daily life.",
+  "notable_quotes": [
+    "I spend 1 hour a day marketing and I generated over 300 million views and made a,000 videos.",
+    "the easiest way to make a successful business is really just to solve your own problems",
+    "once you find a winning format, double down on it ... Milk it till it's dry."
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2025-03-25",
+  "business_model_detail": "subscription (free trials; annual and monthly)"
+}

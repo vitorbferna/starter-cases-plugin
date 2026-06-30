@@ -1,0 +1,81 @@
+{
+  "id": "qIlX7cQ2UdU",
+  "title": "I Make $15K/Month From One Website",
+  "url": "https://www.youtube.com/watch?v=qIlX7cQ2UdU",
+  "business_name": "DuckMath (duckmath.org)",
+  "founder_names": [
+    "Maddox Schmidthoffer"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Gaming (unblocked games website)",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": "$15,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Technical-leaning; learned React in an internship, later used vibe coding/AI tools; not a strong designer",
+  "tools_used": [
+    "Cloudflare",
+    "Supabase",
+    "PostHog",
+    "Google AdSense",
+    "Repurpose.io",
+    "Discord",
+    "React",
+    "Google Sites (initial)"
+  ],
+  "summary": "Maddox, a college student, built DuckMath, an unblocked games website monetized with Google AdSense. For years it sat dormant making little, then he went all-in on a high-volume TikTok marketing strategy, taking it from 5,000 to 150,000 daily active users and ~$1,000/month to $15,000/month. He sold the business for $120,000.",
+  "idea_origin": "He saw a kid younger than him on TikTok promoting an unblocked games site and thought 'I can do that.' He built a crappy version in a week or two and copied the TikTok marketing he saw.",
+  "what_it_does": "An unblocked games website where users come and play browser games directly; revenue comes from AdSense ads served as users view pages.",
+  "customer_acquisition": {
+    "cold_start": "Started marketing the site daily on TikTok 5 days a week from launch (copying the kid he saw), but it didn't amount to much for ~2 years. Then one day he randomly made $240 in a day passively, which prompted him to go all-in on marketing.",
+    "primary_channel": "Organic short-form video (TikTok-led, high volume)",
+    "channels": [
+      {
+        "channel": "TikTok / short-form (organic, high volume)",
+        "what_they_did": "Made three TikTok accounts, posted three times a day 5 days a week, cross-posted to Instagram Reels, YouTube Shorts, and Snapchat. Researched and initially copied competitors' best videos, then worked 2x harder (more volume, same quality). Iterated daily: checked engagement of yesterday's posts, improved, then made three new videos. Hired/mentored someone to make videos following his format; paid his girlfriend ~$200/week to post videos.",
+        "why_it_worked": "Pure volume plus daily iteration on hooks; simple 'dopamine hit' videos with a strong visual hook then a clear call to action to the site link; found a working format and repeated it.",
+        "results": "4.6M views on main account; a single video got 2.1M views on TikTok + 3.2M on Instagram (5M total) and ~$1,000 revenue; site went from 5K to 150,000 daily active users; ~1.5M users/month at ~1 cent each",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Snapchat",
+        "what_they_did": "Cross-posted the same short-form videos to Snapchat (via automation).",
+        "why_it_worked": "Underrated platform with consistent reach that most people ignore.",
+        "results": "Consistently hit 20,000+ views from Snapchat",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Discord community",
+        "what_they_did": "Built a Discord community up to ~7,000 members to hype up new features.",
+        "why_it_worked": "Community engagement around the product.",
+        "results": "Up to ~7,000 members",
+        "cost": "free",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Three TikTok accounts, three posts a day, 5 days a week, cross-posted to Reels/Shorts/Snapchat via Repurpose.io; simple visual-hook 'dopamine hit' videos; daily iteration on hooks; repeated winning formats as series.",
+    "paid_vs_organic": "Entirely organic short-form; AdSense monetizes the traffic (no paid acquisition).",
+    "referral_virality": null,
+    "timeline": "Launched ~4 years ago; sat dormant ~2 years making little; the all-in push took it from 5K to 150K daily users and $1K to $15K/month over the last ~4 months; sold a few weeks before the interview.",
+    "what_failed": "For ~2 years the daily low-volume posting (sometimes one post a day) never turned into much. He had also tried 'serious' B2B tools (the ego business) instead of doubling down on what was actually making money.",
+    "lessons": "Pick a niche you know how to market in; build a quick MVP (2-3 days with AI); research 10-20 of competitors' best videos and copy the format; post daily and iterate; follow the money even if the business seems 'not serious'; stay consistent but know when to drop it."
+  },
+  "growth_tactics": "High-volume cross-posted short-form content with daily iteration on hooks; AB testing the site to maximize time-on-site and pages-per-visit (more pages = more ads = more money); automation (Repurpose.io) to cross-post effortlessly; delegated video creation to a mentee and his girlfriend.",
+  "challenges": "Years of the site sitting dormant; being a 'beginner' tempted to chase 'serious' B2B businesses instead of the real money-maker; mild regret selling.",
+  "outcome": "Grew to ~150,000 daily active users and $15,000/month, then sold the business for $120,000 while still in college; now building maddxcloud.com (cloud gaming for phone games).",
+  "key_lessons": "Follow the money even if it's not a 'serious' topic; the real business may not be the ego business. Consistency over years is what made it work. Volume + iteration on short-form content drives traffic.",
+  "notable_quotes": [
+    "from there, I randomly made $240 in a day that I didn't even expect",
+    "The main thing was just volume for me. I made three Tik Tok accounts. I was posting three times a day, 5 days a week",
+    "there's the ego business and then there's the business you're actually meant to build"
+  ],
+  "domain": "Gaming",
+  "published": "2026-03-01",
+  "business_model_detail": "ads (Google AdSense display ads)"
+}

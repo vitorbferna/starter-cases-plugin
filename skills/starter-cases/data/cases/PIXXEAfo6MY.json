@@ -1,0 +1,83 @@
+{
+  "id": "PIXXEAfo6MY",
+  "title": "My App Makes $20K/Month: How I Found A Simple Idea And Turned It Into A Profitable Business",
+  "url": "https://www.youtube.com/watch?v=PIXXEAfo6MY",
+  "business_name": "Cut Coach",
+  "founder_names": [
+    "Ethan"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Combat sports / Weight cutting (Health & Fitness)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$20,000",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "solo",
+  "technical_background": "19-year-old college dropout (was studying computer engineering); self-taught development with Cursor and ChatGPT",
+  "tools_used": [
+    "Cursor",
+    "ChatGPT",
+    "Figma",
+    "Supabase",
+    "Vercel",
+    "OpenAI API",
+    "RevenueCat",
+    "Mixpanel",
+    "Superwall",
+    "Cron jobs"
+  ],
+  "summary": "Ethan, a 19-year-old who dropped out of college, built Cut Coach, a niche app helping combat sport athletes cut weight via science-based protocols. It went from $0 to $60K total revenue and ~38,000 downloads in 6 months, hitting $20,000 in a single month.",
+  "idea_origin": "Ethan was a provincial judo champion and national wrestling champion who always had to cut weight; a coach once gave him a proper weight-cutting plan. He wanted an app combining his passion for wrestling with his hobby of building apps, and used ChatGPT to brainstrom niche ideas.",
+  "what_it_does": "Cut Coach helps combat sport athletes cut weight for competition via a science-based protocol — log meals (it extracts nutritional values), stay within daily nutrition limits, track weight going down, and follow recommended meals to make weight.",
+  "customer_acquisition": {
+    "cold_start": "Beta tested the first version (coach-gives-plan concept) with his wrestling club, but it had too much friction and the club didn't use it. He flipped the concept so the app gives plans directly to athletes, redesigned, and relaunched in September, then started with organic posts.",
+    "primary_channel": "Influencer marketing (small/niche creators), then paid ads",
+    "channels": [
+      {
+        "channel": "Organic short-form posts",
+        "what_they_did": "Got ideas from social media pages in the same niche and adapted them. Example: a video showing what a UFC fighter looks like on a weight cut vs after, with a CTA at the end to download the app.",
+        "why_it_worked": "Even with low view counts, viewers were extremely high-intent because the product solved a very specific pain point no other app solved — so it converted very well.",
+        "results": "Videos didn't get many views (200-500 views) but drove ~10-15 downloads per day.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Influencer partnerships",
+        "what_they_did": "Scrolled his TikTok For You page / Instagram Reels and DM'd creators asking to partner. Started with small creators (1,000-10,000 views/video — few big influencers exist in such a niche), then moved to creators getting 20,000+ views/video.",
+        "why_it_worked": "Most DM'd creators said yes; the very niche, high-intent audience plus a unique product converted well.",
+        "results": "Most creators DM'd said yes; influencer marketing 'was working.'",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads",
+        "what_they_did": "Took the influencer videos and ran them as paid ads to see what would happen.",
+        "why_it_worked": "Reusing proven influencer content as ad creative scaled efficiently.",
+        "results": "Added a lot of extra revenue and helped scale much faster and more efficiently.",
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; leveraged niche creators' audiences.",
+    "content_strategy": "Organic niche short-form videos (adapted from existing niche pages) with download CTAs; influencer-created videos repurposed into paid ads.",
+    "paid_vs_organic": "Start organic to find high-intent converting content, move to influencer partnerships, then repurpose influencer videos into paid ads to scale.",
+    "referral_virality": null,
+    "timeline": "Built MVP in ~1 month (June 2024); pivoted concept July-August; relaunched September; $0 to $20K/month and $60K total in 6 months; wrestling-season demand boosted revenue.",
+    "what_failed": "His earlier apps made no money because he didn't market them. The first version of Cut Coach (coach-gives-plan-to-athletes) had too much friction and his club didn't use it.",
+    "lessons": "Niche apps with very high-intent audiences convert extremely well even with few views (5-10% conversion on views is achievable). Start organic to find converting content, then partner with small creators, then turn winning influencer videos into paid ads."
+  },
+  "growth_tactics": "Solve a problem within your own hobby; copy/adapt proven layouts from bigger apps in the niche; ship fast and iterate on what users want; leverage seasonal demand (wrestling season).",
+  "challenges": "Earlier apps failed due to no marketing; first concept had too much friction and required a full pivot/redesign.",
+  "outcome": "$20,000 in a single month; $60,000 total revenue and ~39,000 downloads within 6 months.",
+  "key_lessons": "No niche is too small — a painful problem for a small, passionate, competitive community (where parents/athletes will pay) makes a great business. Solve a problem in your hobby; don't reinvent the wheel; ship fast and learn marketing.",
+  "notable_quotes": [
+    "Because my product solved a very specific pain point that no other apps solved, it converted very well.",
+    "I noticed that the people that were viewing my posts were very high-intent viewers.",
+    "The reason my other apps didn't make any money was just because I didn't market them."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2026-04-08",
+  "business_model_detail": "subscription"
+}

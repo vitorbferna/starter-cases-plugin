@@ -1,0 +1,68 @@
+{
+  "id": "irEi7DVBHdA",
+  "title": "Meet The Kid Who Made $1M with ChatGPT",
+  "url": "https://www.youtube.com/watch?v=irEi7DVBHdA",
+  "business_name": null,
+  "founder_names": [
+    "Joe Popolis"
+  ],
+  "product_type": "E-commerce",
+  "niche": "AI-generated ebooks / publishing",
+  "business_model": "One-time / Product sales",
+  "revenue": {
+    "amount": "$390K profit to date; business valued at $930,000",
+    "period": null,
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Computer science student; worked on GPT-3 beta use cases for OpenAI; generates books with AI",
+  "tools_used": [
+    "ChatGPT",
+    "GPT-3",
+    "Pinterest Ads"
+  ],
+  "summary": "Joe Popolis, a 20-year-old computer science student in Toronto, built an AI-generated ebook brand that made over $390K profit and is valued at $930,000. He generates books with ChatGPT and markets them primarily via Pinterest ads to middle-aged moms.",
+  "idea_origin": "In July 2022 Joe met with a publishing company doing ~$2M in revenue selling books in a simple, non-AI way. It was an eye-opener; he realized he could do something similar but AI-powered, leveraging his existing GPT-3 skills.",
+  "what_it_does": "Generates ebooks with AI (chapter outline, then topic-by-topic generation), proofreads them, and sells them through landing pages driven by Pinterest ads.",
+  "customer_acquisition": {
+    "cold_start": "Started generating books in August 2022 (10-20 books), more in September (40 total by end of September). Hit first profitable day October 3rd (~$20), $40 on October 4th, then grew exponentially; first $1K profit day December 28th.",
+    "primary_channel": "Pinterest Ads",
+    "channels": [
+      {
+        "channel": "Pinterest Ads",
+        "what_they_did": "Start with consideration campaigns to test which niches work, then move into conversion campaigns: set up the Pinterest tag, go granular, dial in every stat — landing page copy, above/below fold conversion, bounce rate. Targets middle-aged moms.",
+        "why_it_worked": "Pinterest reaches an ambitious, emotional audience (middle-aged moms) you can tug on emotionally and present a desired outcome to; consideration campaigns cheaply reveal which niche to sell in before scaling spend.",
+        "results": "Majority of revenue ($390K profit to date, $930K valuation) comes from Pinterest ads.",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Landing pages",
+        "what_they_did": "Built dedicated landing pages giving room to show lead value stacks, what's provided, chapter previews — the first touchpoint for brand image. A bad/unprofessional landing page causes 70-80%+ bounce rates.",
+        "why_it_worked": "Landing pages give 'so much more real estate to sell them on the product' and establish trust/brand; 'it's almost impossible to sell if you don't do a landing page.'",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Had a LinkedIn tab showing OpenAI GPT-3 beta work, which led people to reach out for AI advice (early consulting income), but the ebook business itself is ad-driven, not audience-driven.",
+    "content_strategy": null,
+    "paid_vs_organic": "Almost entirely paid (Pinterest ads); sees huge untapped room in Google and Facebook ads.",
+    "referral_virality": null,
+    "timeline": "First books generated Aug 2022; first profitable day Oct 3, 2022; first $1K/day Dec 28, 2022; ~$390K profit and $930K valuation within roughly a year.",
+    "what_failed": null,
+    "lessons": "Find a niche with traffic and ambitious people so you can tug on emotions and present a desired outcome only your product delivers; nail a professional landing page or you'll bounce 70-80% of traffic; use consideration campaigns to find the niche before scaling conversion campaigns."
+  },
+  "growth_tactics": "Repeatable model: build a book brand, sell it (or a percentage), build another. Currently teaching students and selling 40% stakes in book brands to an investor.",
+  "challenges": "Building the business while in school full-time with a part-time job (dropped two courses); first books were poorly structured until he studied competitors' books.",
+  "outcome": "$390K profit to date; valued at $930,000; selling 40% of book brands to an investor; teaching others.",
+  "key_lessons": "Prioritize learning over earning — building a deep skill set first made it almost impossible to fail. Saturation just means you must provide more value. The model is repeatable and partly sellable.",
+  "notable_quotes": [
+    "The majority of my money has been made off of ads.",
+    "It's almost impossible to sell if you don't do a landing page.",
+    "I would tell him to prioritize learning over earning."
+  ],
+  "domain": "Education",
+  "published": "2023-08-30",
+  "business_model_detail": "one-time digital product sales (ebooks)"
+}

@@ -1,0 +1,78 @@
+{
+  "id": "BskeAo66er0",
+  "title": "He Built A $600,000 One Person Business (with video editing)",
+  "url": "https://www.youtube.com/watch?v=BskeAo66er0",
+  "business_name": null,
+  "founder_names": [
+    "Scott"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Video Production / B2B SaaS Marketing",
+  "business_model": "Service / Agency",
+  "revenue": {
+    "amount": "$50,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "self-taught creative; video production, design, and website building background; learned business via Twitter and paid coaching",
+  "tools_used": [
+    "Twitter",
+    "LinkedIn Sales Navigator",
+    "Slack",
+    "Stripe",
+    "cold email software"
+  ],
+  "summary": "Scott runs a productized video service making short animated videos for B2B SaaS companies to run as paid ads, earning ~$50,000/month (~$600K/year). After years of low-paid creative work, he niched down hard (short videos for B2B SaaS) and packaged his offer, scaling from $0 to $50K/month in about a year. His main channels are cold outreach (email and DMs) and organic Twitter content.",
+  "idea_origin": "Came from doing varied video agency work (music videos, weddings, event recaps) that was hard to scale and hard to get work for. He discovered 'Money Twitter' and learned to take his existing video skill and monetize it at a higher level via the productized model.",
+  "what_it_does": "Produces short (under 60 second) animated 'scroll-stopper' videos for B2B SaaS companies (typically VC-backed/funded) to run as paid ads to grab attention and drive demos.",
+  "customer_acquisition": {
+    "cold_start": "Used cold outreach - cold email and direct DMs (LinkedIn Sales Navigator and Twitter) - plus organic Twitter content. The first video sold for $500. He targets funded (seed/Series A or VC-backed) B2B SaaS companies because they have money to buy.",
+    "primary_channel": "Cold outreach (cold email + DMs), supported by organic Twitter content",
+    "channels": [
+      {
+        "channel": "Cold email",
+        "what_they_did": "Sends thousands of cold emails to his ICP (B2B SaaS). Emails are ~2 sentences, no title, e.g., 'hey we noticed on your site you don't have a video above the fold on your landing page - that's something we do - have you looked into that?'",
+        "why_it_worked": "Short, specific, low-friction emails outperform long paragraphs; volume compensates for low reply rates.",
+        "results": "Reply rate ~4% for software ICP; requires reaching out to thousands of people.",
+        "cost": "paid (email sending software/tools) + time",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold DM outreach",
+        "what_they_did": "Direct DMs via LinkedIn Sales Navigator and Twitter as part of top-of-funnel.",
+        "why_it_worked": "Multiple touchpoints; people who get an email often check his LinkedIn/Twitter profile before booking.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Organic Twitter content",
+        "what_they_did": "Posts every day (sits down ~1 hour, schedules it), writing educational content for brands about getting more customers with video.",
+        "why_it_worked": "Builds audience and credibility; talented people reach out wanting to work for him; reinforces outreach (prospects check his profile).",
+        "results": "Attracted dedicated team members who reached out to him; supports conversions.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built a Twitter audience that both supports sales conversions and attracts talent (his team members all reached out to him after seeing his content).",
+    "content_strategy": "Daily Twitter posting (scheduled ~1 hour/day) of educational content about using video to get customers, specific to his niche.",
+    "paid_vs_organic": "Mix of cold outreach (effectively free/cheap aside from tooling), organic Twitter content, and setting up retargeting ads for clients; his own acquisition is mostly outreach + organic.",
+    "referral_virality": null,
+    "timeline": "Grew from ~$0 to ~$50K/month in about a year; revenue path was roughly 7K, 5K, 9K, then 12K, 23K, 33K after repackaging the offer.",
+    "what_failed": "Selling single flat-fee videos capped him around $12K/month - the ticket price wasn't high enough to grow past it until he introduced packages.",
+    "lessons": "Niche down hard (short videos -> for online brands -> for B2B SaaS) to make it obvious who you're for; the more people you say no to, the faster you find buyers. Package your offer (main package + down-sell/up-sell) instead of selling time. Send a lot of cold emails - keep them ~2 sentences. Sell to people who have money to buy."
+  },
+  "growth_tactics": "Aggressive niching down; repackaging single videos into inclusive packages (sets of reformatted videos + retargeting ad setup) to raise average order value; building a productized recurring offer; international contractor team; paid coaching to get direction then executing himself.",
+  "challenges": "Years of being broke (never made more than $40-50K/year pre-tax out of college for 3.5 years); struggled to scale generic video work; getting past the $12K/month plateau; not naturally a salesperson (took ~150 sales calls to build a repeatable structure).",
+  "outcome": "~$50,000/month (~$600K/year), gross margins ~65%, net 40-50%; team of ~4 (full-time contractors + fractional roles, international); average order value ~$3K with new packages selling $6K-$12K.",
+  "key_lessons": "Package your skill rather than selling time. Niche down relentlessly. Follow what you're good at and enjoy (save passion for outside work). Invest in reputable coaching for direction, then learn by doing through repetition.",
+  "notable_quotes": [
+    "I never made more than like 40 50k a year out of college and that's pre-tax so I was broke",
+    "the more people you say like no you're not a fit then the faster you'll find people that will actually buy from you",
+    "packaging your skill set is much more effective because you're in control of what you're charging you're being paid for your expertise not your actual time"
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2023-03-27",
+  "business_model_detail": "productized service (monthly packages)"
+}

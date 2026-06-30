@@ -1,0 +1,96 @@
+{
+  "id": "Nnpz1wsTjBI",
+  "title": "I Built A Micro-Version Of A $1B SaaS. Now I Make $50K/Month",
+  "url": "https://www.youtube.com/watch?v=Nnpz1wsTjBI",
+  "business_name": "Shipyard (Shipper)",
+  "founder_names": [
+    "David",
+    "Daniel"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Developer Tools / No-code (AI app builder)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$25,600",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "non-technical (both brothers; learned marketing instead of coding); built with one developer",
+  "tools_used": [
+    "Anthropic Claude models",
+    "GitHub",
+    "Vercel",
+    "Railway",
+    "Neon",
+    "Crisp",
+    "Notion",
+    "Frill",
+    "Webflow",
+    "WordPress",
+    "Typefully",
+    "X Premium",
+    "Tolt",
+    "Data Fetch"
+  ],
+  "summary": "David and his brother Daniel, both non-technical, built Shipyard — an indie AI app builder — and bootstrapped it to ~$50K/month gross (~$25.6K MRR, $307K ARR) in a market where companies hit $200M ARR. Their strategy: copy a proven, exploding category (Lovable, Base44), niche it down, and differentiate by building more (mobile apps, Chrome extensions, bots) with zero technical jargon. They grew entirely organically via Product Hunt, Reddit, SEO and X.",
+  "idea_origin": "Between 2020-2025 they watched no-code/AI app builders explode (Base44 hit $3M ARR in 6 months; Lovable hit $1M ARR in a week, now valued at $6B). They figured owning even 1% of that market would be life-changing, so the plan was to find one common pain point and triple down on it.",
+  "what_it_does": "Shipyard is an AI app builder: you talk to AI and it returns a full app, suggests next steps, and even 'runs the business for you'. You can build websites, web apps, mobile apps, Chrome extensions, and bots (Telegram, Discord). Pricing is credit-based, cheapest plan $25/month; separate 'cloud credits' for back-ends and 'builder credits' for everything else. ~690 paid users, zero free users.",
+  "customer_acquisition": {
+    "cold_start": "Launched the MVP on Product Hunt in week one, making their first $50 MRR from that launch. They shipped the rough first version anyway rather than waiting for perfection.",
+    "primary_channel": "X / Twitter (build in public)",
+    "channels": [
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Launched the MVP on Product Hunt in week one.",
+        "why_it_worked": null,
+        "results": "First $50 MRR from the launch",
+        "cost": "free",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Reddit",
+        "what_they_did": "Posted on Reddit, regularly getting ~400 upvotes per post.",
+        "why_it_worked": "Drove the initial traction beyond the launch.",
+        "results": "Regularly ~400 upvotes; pushed them from $50 to ~$1K MRR",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "Targeted high-intent SEO keywords like 'alternatives to X', 'how much does X cost' where X = competitors' names; WordPress blog and PSEO pages.",
+        "why_it_worked": "Captures high-purchase-intent searchers comparing or pricing competitor tools.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "X / Twitter (build in public)",
+        "what_they_did": "Built in public on X; around day 50 of building in public it 'started working' and went parabolic, largely by dogfooding the product. Used the trick (from Rob Hallam at SuperX) of always putting the product link in the second tweet to squeeze more attention/traffic.",
+        "why_it_worked": "Building in public + dogfooding created compounding attention once it hit critical mass; link-in-second-tweet preserves reach.",
+        "results": "~20K MRR added in 1-2 weeks on X",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No major pre-built audience cited; built attention via building in public on X. (Prior success: a luxury-goods authentication service, Legit Check, funded their later ventures.)",
+    "content_strategy": "Build in public on X (Typefully, X Premium); SEO content via WordPress blog and PSEO/comparison pages.",
+    "paid_vs_organic": "100% organic — to date they have used no paid channels at all.",
+    "referral_virality": "Affiliate management via Tolt (affiliate program), though not described as a viral loop.",
+    "timeline": "First $50 MRR from Product Hunt in week one; ~day 50 of building in public X took off; roughly linear growth from August to late Feb/March; now ~$25.6K MRR / $307K ARR.",
+    "what_failed": null,
+    "lessons": "Get the product in front of people instead of waiting for perfection. Market where your ICP already lives; don't invent new channels. Use high-intent competitor-comparison SEO. Build in public on X and put your link in the second tweet. Study competitors' Trustpilot pages, public roadmaps, and Discord servers (and your own support chat) to find what to differentiate on."
+  },
+  "growth_tactics": "Copy a proven exploding category and niche it down; differentiate by doing more (mobile/extensions/bots) and removing all technical jargon; organic stack of Product Hunt → Reddit → SEO → X build-in-public; paid-only model (no free plans) to reinvest in the product.",
+  "challenges": "Entering a market with giants reaching $200M ARR; the first version was rough and broke a lot; toughest first 2 months catching up to competitors (caught up by month 4, ahead by months 5-6); expensive service to maintain in time and money.",
+  "outcome": "~$50K/month gross (~$25.6K MRR, $307K ARR, $71K gross volume with top-ups), ~690 paid users and zero free users, fully bootstrapped with no paid acquisition.",
+  "key_lessons": "Don't invent something new — take a big, proven, growing product, niche it down to something you know well, study competitor reviews for what people dislike, and double down on that. You only need ~1% of a massive market for a life-changing outcome; you can get some things wrong and still win in a good market.",
+  "notable_quotes": [
+    "Me and my brother Daniel have bootstrapped this SaaS from zero to 50K monthly.",
+    "The plan was really simple. Find one common pain point and triple down on it.",
+    "In 1 or 2 weeks on X, we made about 20K MRR by just dogfooding the product."
+  ],
+  "domain": "Developer Tools",
+  "published": "2026-05-28",
+  "business_model_detail": "subscription (credits) + one-off top-ups"
+}

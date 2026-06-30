@@ -1,0 +1,78 @@
+{
+  "id": "W48emwbUlUE",
+  "title": "How I Built a $12K/Month Micro-SaaS",
+  "url": "https://www.youtube.com/watch?v=W48emwbUlUE",
+  "business_name": "Bulk Mockup",
+  "founder_names": [
+    "Vikash (Vikas)"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Design Tools / Photoshop Automation",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$12,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "started non-technical (Photoshop freelancer); self-taught JavaScript in one day via Stack Overflow; later hired a developer to polish the product",
+  "tools_used": [
+    "Photoshop",
+    "JavaScript",
+    "Gumroad",
+    "Upwork",
+    "Komodoex",
+    "Boldesk",
+    "Senja",
+    "Zoom",
+    "Adobe",
+    "Bonjoro (Boromi)",
+    "Notion",
+    "Cal.com",
+    "YouTube"
+  ],
+  "summary": "Vikash, a freelancer from India, built Bulk Mockup, a Photoshop plug-in that automates mockup creation (50 mockups in ~1 minute vs 30-40 manually), making ~$12,000/month. His standout strength is a 'content flywheel' growth strategy: he mines customer pain from communities, onboarding emails, support calls, and YouTube comments, then makes low-view but high-converting YouTube tutorials optimized to rank on both YouTube and Google search.",
+  "idea_origin": "While freelancing Photoshop jobs on Upwork/Freelancer.com, a client wanted to automate part of Photoshop. He learned JavaScript in one day on Stack Overflow and hacked a script that did the job, which became an internal tool. When a client asked for 1,800 mockups and he delivered in 30 minutes (and was paid $300), he realized he was onto something.",
+  "what_it_does": "Bulk Mockup is a Photoshop plug-in that automates mockup creation - point it at folders of PSD templates and design files and it batch-generates mockups (e.g., 50 mockups in ~1 minute), a task that takes 30-40 minutes manually; popular with print-on-demand/Etsy sellers.",
+  "customer_acquisition": {
+    "cold_start": "The very first sale came organically from his freelance work: a client who needed 1,800 mockups was stunned he finished in under 30 minutes and wired him $300 for the tool. He first sold the script as a one-time/lifetime deal, then built it into a product. Ongoing customers find him through YouTube.",
+    "primary_channel": "YouTube tutorials optimized for YouTube + Google search (content flywheel)",
+    "channels": [
+      {
+        "channel": "YouTube (content flywheel / SEO)",
+        "what_they_did": "Creates YouTube videos that solve specific long-tail customer problems (no fancy intros/setup - just record the solution). Mines customer pain from four touchpoints (communities, onboarding emails, support calls/1,500+ recorded videos, YouTube comments), then makes a video for each pain. Optimizes each video for SEO (keyword in title, description, and first 30 seconds of transcript) so it ranks on both YouTube and Google.",
+        "why_it_worked": "Videos don't need to go viral - a video solving a real pain converts; each video is a compounding asset that sits on YouTube/Google bringing customers monthly; Google now ranks YouTube videos highly for how-to searches.",
+        "results": "One 370-view video brought 3 customers = ~$345 MRR; another with 12,000 views made $213 over 6 months; 22% of channel views come from Google search; overall ~$12,000-$13,000/month.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Freelance platforms (Upwork / Freelancer.com)",
+        "what_they_did": "Found the original problem and first customers through Photoshop freelance gigs.",
+        "why_it_worked": "Freelance platforms are full of business ideas and customers with jobs to automate, hiding in plain sight.",
+        "results": "First $300 sale; the gig that proved demand and birthed the product.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; built a YouTube channel of problem-solving tutorials that compounds as evergreen assets.",
+    "content_strategy": "Content flywheel: harvest customer pain (communities he silently reads, onboarding-email tutorial requests, support calls/Loom recordings, high-comment YouTube videos) -> create a direct solution video for each pain -> optimize for SEO -> distribute. Videos are minimal-production, problem-first.",
+    "paid_vs_organic": "Entirely organic via YouTube/SEO content; no paid acquisition. Chasing views/impressions is called a waste of time - conversion from real pain matters.",
+    "referral_virality": null,
+    "timeline": "Built over years: hacky script -> sold as one-time/lifetime deal for a couple of years -> hired developer to polish -> grew to $12K MRR.",
+    "what_failed": "Selling as a one-time fee wasn't defensible (and he initially couldn't do license validation/user management, forcing the lifetime-deal model); chasing high-view/viral videos is a waste vs. solving specific pain.",
+    "lessons": "Don't brainstorm content - harvest customer pain from communities, onboarding emails, support calls, and YouTube comments. Make low-view, high-converting tutorials that solve one specific problem. Optimize videos for Google search (keyword in title/description/first 30s) since Google ranks YouTube videos. Talk to customers obsessively - it's a gold mine of content, marketing, and product ideas."
+  },
+  "growth_tactics": "Content flywheel turning customer pain into evergreen, SEO-optimized YouTube tutorials; treating support (custom Loom tutorials, calls) as an education and content channel (1,500+ recorded videos, 100+ five-star reviews); ranking YouTube videos on Google for how-to intent; building a pointy, single-feature micro-SaaS; transitioning from lifetime deal to subscription after hiring a developer.",
+  "challenges": "No technical background initially (learned JS in a day); couldn't implement licensing/user management early, forcing a lifetime-deal model; messy early code/UX; severe health toll - a spine surgery from grinding 14-16 hours/day.",
+  "outcome": "Bulk Mockup makes ~$12,000-$13,000/month consistently; sold via Gumroad; evergreen YouTube library drives steady customer acquisition; product polished by a hired developer.",
+  "key_lessons": "Solve one tiny, specific problem for one specific customer. Harvest customer pain and turn it into compounding content assets. Don't chase views - chase conversion from real pain. Optimize YouTube videos for Google search. Talk to customers relentlessly. Don't ignore your health.",
+  "notable_quotes": [
+    "My strategy is simple. I turn customer pain into contents.",
+    "This sits around 370 views in past 4 months. But I have had three customers out of this 370 views. That's $15 a month multiplied by $345 MR just from one video.",
+    "You do not need to get a viral video to be successful at marketing a product. A simple video that solves a customer pain is what you need."
+  ],
+  "domain": "Design",
+  "published": "2026-02-11",
+  "business_model_detail": "subscription (monthly), originally one-time/lifetime deal"
+}

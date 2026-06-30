@@ -1,0 +1,79 @@
+{
+  "id": "R4BS_UiTBPw",
+  "title": "How I Built a $13K/Month SaaS",
+  "url": "https://www.youtube.com/watch?v=R4BS_UiTBPw",
+  "business_name": "Elephas (LFS)",
+  "founder_names": [
+    "Aayush",
+    "Kumar"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Productivity / AI",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$12,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Aayush is the non-coding marketing co-founder (quit an 11-year corporate job, part-time product/marketing consultant); business partner Kumar is the developer/coder",
+  "tools_used": [
+    "Claude Code",
+    "Swift",
+    "Ahrefs",
+    "Neuron Writer",
+    "Map of Reddit",
+    "Notifs/Nitn (mention tracking)",
+    "ClickUp",
+    "Discord",
+    "Superblock (hosting)",
+    "MailerLite",
+    "Plausible",
+    "Google Search Console",
+    "Gumroad"
+  ],
+  "summary": "Elephas is a native Mac AI assistant that indexes local files (PDFs, Apple Notes) into 'super brains' you can chat with and create content from. Built by a two-person team, it grew from 0 to ~$150K/year (around $12K/month) over three years using a Reddit-then-SEO playbook. Sold via subscriptions and lifetime deals across its own website, Setapp, the Mac App Store and iOS App Store.",
+  "idea_origin": "Business partner Kumar started Elephas and hired Aayush as a consultant; Aayush got good results in the first 5-6 months and was invited to become co-founder and go all in.",
+  "what_it_does": "A Mac AI assistant where you index local files (PDFs, Apple Notes, web pages, YouTube videos) into personal knowledge bases ('super brains') and chat with them, generating answers grounded only in your own documents to avoid hallucination; also has an offline open-source-model mode.",
+  "customer_acquisition": {
+    "cold_start": "In the early days they posted heavily on niche subreddits asking for feedback, showcasing the product, and giving video demos. These posts drove their first customers; feedback from those customers shaped the product. They used Reddit to go from 0 to $3,000 MRR within 6 months.",
+    "primary_channel": "SEO (Google organic) after an initial Reddit phase; Reddit was the 0->1 channel, SEO became the main scaling channel",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Make a list of at least 15 niche subreddits where the ICP hangs out (using the open-source 'Map of Reddit' tool on GitHub to find new subreddits). Target subreddits over 5,000 members, favoring smaller niche ones with more forgiving mods. Pick one feature or pain point, make a short video demo, explain why it was built in simple terms, wrap it in a problem/solution or personal story framing, and add a UTM-tagged link at the bottom offering a free 30-day trial. Post one subreddit per day, never all at once, tweaking the copy each time and analyzing performance. Example: launched the 'super brain' feature via a demo post asking for feedback.",
+        "why_it_worked": "Reddit is a gold mine of high-intent niche audiences and a place for raw, honest qualitative feedback; the audience hates being sold to but appreciates logical, non-promotional 'show don't tell' video demos that explain the reasoning behind a feature.",
+        "results": "0 to $3,000 MRR within 6 months. Posts ranged from 0 upvotes to a standard 30-40-50 upvotes, with some viral at 300-400 upvotes. The super brain feature validated via Reddit became their primary feature used by thousands.",
+        "cost": "free (time investment)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "Initially wrote helpful support/help articles for customers (e.g. 'how to create OpenAI API keys'), which accidentally ranked #1 on Google for 6-8 months. Then did keyword research in Ahrefs (filter: keyword difficulty < 20 and search volume > 500), made a list of keywords across 30-50 topics, and wrote listicle/blog posts (e.g. '18 best ChatGPT Mac apps free and paid' which ranked #1). Started with 2-3 blog posts per week, scaling to 6-7. Used AI as a research assistant to scaffold outlines from what's already working, then added original insights/user data to add 'net new information to the internet.'",
+        "why_it_worked": "Best organic channel for a bootstrapped business with no ad budget; targeting low-competition, high-intent, low-volume keywords let a low-authority site rank. AI answer engines (ChatGPT, Claude/Perplexity) now reference their articles, bringing even higher-intent buyers.",
+        "results": "Made around $70,000 over 12 months in 2023 purely from Google; SEO took them from $3K to current ~$12K/month. Getting ~180K website visits per year.",
+        "cost": "paid (Ahrefs ~$129/mo) plus time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built personal audience leveraged; growth came from Reddit communities and search traffic, not an existing following.",
+    "content_strategy": "Support/help articles and SEO blog posts/listicles (2-3 per week scaling to 6-7) targeting low-competition high-intent keywords; short video demos on Reddit. Active Discord community for feedback and feature requests.",
+    "paid_vs_organic": "Entirely organic; explicitly bootstrapped with no ad dollars, recommending SEO and Reddit as near-free channels.",
+    "referral_virality": null,
+    "timeline": "0 to $3,000 MRR via Reddit within 6 months; ~$70K from SEO over 12 months in 2023; now ~$12K/month after about 3 years.",
+    "what_failed": "Reddit hits diminishing returns over time; mods eventually cracked down and removed promotional posts, killing much of the engagement (though some traffic remains).",
+    "lessons": "Reddit gives qualitative feedback you can't get elsewhere, not just traffic/revenue; develop a thick skin for hate and bans (use backup/burner accounts). For SEO, know your positioning, target low-difficulty high-intent keywords, and add net-new information. Overall: 'Put more buy buttons on the internet' - charge early instead of building in silence behind a free waitlist."
+  },
+  "growth_tactics": "Sequenced Reddit (early feedback and first revenue) then SEO (sustainable scalable high-intent traffic). Gradually raised prices. Four revenue channels: own website, Setapp bundle, Mac App Store, iOS App Store. Thriving Discord community feeding feature requests.",
+  "challenges": "Reddit moderation crackdowns and bans; diminishing returns on Reddit; building domain authority as a new site; both founders had 30+ failed projects before this.",
+  "outcome": "Around $150K/year (~$12K/month), grown over 3 years as a 2-person team; ~180K annual website visits.",
+  "key_lessons": "Fail fast across many short-sprint ideas, put real buy buttons up early to learn from real buyers, and double down on what gets traction. Sequence channels: Reddit for early feedback/traction, SEO for sustainable scale.",
+  "notable_quotes": [
+    "Reddit is essentially a gold mine of high intent niche audiences.",
+    "Put more buy buttons on the internet.",
+    "As long as you can add net new information to the internet, you will win with SEO."
+  ],
+  "domain": "Productivity",
+  "published": "2026-01-21",
+  "business_model_detail": "subscription (monthly, annual) plus lifetime deals"
+}

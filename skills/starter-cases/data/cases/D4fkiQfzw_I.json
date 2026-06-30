@@ -1,0 +1,68 @@
+{
+  "id": "D4fkiQfzw_I",
+  "title": "How I Work: $77K/Month Solopreneur",
+  "url": "https://www.youtube.com/watch?v=D4fkiQfzw_I",
+  "business_name": null,
+  "founder_names": [
+    "Marc"
+  ],
+  "product_type": "Other",
+  "niche": "Indie Apps / Productivity",
+  "business_model": "Marketplace",
+  "revenue": {
+    "amount": "$77,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "technical developer; builds with AI (single code editor + AI chat)",
+  "tools_used": [
+    "Code editor",
+    "AI chat assistant",
+    "Electron"
+  ],
+  "summary": "Marc is a solo entrepreneur making $77,000/month who has shipped about 35 startups, ~30 of which failed (5% hit rate). His philosophy is to keep shipping new products rapidly rather than over-investing in any single one; his biggest hit is a revenue-verification leaderboard that became a marketplace doing $35K+/month.",
+  "idea_origin": "Ideas come from his own needs and curiosity — e.g. a macOS posture-analysis app because he sits at his computer all day, and 'Trust the Manual' (a verified-revenue leaderboard) sparked by a Peter Levels tweet about people faking revenue.",
+  "what_it_does": "Ships many small apps: a macOS Electron app that uses a webcam to analyze your posture, and a verified-revenue leaderboard ('Trust the Manual') that turned into a marketplace.",
+  "customer_acquisition": {
+    "cold_start": "On launch day of the macOS posture app, he ran final checks (licensing, checkout emails) then went live with a tweet and also shared on LinkedIn, Threads, and Reddit, getting the first customers and about $1,000 in revenue on day one.",
+    "primary_channel": "Launching via personal social posts (Twitter/X + LinkedIn, Threads, Reddit)",
+    "channels": [
+      {
+        "channel": "Twitter / X launch posts",
+        "what_they_did": "Launched products with a tweet; users posted about the app on Twitter, creating word of mouth. Builds a small audience over time by shipping and sharing each new launch.",
+        "why_it_worked": "Each launch grows a small audience of people who discover his work; shipping constantly compounds reach.",
+        "results": "~$1,000 in revenue on day one of the posture app launch.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Multi-platform launch (LinkedIn, Threads, Reddit)",
+        "what_they_did": "Cross-posted the launch on LinkedIn, Threads, and Reddit simultaneously with the tweet to reach first customers.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "free",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Builds a small audience over time by shipping and sharing each new product launch; each launch grows the audience that discovers his work.",
+    "content_strategy": "Shares each new launch on social; otherwise focuses time on building, not content.",
+    "paid_vs_organic": null,
+    "referral_virality": null,
+    "timeline": "First day ~$1,000 revenue on the posture app launch.",
+    "what_failed": "~30 of 35 startups made almost no money or had no users (a ~5% hit rate).",
+    "lessons": "Keep rolling the dice — ship new ideas constantly rather than getting emotionally attached to one slow product. The single KPI that matters is the number of things you ship. The only way to validate an idea is to ship it with a buy button."
+  },
+  "growth_tactics": "Volume of shipping: shipped 6 new apps in 2026 and 300+ features on his marketplace in 3 months. Plays the game of launching constantly so one eventually takes off.",
+  "challenges": "~95% of his products fail; resisting AI/productivity-tool distraction and FOMO; staying focused on shipping.",
+  "outcome": "$77,000/month total as a solo founder; one marketplace alone makes $35K+/month.",
+  "key_lessons": "Ship constantly; the number of things you ship is the only KPI that matters. Don't get emotionally attached to one product. Kill the fear of launching by doing it once. Protect a daily 4-6 hour deep-work block offline. Sleep and routine are underrated.",
+  "notable_quotes": [
+    "I work all days all year long. I love my day so much that I want to repeat it every single day.",
+    "The only way to validate an idea is to ship it with a buy button.",
+    "It's much easier to keep rolling the dice and ship a new idea because that idea might take off like 100x faster than the previous one."
+  ],
+  "domain": "Productivity",
+  "published": "2026-04-26",
+  "business_model_detail": "one-time and marketplace"
+}

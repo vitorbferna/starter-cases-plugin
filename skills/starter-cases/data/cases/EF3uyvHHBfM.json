@@ -1,0 +1,87 @@
+{
+  "id": "EF3uyvHHBfM",
+  "title": "I make $40K/month with this one website",
+  "url": "https://www.youtube.com/watch?v=EF3uyvHHBfM",
+  "business_name": "Bank Statement Converter",
+  "founder_names": [
+    "Angus Chang"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Finance / Productivity (document conversion tool)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$40,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Technical; experienced software developer (indie games, fintech, crypto exchange); built the app himself",
+  "tools_used": [
+    "Kotlin",
+    "Next.js",
+    "Brevo",
+    "AWS EC2",
+    "Netlify",
+    "Stripe"
+  ],
+  "summary": "Angus Chang, a solo developer in Hong Kong, built Bank Statement Converter, a tool that extracts transaction data from PDF bank statements into Excel. Launched in 2021, it now makes $40,000/month (nearly all profit) with 75,000 total users, ~1,000 paying customers, and ~40,000 monthly visitors, run entirely by himself.",
+  "idea_origin": "After quitting his job, Angus wanted to know how long his savings would last, so he tried to get years of bank data into a spreadsheet - but his bank only gave PDF statements. He wrote code to extract the transaction data, found it surprisingly hard, and figured it must be a real problem worth solving.",
+  "what_it_does": "A browser-based tool that converts PDF bank statements into structured transaction data (Excel spreadsheets), doing one simple job for a wide range of banks.",
+  "customer_acquisition": {
+    "cold_start": "Built an MVP with a friend in about a week, got a domain, launched, and bought Google search ads to drive clicks. People immediately started uploading bank statements, validating the problem.",
+    "primary_channel": "Organic search / SEO (after abandoning paid ads)",
+    "channels": [
+      {
+        "channel": "Paid ads (Google search)",
+        "what_they_did": "Bought Google search ads at launch to get initial users; spent ~6 months trying to optimize them for profitability.",
+        "why_it_worked": "Good for getting the very first users and validating demand, but never became profitable",
+        "results": "Spend ~$1,000 on ads brought in ~$300 in sales; never ran profitably",
+        "cost": "paid",
+        "verdict": "failed"
+      },
+      {
+        "channel": "Organic search / SEO",
+        "what_they_did": "After cutting ads, noticed organic users were still arriving (2-3 new signups a day); from then focused on improving the product and fixing what customers complained about, which compounded organic growth.",
+        "why_it_worked": "A genuinely useful product solving a real problem attracts organic search traffic; product improvements drove word of mouth and retention",
+        "results": "2-3 new signups a day organically; grew to 75,000 users, ~1,000 paying customers, ~40,000 visitors/month, $40K MRR",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold email",
+        "what_they_did": "Sent cold emails for 3 months.",
+        "why_it_worked": "Did not work; people dislike cold emails",
+        "results": "1 sale in 3 months and a lot of angry messages",
+        "cost": "time investment",
+        "verdict": "failed"
+      },
+      {
+        "channel": "Blogging / building in public (Twitter/blog)",
+        "what_they_did": "Tried blogging and building in public, which got attention.",
+        "why_it_worked": "Got attention but his users don't use Twitter or read his blog, so few converted",
+        "results": "Quite a lot of attention but few users",
+        "cost": "time investment",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Tried blogging/building in public but found his customers weren't on those channels; focused instead on product and SEO",
+    "paid_vs_organic": "Started with paid Google ads (never profitable, spent ~$1,000 to make ~$300) then cut them; organic search became the durable channel - explicitly recommends ignoring social media and focusing on product/SEO",
+    "referral_virality": null,
+    "timeline": "Launched 2021; first ~2-3 years of hard work for little money; revenue: $6K MRR (2022), $14K (2023), $27K (2024), $40K (today)",
+    "what_failed": "Google search ads (unprofitable, ~$1,000 spend for ~$300 sales); cold email (1 sale in 3 months, lots of angry replies); blogging/building in public (attention but few users since customers aren't on those channels)",
+    "lessons": "Don't build a following on social media before building a business - it's a waste of time; don't make Facebook/Instagram/Twitter pages for your business. Focus on the product and real users; if your product solves their problem, getting more users is easy. Save enough money to survive multiple years of no income."
+  },
+  "growth_tactics": "Lean startup: build MVP fast, launch, get it in front of the target audience, then build features based on real user feedback and analytics (drop-off pages, unused features); relentless customer support (replying even at 3am early on); focus on business-aligned features over nice code.",
+  "challenges": "First two years of hard work for almost no money; isolating/depressing transition from a ~$10K/month job to ~$200/month solo; people dismissed the business as crappy until it succeeded; ads never ran profitably.",
+  "outcome": "$40,000/month (nearly all profit - ~$39K of $40K), 75,000 users, ~1,000 paying customers, ~40,000 visitors/month, run solo and fully bootstrapped.",
+  "key_lessons": "SaaS is an excellent business model but save enough runway for multiple years of no income. Ignore social media and focus on the product and real users. Early years of unpaid hard work pay off in years four and beyond. Make MVPs quickly and validate with real users, not friends/family.",
+  "notable_quotes": [
+    "I bootstrapped this entire business by myself.",
+    "I would spend maybe $1,000 on ads and bring in about $300 in sales.",
+    "Ignore social media. A lot of people think they need to build a following on social media before building a business. I think it's a waste of time."
+  ],
+  "domain": "Finance",
+  "published": "2025-07-20",
+  "business_model_detail": "subscription (SaaS)"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "nzVcbrLl9VU",
+  "title": "The Multipreneur: He’s Building A $10M Portfolio of Income Streams",
+  "url": "https://www.youtube.com/watch?v=nzVcbrLl9VU",
+  "business_name": "Storyarb",
+  "founder_names": [
+    "Alex Lieberman"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Ghostwriting / B2B Content",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$84,000",
+    "period": "month",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical; co-founder of Morning Brew (200-person, $75M+/year media company); former Wall Street trader",
+  "tools_used": [
+    "Twitter / X",
+    "LinkedIn",
+    "Slack"
+  ],
+  "summary": "Alex Lieberman, co-founder of Morning Brew, is building a personal holding company and his first business under it, Storyarb, is a ghostwriting agency for B2B executives that's already at roughly $1M/year in annualized revenue (12 clients at $7,000/month). He validated demand with a single tweet that got 25 DMs before building anything, then hired ghostwriters and a CEO to run it. His goal is a portfolio of bootstrapped businesses he co-founds and chairs but doesn't run day-to-day.",
+  "idea_origin": "While on Twitter, Alex noticed dozens of short-form video agencies popping up but felt text-based platforms (Twitter/X and LinkedIn) hadn't gotten enough love. He put out a tweet to test demand for an executive ghostwriting service.",
+  "what_it_does": "Storyarb is a ghostwriting agency that helps the top 1% of founders/executives build their personal brands on Twitter and LinkedIn. They interview each client once a month to extract their thoughts, then a ghostwriter and content strategist create 12 pieces of content per week per client.",
+  "customer_acquisition": {
+    "cold_start": "He posted a single tweet saying roughly: if you're an executive who believes in building an audience but lacks the time or skill and would spend $5-10K/year for help, DM me. He got 25 DMs, validating demand before the product existed. He then manually connected those first clients with two ghostwriters and set up a Slack channel.",
+    "primary_channel": "Personal Twitter/X audience + a single validating tweet (demand-first)",
+    "channels": [
+      {
+        "channel": "Existing social following (Twitter/X tweet)",
+        "what_they_did": "Put out one tweet describing the offer and asking interested executives to DM him. Collected 25 DMs as proof of demand, then connected those leads to ghostwriters before formally building the company.",
+        "why_it_worked": "He had a large existing audience from Morning Brew and his personal brand; 'build the plane as you're flying it.' Demand validated before supply was built.",
+        "results": "25 DMs from one tweet",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Advertising / promotion (after legitimacy)",
+        "what_they_did": "Two or three months in, once there was enough legitimacy, he began to advertise the business — notably to hire a great CEO to run it.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": null,
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Yes — strongly. Alex has a large pre-built audience from co-founding Morning Brew and his personal presence on Twitter/X, which let a single tweet generate 25 qualified leads. He cites Greg Eisenberg as another example: build your business around the strength people already know you for.",
+    "content_strategy": "His personal validation method: start with a tweet; if there's interest turn it into a tweet thread; then a newsletter; then a video. Same step-by-step escalation applies to launching a business.",
+    "paid_vs_organic": "Organic, audience-driven (tweet-based validation). No paid acquisition mentioned.",
+    "referral_virality": "He measures product-market fit partly by whether at least 50% of current clients would recommend Storyarb to people in their network (reputation on the line), implying referral is a key intended growth loop.",
+    "timeline": "12 clients at ~$1M annualized within roughly the first year of his holding company; aims to reach product-market fit (and ~110 clients = $10M) over time.",
+    "what_failed": null,
+    "lessons": "Validate demand before building — start with a tweet, get a sense of demand, then build the product. The easiest part of this business is getting customers; the hardest is keeping them (retention). Be 'a magnet for problems' — immerse yourself in industries, hoard people's problems, then build novel solutions. Test ideas low-cost on the internet (tweet, thread, newsletter, video; product hunt, Kickstarter, Shopify) — step pebble to pebble rather than taking a leap of faith."
+  },
+  "growth_tactics": "Validate with a tweet, then scale supply (ghostwriters) and install a CEO with equity (10-50%) and salary ($100-200K) so the founder spends only 5-10 hours/week. Focus relentlessly on retention (target 10-month average customer life vs. industry's 3-5 months) before scaling acquisition. Get one business to product-market fit before launching the next.",
+  "challenges": "After selling Morning Brew to Axel Springer (Oct 2020) and stepping down as CEO ~6 months later, he spent 12 months lost, trying every cliche thing to find his purpose. Risks of the personal holding company model: dilution/lack of focus, and the founder needing to be a valuable 'product' to his CEOs and companies.",
+  "outcome": "Storyarb has 12 clients paying $7,000/month ($84,000 top-line monthly, ~$1M annualized), two full-time employees (a CEO and a content strategist) plus three freelance ghostwriters, at 30-35% profit margins. Target is a $10M/year business doing $3-3.5M/year cash flow.",
+  "key_lessons": "Personal holding companies are rising because the cost of failure in entrepreneurship has never been lower and tools (Shopify, beehiiv, Product Hunt, Kickstarter) make testing/running businesses cheap. Build around your one or two genuine strengths. Hire CEOs for 'unteachables': obsessive brain, critical thinking, aligned values, and work ethic — and incentivize them with equity and quarterly profit distributions.",
+  "notable_quotes": [
+    "I put out a tweet that basically says if you're an executive who believes in the power of building audience but you don't have enough time or you don't have the skill to do it yourself and you're willing to spend $5 to $10,000 a year to have someone else help you build it DM me so I got 25 DMs",
+    "the best way to think of business ideas is to never just sit on a couch thinking of business ideas... be a magnet for problems",
+    "I think the easiest part of this business is getting customers I think the hardest part of this business is keeping customers"
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2023-11-02",
+  "business_model_detail": "subscription / retainer ($7,000/month per client)"
+}

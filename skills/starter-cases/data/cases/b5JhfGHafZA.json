@@ -1,0 +1,82 @@
+{
+  "id": "b5JhfGHafZA",
+  "title": "They Make $1.4M/Year With AI",
+  "url": "https://www.youtube.com/watch?v=b5JhfGHafZA",
+  "business_name": "Cast Magic",
+  "founder_names": [
+    "Blaine",
+    "Ramone",
+    "Justin"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI Content Repurposing / Creator Tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$120,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "technical; founder built it himself in Elixir",
+  "tools_used": [
+    "Elixir",
+    "Phoenix",
+    "LiveView",
+    "Webflow",
+    "Notion",
+    "LLMs",
+    "transcription APIs"
+  ],
+  "summary": "Cast Magic is an AI app that repurposes content from videos, audio files, and conversations into new formats like podcast show notes. Three co-founders (ex-VC-backed startup operators) built it in two weeks and scaled it from zero to over $120,000 MRR in about 10 months. Their launch on AppSumo and a creator/affiliate program were the primary growth engines.",
+  "idea_origin": "Co-founder Blaine hosts the DTC Pod with Ramone and kept hitting the problem of writing podcast show notes; a VA couldn't understand the context. When AI tools emerged, they realized AI could solve it.",
+  "what_it_does": "Leverages AI to create content (show notes, repurposed content) with the context of your videos, audio files, conversations, or any media.",
+  "customer_acquisition": {
+    "cold_start": "They launched via a distribution partner, AppSumo, who approached them with an opportunity to launch 2 weeks out. They offered a lifetime deal on AppSumo to build a brand, get a foundation, and collect feedback. This launch generated around $350,000 in revenue and gave them around 10,000 users.",
+    "primary_channel": "AppSumo launch (distribution partner) followed by a creator/affiliate program",
+    "channels": [
+      {
+        "channel": "Distribution partner (AppSumo)",
+        "what_they_did": "Partnered with AppSumo and launched 2 weeks after the opportunity arose, offering a lifetime deal (customers get access forever) instead of the usual recurring subscription, in order to build brand, foundation, and get feedback.",
+        "why_it_worked": "AppSumo provided a built-in audience and acted as a springboard to establish a solid brand; the lifetime deal drove a huge volume of early users and feedback.",
+        "results": "Around $350,000 in revenue generated; around 10,000 users; described as one of the most successful launches ever on AppSumo",
+        "cost": "free (revenue share / lifetime deal discount)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Creators / Affiliates",
+        "what_they_did": "Incentivized people to create content on socials — paying some, signing some as affiliates. Tactic: scrape Instagram and other platforms, find companies in adjacent industries, look up relevant hashtags, build volume of outreach, then negotiate rates and pay out based on CPMs, deciding who's worth sponsoring once there's enough volume to test viability. Created a Notion document of content concepts so they don't have to get on calls to ideate with each creator (systematizing it to scale).",
+        "why_it_worked": "Building volume of creator responses gave leverage to negotiate rates; systemizing content concepts removed the bottleneck of 1:1 ideation calls.",
+        "results": null,
+        "cost": "paid (CPM payouts) plus time",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Personal brand / Content",
+        "what_they_did": "Founders advocate putting out content and building a personal brand so customers come inbound; they host the DTC Pod themselves.",
+        "why_it_worked": "Creating content attracts people inbound and gets you close to the customer.",
+        "results": null,
+        "cost": "time",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Founders had podcast/operator backgrounds (DTC Pod) and prior startup experience, but relied mainly on AppSumo's audience for the initial user surge.",
+    "content_strategy": "Advocate building a personal brand and putting out content so customers come inbound; ran a systematized creator content program via a Notion concepts doc.",
+    "paid_vs_organic": "Keep marketing spend under 20% of revenue (a hard rule) to stay profitable; mix of paid creator/affiliate sponsorships and organic brand-building.",
+    "referral_virality": null,
+    "timeline": "Built in 2 weeks; scaled to $120K MRR in about 9-10 months; AppSumo launch gave ~10,000 users in a matter of days.",
+    "what_failed": null,
+    "lessons": "Distribution is super critical for an early-stage startup: start with yourself at the core, build for yourself, get as close to the customer as possible, then either create inbound content or find a distribution partner that can help you scale. Research how similar companies that serve your customer base got distribution and copy the system (they studied businesses that grew through affiliates). Build systems so growth scales beyond 1:1 effort."
+  },
+  "growth_tactics": "Studied how comparable companies got distribution and replicated the system; built repeatable systems (Notion concept docs) so a one-person marketing team could scale a creator/affiliate program; kept marketing spend under 20% of revenue.",
+  "challenges": "Operating with a one-person marketing team; defending against ChatGPT releasing new models that could replace single-point AI tools; building an imperfect product fast.",
+  "outcome": "Over $120,000 MRR, growing over 20% month over month, single-digit churn, bootstrapped (no funding), profitable with marketing kept under 20% of revenue.",
+  "key_lessons": "You don't need funding to build a million-dollar business in under a year — you need a simple idea, to solve your own problem, to build a brand by partnering with the right creators, and to keep investing in product quality. Study other businesses to find distribution strategies. Don't seek validation from VCs; build something customers (and you) want.",
+  "notable_quotes": [
+    "appsumo was a sort of like a great springboard for us in order to establish a solid brand",
+    "one of the best ways to do this is like scrape Instagram scrape the platforms find companies that might be adjacent Industries look up those hashtags and then build volume",
+    "marketing always has to be less than 20% and that is because we want to make money we want to be profitable"
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2024-06-22",
+  "business_model_detail": "subscription (monthly with usage cap)"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "En34iY-rQc0",
+  "title": "I Make $250K/Month From 20 Apps",
+  "url": "https://www.youtube.com/watch?v=En34iY-rQc0",
+  "business_name": "Unicorn Platform / SEObot / Listing Bot (26-app portfolio)",
+  "founder_names": [
+    "John Rush"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Developer / Founder tools (website builder, SEO, AI agents)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$3M",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "Technical founder; ex-VC-backed startup founder for 10 years; built his own AI code generator",
+  "tools_used": [
+    "JavaScript",
+    "Tailwind",
+    "Grok",
+    "Discord",
+    "Apple Notes",
+    "Claude",
+    "Gemini",
+    "OpenAI APIs"
+  ],
+  "summary": "John Rush runs 26 startups simultaneously as a bootstrapper after a decade in the VC world, with ~1M combined users and ~$3M ARR (seven products drive most revenue). His flagship Unicorn Platform is a website/landing-page builder with 600K users, and his portfolio cross-promotes and integrates with each other.",
+  "idea_origin": "After 10 years building VC-backed startups, John felt the VC obsession with exits clashed with his nature (he loved products and users). In 2022 he entered the bootstrap scene by buying Unicorn Platform for ~$1M, with the seller mentoring him on indie/bootstrap building for a year.",
+  "what_it_does": "A portfolio of 26 apps for busy founders: Unicorn Platform (website/landing-page/directory builder, 600K users), SEObot ($100K MRR AI SEO agent), Listing Bot (auto-lists your product to relevant directories), plus others. Seven products drive most revenue; the rest funnel audience to the paid products.",
+  "customer_acquisition": {
+    "cold_start": "For each product he validates with pre-sales before building: posts about his own pain online, and if others resonate he launches a waitlist aiming for 100 signups, emails them a 90% pre-sale discount, and only builds an MVP after 5 sales (initially delivering the solution manually).",
+    "primary_channel": "SEO (early stage) plus cross-promotion across his app ecosystem",
+    "channels": [
+      {
+        "channel": "SEO",
+        "what_they_did": "Default early-stage channel before a product is great: do the 'boring' SEO work to bring first users, then use those users to improve the product.",
+        "why_it_worked": "Reliable way to bring first users while the product is still average",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Social media (build in public)",
+        "what_they_did": "Repurposes the same content daily across X, LinkedIn, Substack, Facebook - shares at least 30 tweets a month; does a big launch on Twitter for each product.",
+        "why_it_worked": "Building in public creates a direct channel to the audience that both markets and improves the product (failure rate flipped from 90% to 10%)",
+        "results": "Building in public flipped his failure rate from 90% failing to 90% succeeding",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Directory listings",
+        "what_they_did": "Lists products on directories; packages AI products in a clickbaity, clickable way so they draw traffic.",
+        "why_it_worked": "Hot/clickbaity AI products get clicked when seen on directories",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cross-promotion / cross-selling",
+        "what_they_did": "Links and natively integrates tools with each other (e.g., SEObot has a 'boost my domain rating' button that sends users to Listing Bot); users flow from product to product across the ecosystem.",
+        "why_it_worked": "Users already trust him and know he delivers, so every product feeds the next; this is unique to running a portfolio",
+        "results": "Every user who tries one product ends up trying at least one more; many try all his products",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Pre-sale waitlist validation",
+        "what_they_did": "Launches a waitlist to get 100 signups, emails them a 90% pre-sale discount before building, and only builds if he gets 5 sales.",
+        "why_it_worked": "Confirms paying demand before any code is written; cheaper to iterate manually",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Building in public on multiple platforms gives him a direct audience channel that both validates ideas pre-launch and powers cross-promotion across 26 apps",
+    "content_strategy": "Repurposes the same content across X, LinkedIn, Substack, Facebook daily; at least 30 tweets/month; big Twitter launches per product",
+    "paid_vs_organic": "Primarily organic (SEO, social/build-in-public, directories, cross-promo); pay-for-growth is framed as the VC way he moved away from in favor of product-led growth",
+    "referral_virality": "Cross-promotion and native integrations create an ecosystem flywheel where each app drives users to others",
+    "timeline": "Bought Unicorn Platform in 2022; built 26 apps over ~3 years; SEObot grew to $100K MRR in under 12 months",
+    "what_failed": "Before building in public his failure rate was 90%; emphasizes that pre-validation flipped this",
+    "lessons": "Get paying customers before building anything (waitlist, 90% pre-sale discount, 5 sales, manual delivery, then iterate). Start with SEO before the product is great. Build in public for a direct audience channel. Cross-promote and integrate products into an ecosystem. Build for founder-idea fit / your own problems."
+  },
+  "growth_tactics": "Cross-selling/cross-promotion ecosystem where free tools funnel to paid tools and apps integrate natively; AI to build products (his own AI code generator), design, research, marketing, and operations (Nova AI project manager); co-maker 50/50 partnerships where he handles ops/legal/marketing and the co-maker handles code/support.",
+  "challenges": "VC world conflicted with his nature (obsession with exits vs products/users); finding good co-makers is as hard as finding co-founders; high AI API costs (SEObot pays ~$30K/month on $100K revenue, ~70% margins); sleeps only 6 hours and feels he needs more.",
+  "outcome": "26 startups, ~1M combined users, ~$3M ARR; SEObot at $100K MRR; lives in a forest running everything with co-makers and AI.",
+  "key_lessons": "Founder-idea fit is the most important thing - build something you understand, ideally for your own work. Get pre-sales before building. Build in public both for marketing and to build better products. In bootstrapping, optimize for profit and product-led growth, keep headcount low.",
+  "notable_quotes": [
+    "I launch a waitlist and I see whether I am able to generate 100 signups. I email them all and I offer them 90% discount on a pre-sale before I build anything. And then if I get five sales, I build the first MVP.",
+    "Before building in public, my failure rate was really high. 90% of the things I've done failed. And when I start building in public, it flipped.",
+    "Every user that tries one of my product ends up trying at least one more product."
+  ],
+  "domain": "Developer Tools",
+  "published": "2025-05-31",
+  "business_model_detail": "subscription (SaaS)"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "DZTApvWzMuY",
+  "title": "He Makes $125,000/year As A Niche YouTuber",
+  "url": "https://www.youtube.com/watch?v=DZTApvWzMuY",
+  "business_name": null,
+  "founder_names": [
+    "Sherman"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Tech / Gadgets / Fitness YouTube",
+  "business_model": "Advertising / Sponsorship",
+  "revenue": {
+    "amount": "$125,000",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "former software engineer (and product manager); not relevant to current content work",
+  "tools_used": [
+    "YouTube",
+    "Upwork",
+    "Meetup"
+  ],
+  "summary": "Sherman quit a six-figure software engineering job to become a niche YouTuber making tech, gadget and fitness videos, now earning ~$125,000/year living in NYC. His income is ~80% affiliate marketing and ~20% YouTube AdSense, built over years of consistent, search-based and timely video content. His most viral video (replacing his iPhone with an Apple Watch Ultra) hit ~1.56M views.",
+  "idea_origin": "An internal desire to chase something beyond the conventional path; inspired by a Gary Vee video about taking risks while young. Started daily vlogs, then shifted to search-based/product-review content.",
+  "what_it_does": "Creates YouTube videos about tech, gadgets and fitness - including product reviews and search-based 'can I survive with just X' style videos - monetized via AdSense and affiliate links.",
+  "customer_acquisition": {
+    "cold_start": "Started by posting daily vlogs and doing 30-day/90-day challenges with only ~100-200 subscribers, posting out of enjoyment without analyzing what drove subscribers. First money came from YouTube AdSense (~$10/month early, then ~$300 over a year), and from putting a referral link in a fitness-tracker review video.",
+    "primary_channel": "YouTube organic (search-based content)",
+    "channels": [
+      {
+        "channel": "YouTube organic / SEO content",
+        "what_they_did": "Makes search-based videos by researching what topics/framings get views (e.g., reframing 'testosterone supplement Tongkat Ali' as 'testosterone supplements' or 'gaining muscle'); times videos to product launches; posts 1-2x/week consistently.",
+        "why_it_worked": "Timing (releasing the Apple Watch Ultra video right at launch hype), proven topic/format from past data, and search demand; the snowball effect makes each subscriber milestone easier.",
+        "results": "Most viral video (iPhone replaced with Apple Watch Ultra) ~1.56M views; channel income ~$125K/year; was making $2-3K/month from YouTube before quitting.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Affiliate marketing",
+        "what_they_did": "Adds affiliate/referral links to product-review videos; started when a fitness-tracker company invited him to an invite-only affiliate program ($50 per referral vs a free month).",
+        "why_it_worked": "Product-review viewers have buying intent; he provides value so some buy through his link.",
+        "results": "Affiliate is ~80% of income; two major companies cover ~50% of his AdSense.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; built a YouTube subscriber base from scratch over 2-3 years; prioritizes an engaged, returning audience over one-off viral views.",
+    "content_strategy": "Consistent 1-2 videos/week (best cadences cited: twice a week, once a week, or twice a month); search-driven topic research and reframing; timely releases tied to product launches; product reviews for affiliate revenue.",
+    "paid_vs_organic": "Fully organic content; no paid acquisition.",
+    "referral_virality": null,
+    "timeline": "First few dollars (AdSense) within the first year; ~$300 over a year early on; took ~2-3 years to reach 1,000 subscribers; built to full-time ~$125K/year.",
+    "what_failed": "Early daily vlogging without analyzing what brought subscribers; YouTube's 1,000-subscriber/4,000-hour monetization cap cut off his early AdSense money for a time.",
+    "lessons": "Just start creating - dedicate one day a week to building momentum and habits before quitting. Consistency and hard work matter most. Surround yourself with other creators (five chimps theory). Prioritize an engaged, returning audience over chasing viral view counts. Use timing, proven formats, and topic framing."
+  },
+  "growth_tactics": "Search-based topic research and reframing for discoverability; timing releases to product launches; consistent cadence; affiliate monetization via product reviews; networking with creators (creator events via Meetup) for opportunities and editors; outsourcing editing internationally via Upwork (~$7-10/hour).",
+  "challenges": "Quit a stable six-figure job twice (engineering, then PM); made only ~$300 in first year on YouTube; high NYC cost of living managed by moving back with parents then living with roommates; loneliness of creator path.",
+  "outcome": "Full-time niche YouTuber making ~$125,000/year (~80% affiliate, ~20% AdSense), living in NYC with a small team (editors found via network/Upwork); one viral video at ~1.56M views.",
+  "key_lessons": "Start creating now and build momentum/habits before quitting. Consistency beats everything. Optimize for an engaged community over viral views. Use timing and proven formats. Surround yourself with other creators.",
+  "notable_quotes": [
+    "300 is all Sherman shares made in his first year on YouTube",
+    "I'd rather have consistently a hundred thousand views than one video that gets like 10 million views",
+    "100 subscribers is the hardest a thousand is the next hardest ten thousand is a little bit harder 100,000 is a little easier and then a million is even easier"
+  ],
+  "domain": "Health & Fitness",
+  "published": "2023-04-03",
+  "business_model_detail": "ads (YouTube AdSense) + affiliate marketing"
+}

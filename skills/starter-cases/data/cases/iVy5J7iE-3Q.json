@@ -1,0 +1,77 @@
+{
+  "id": "iVy5J7iE-3Q",
+  "title": "I Spent 24 Hours With A SaaS Millionaire",
+  "url": "https://www.youtube.com/watch?v=iVy5J7iE-3Q",
+  "business_name": "Task Magic",
+  "founder_names": [
+    "Jeremy"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "No-code / Automation",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$3M",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "started non-technical, hacked away at no-code products; had one employee/CTO who programmed",
+  "tools_used": [
+    "Zapier",
+    "AppSumo",
+    "Product Hunt",
+    "acquire.com"
+  ],
+  "summary": "Jeremy built Task Magic, a browser-based automation tool for Zapier users, scaling it to 60,000 users and ~8,000 paying customers (~$3M ARR, peaking north of $400K/month) with just himself and one CTO, making the Inc. 5000 list. He sold it on acquire.com for mid-to-upper seven figures and credits his 'tentpole strategy' of building small interconnected products that funnel to a core product.",
+  "idea_origin": "As a solo founder dabbling in no-code tools, he noticed Zapier users struggled to automate things limited by APIs, so he built a tool to automate messy browser/human behavior. The original V1 was a no-code app builder (2019); they listened to customers wanting automation and pivoted to Task Magic (2021).",
+  "what_it_does": "Task Magic is browser-based automation software that lets users click a button to automate messy human/browser behavior in a web browser (beyond API-limited Zapier automations).",
+  "customer_acquisition": {
+    "cold_start": "Monetized the original no-code app builder (V1) early in 2019, which funded hiring his first employee; rebuilt and relaunched in 2020, then pivoted to the automation product in 2021 based on customer sentiment.",
+    "primary_channel": "Tentpole strategy — SEO-driven sub-products funneling to the core product",
+    "channels": [
+      {
+        "channel": "Tentpole strategy (product ecosystem / SEO)",
+        "what_they_did": "Instead of marketing one product, built small, cheap, very specific sub-products (Mail Lead for cold email outbound, Lead Quest.ai for finding leads) that each rank on their own via SEO. Each has a natural upgrade path back to Task Magic via an 'automation' button. Step 1: build for the customer's next problem; Step 2: build something very simple and specific; Step 3: ensure a natural upgrade path to the tentpole; Step 4: stack an ecosystem where products serve each other.",
+        "why_it_worked": "SEO rewards specificity — very specific products (e.g. 'cold outreach email for automation') rank higher and faster than a general product; each sub-product gets its own SEO lift and cross-sells into the core product, which makes more money from those funneled users.",
+        "results": "Mail Lead alone brought in almost seven figures of revenue; ecosystem helped reach ~$3M ARR",
+        "cost": "time investment (build) / low-cost products",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Won a Product Hunt Golden Kitty Award (displayed in his house).",
+        "why_it_worked": null,
+        "results": "Golden Kitty Award",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "AppSumo",
+        "what_they_did": "Was featured/awarded by AppSumo (lifetime-deal marketplace), aligning with their lifetime-deal pricing model.",
+        "why_it_worked": "Lifetime deals helped bankroll the business early before usage-based pricing.",
+        "results": null,
+        "cost": null,
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Treats products almost like content — spin up small specific products overnight that rank on SEO and serve the same ecosystem.",
+    "paid_vs_organic": "Heavily organic via SEO-optimized sub-products.",
+    "referral_virality": "Built-in cross-sell loop where each sub-product funnels users to the core product via an 'automation' button and upgrade paths.",
+    "timeline": "V1 monetized early 2019; relaunch 2020 to seven figures; pivot 2021; ~$3M in ~3 years; sale took ~6-7 months.",
+    "what_failed": null,
+    "lessons": "Build small, specific, SEO-rankable products that serve one ecosystem and funnel to a core 'tentpole' product; with no-code tools you can now sell functionality, not just information; SEO rewards specificity."
+  },
+  "growth_tactics": "The tentpole strategy: stack an ecosystem of cheap specific products that rank on their own and cross-sell to the core; lifetime deal + usage-based pricing to bankroll early; treat products like content you can create overnight.",
+  "challenges": "The sale process was brutally hard — bought out investors which depleted personal and business accounts, put $50K on an Amex and went $200K into personal debt to pay bills; a dark, stressful 6-7 month sale with his 'back against the wall' and a $9,000 mortgage.",
+  "outcome": "Sold Task Magic on acquire.com for mid-to-upper seven figures, walking away with millions in the bank; made the Inc. 500 list with a single employee.",
+  "key_lessons": "Use the tentpole strategy; AI/no-code lets you treat products like content; don't be toxically positive — share the lows and problems, not just the wins.",
+  "notable_quotes": [
+    "Most people will build one product and then market it. We marketed our product by building other side products that would funnel paid users to that one temple product",
+    "with today's no-code tools, now you can sell functionality, not information",
+    "everyone is just toxically positive online... focus on the problems, you know? Have your bad day, have your bad video, share it"
+  ],
+  "domain": "Developer Tools",
+  "published": "2026-04-19",
+  "business_model_detail": "lifetime deal + usage-based pricing (plus some subscription); multiple sub-products funneling to a core product"
+}

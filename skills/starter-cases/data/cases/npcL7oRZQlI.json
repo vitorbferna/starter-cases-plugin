@@ -1,0 +1,108 @@
+{
+  "id": "npcL7oRZQlI",
+  "title": "How I Built It: $9K/Month Micro-SaaS",
+  "url": "https://www.youtube.com/watch?v=npcL7oRZQlI",
+  "business_name": "Synto Sheets",
+  "founder_names": [
+    "Leandro"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Productivity",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$9,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Technical — self-taught JavaScript/TypeScript developer with electronics-engineering background and 8 years of freelancing; built it with Stack Overflow and Google, no AI",
+  "tools_used": [
+    "Apps Script",
+    "VS Code",
+    "Cursor",
+    "TypeScript",
+    "Google Cloud",
+    "Firebase",
+    "SendGrid",
+    "Mixpanel",
+    "Paddle",
+    "Tawk.to",
+    "F5Bot"
+  ],
+  "summary": "Leandro, a solo developer in Argentina, built Synto Sheets — a Google Sheets add-on that syncs Notion databases to Sheets — in two weeks. Four years later it makes ~$9K/month with 70K+ users and 450+ paying customers, grown via the Google Workspace marketplace, Reddit, and SEO.",
+  "idea_origin": "While working with the Google Sheets API, Notion released its official API. Leandro spotted a gap, validated it by searching the Notion subreddit for keywords like 'sheets', 'Google sheets', 'excel', 'CSV' and found many people trying to export Notion data into Sheets.",
+  "what_it_does": "Synto Sheets is an add-on running in the sidebar of Google Sheets that syncs Notion databases to Sheets (with conditional formatting, data validation, column reordering/hiding). 70K+ users, 450+ paying customers.",
+  "customer_acquisition": {
+    "cold_start": "First published the add-on to the Google Workspace Marketplace, then spammed famous Notion-related Facebook groups and the Notion subreddit — searching product-related keywords and starting conversations both in groups and in personal DMs to get the first beta users. A chat interface on the landing page enabled real conversations with early users.",
+    "primary_channel": "Google Workspace Marketplace (organic) plus SEO blog content",
+    "channels": [
+      {
+        "channel": "Google Workspace Marketplace",
+        "what_they_did": "Published the add-on to the marketplace so anyone searching for Notion-related tools would find and try it.",
+        "why_it_worked": "Built-in marketplace demand — users searching for Notion solutions discover the add-on organically.",
+        "results": "First and most important source of installs",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Reddit",
+        "what_they_did": "Posted in the Notion subreddit and used F5Bot (free) to track keywords like CSV/sheets so he gets an email whenever someone mentions them, then replies helpfully and recommends his product (disclosing he's the founder).",
+        "why_it_worked": "Real-time keyword alerts let him give genuine value to people with exactly the problem his product solves, without being spammy.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Facebook groups",
+        "what_they_did": "Spammed famous Notion-related Facebook groups and started conversations with users.",
+        "why_it_worked": null,
+        "results": "Got some first users",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO / blog content",
+        "what_they_did": "Wrote blog posts about topics interesting and related to Notion and Google Sheets.",
+        "why_it_worked": null,
+        "results": "Now one of the main traffic channels",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Did a Product Hunt launch about a year and a half after first launching.",
+        "why_it_worked": null,
+        "results": "Nice source of traffic and backlinks/visibility, but not paying customers",
+        "cost": "free / time investment",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Hacker News",
+        "what_they_did": "Posted on Hacker News and reached the front page.",
+        "why_it_worked": null,
+        "results": "Crazy traffic spike and backlinks improving domain rating, but did not translate into paying customers",
+        "cost": "free",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "No pre-built audience — relied on marketplace discovery and existing Notion communities. Quote: 'You don't need an audience.'",
+    "content_strategy": "SEO blog posts about Notion and Google Sheets topics, now a main traffic channel.",
+    "paid_vs_organic": "Entirely organic — marketplace, Reddit, Facebook groups, SEO, Product Hunt, Hacker News. No paid ads mentioned.",
+    "referral_virality": null,
+    "timeline": "Built MVP in 2 weeks; around 4 years live; most revenue came in the last 1-2 years.",
+    "what_failed": "Product Hunt and Hacker News drove big traffic spikes and backlinks but no paying customers; an early free plan led many users to never pay (removing it grew revenue from 5K to 8K).",
+    "lessons": "Marketplaces are a smart way to grow without an audience or ads — build something people already need where they already are. Use F5Bot keyword alerts on Reddit and give genuine value. Find your first five paying users early; charge from the beginning rather than building a free product no one will pay for."
+  },
+  "growth_tactics": "Marketplace discovery; keyword-triggered Reddit engagement via F5Bot; SEO content; landing-page chat for direct user feedback; removed the free plan to convert free users (revenue rose from $5K to $8K in a few months).",
+  "challenges": "Removing the free plan angered many users but was necessary; high cloud-compute costs from real-time syncing between two services; doing everything solo.",
+  "outcome": "~$9,000/month, ~70K users, 450+ paying customers, ~$120K lifetime revenue, ~90% margin, running largely on autopilot.",
+  "key_lessons": "Find at least one user willing to pay before investing time — charge from the beginning, because free users with high usage often vanish once you charge. Build something that does one thing well, differentiate, and focus only on tasks that move the needle.",
+  "notable_quotes": [
+    "My app does one thing and makes 9K a month.",
+    "I built it in two weeks and it has been around for four years now.",
+    "charging from the beginning, I think, is super important. Do not waste time building something that no one is going to be willing to pay for."
+  ],
+  "domain": "Productivity",
+  "published": "2025-06-11",
+  "business_model_detail": "subscription"
+}

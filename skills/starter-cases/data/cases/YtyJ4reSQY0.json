@@ -1,0 +1,81 @@
+{
+  "id": "YtyJ4reSQY0",
+  "title": "Teen From Kazakhstan Makes $1M/Year Online",
+  "url": "https://www.youtube.com/watch?v=YtyJ4reSQY0",
+  "business_name": null,
+  "founder_names": [
+    "Mark"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Design / Marketing",
+  "business_model": "Service / Agency",
+  "revenue": {
+    "amount": "$80,000",
+    "period": "month",
+    "type": "unknown"
+  },
+  "team": "team",
+  "technical_background": "Designer (switched from front-end development to design ~5 years ago); non-coding focus",
+  "tools_used": [
+    "Figma",
+    "Blender",
+    "After Effects",
+    "Cinema 4D",
+    "Slack",
+    "Notion",
+    "X",
+    "TweetHunter"
+  ],
+  "summary": "Mark, a 19-year-old from Kazakhstan, built one of the biggest design agencies in Silicon Valley to ~$80K/month in 10 months with a team of 20. His core strategy is a 'free work in public' formula: publicly redesign viral/trending AI brands on X, which goes viral and books clients overnight; he doubled revenue roughly every two months.",
+  "idea_origin": "After 5+ years in design and failing to land UX/UI/web design jobs all summer 2024 (all rejected him), he created a campaign doing free redesigns for big brands. The first (Wolf) blew up to 110K views overnight and got him ~10-12 cold bookings, launching his agency.",
+  "what_it_does": "A design agency that does everything from websites to launch videos to Times Square billboards, working with big AI-niche names (Bolt, Korea AI, Primer, Wolf, Contra). The positioning is to help clients 'get noticed' and make work that goes viral, rather than focusing on conversions or small landing-page tweaks.",
+  "customer_acquisition": {
+    "cold_start": "After all job applications were rejected, he ran a 'free redesign' campaign: he took a big brand's landing page (Wolf), redesigned the hero section, and posted about it on X. The post blew up to ~110K views overnight; even though Wolf didn't notice him, he got ~10-12 cold bookings overnight and closed most of them — his first month running the agency.",
+    "primary_channel": "Free work in public on X (publicly redesigning trending brands)",
+    "channels": [
+      {
+        "channel": "X (free work in public)",
+        "what_they_did": "Publicly post high-quality free redesigns of the most viral/trending brands people are talking about right now. Find the trending brand, spend maximum time making the highest-quality redesign, and post it. Examples: a Wolf hero-section redesign (110K views, 10-12 cold bookings); an acquisition.com homepage redesign that Alex Hormozi himself responded to (his highest-converting post, 15-16 cold bookings overnight); showing a Bolt redesign in person at a Bolt event led to a partnership.",
+        "why_it_worked": "Redesigning trending brands rides existing attention; high-quality public work demonstrates skill and gets noticed/shared, sometimes by the brand's founder, generating cold inbound bookings overnight.",
+        "results": "Wolf post: 110K views, 10-12 cold bookings overnight; acquisition.com post: 15-16 cold bookings overnight; 25K X followers, 25M+ views in a year; ~6-7 clients/month",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "X audience building (engagement + giveaways)",
+        "what_they_did": "Build the X account first: spend a lot of time engaging (left ~50 comments/day on other designers' posts). Grow from a few hundred to a few thousand followers via giveaways (give away knowledge, product, or service in exchange for follow + comment + repost, delivered via DM). Used TweetHunter to find the most viral content in the niche to replicate. Experiment heavily with content at the 3-5K follower range (the ideal range).",
+        "why_it_worked": "At 3-5K followers you're big enough for content to occasionally blow up but small enough that failed experiments don't hurt your reputation, so you can test freely; giveaways drive fast follower growth.",
+        "results": "Giveaways took him from ~500 to 5K followers in a couple of months (~3 giveaways total); now 25K followers",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "In-person events / networking",
+        "what_they_did": "Flew from Kazakhstan to San Francisco for the Bolt event, met the Bolt team, and showed them his redesign in person; they reached out a week later and started working together.",
+        "why_it_worked": "In-person delivery of free quality work built a direct relationship with the brand team.",
+        "results": "Landed a client (Bolt) partnership",
+        "cost": "time investment / travel",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — he built an X audience (opened account January 2024, grew to 5-6K followers by November 2024, now 25K) and used it as the distribution for his free-work posts.",
+    "content_strategy": "Post free redesigns of trending/viral brands on X for maximum quality; engage heavily (50 comments/day); use giveaways to grow followers; replicate viral content found via TweetHunter; experiment a lot at 3-5K followers.",
+    "paid_vs_organic": "Entirely organic (free work, engagement, giveaways on X).",
+    "referral_virality": "Giveaways with follow/comment/repost mechanics; viral redesign posts spread organically.",
+    "timeline": "Opened X January 2024, agency opened November 2024, ~$80K/month within 10 months; revenue roughly doubles every two months ($10K to $20K to $40K to $80K)",
+    "what_failed": "All his summer 2024 job applications for UX/UI/web design roles were rejected (which prompted the free-work pivot).",
+    "lessons": "Do free work in public on trending brands to get clients overnight; build a small X audience first via engagement and giveaways; the 3-5K follower range is ideal for testing; people underestimate the volume of reps needed — ask how many times you must repeat a task so the chance of not getting a client is near zero, then do that."
+  },
+  "growth_tactics": "Free-work-in-public formula on trending brands repeated until it goes viral each time, an X audience grown via 50 comments/day and giveaways, replicating viral content, and high-volume reps of cold outreach/content.",
+  "challenges": "Rejected from all design jobs he applied to in summer 2024; building an audience from zero; needing to deliver high-quality work fast.",
+  "outcome": "~$80K/month (targeting $100K next month), team of 20, 6-7 clients/month, avg retainer ~$20K/month, 25K X followers and 25M+ views in a year, revenue doubling every ~2 months.",
+  "key_lessons": "People underestimate the work required; figure out how many reps make your chance of failure near zero and do them; everything you need to start is essentially free (Figma); free work in public is the fastest path to clients.",
+  "notable_quotes": [
+    "So, I decided to make like a new like campaign where I would do the free redesigns for these big brands.",
+    "I got around of 10 to 12 cold bookings overnight and closed majority of them.",
+    "What's the number of times you need to repeat this specific task that the chances of you not getting a client or a lead will be close to zero."
+  ],
+  "domain": "Design",
+  "published": "2025-10-14",
+  "business_model_detail": "retainers and one-off projects (avg ~$20K/month per retainer)"
+}

@@ -1,0 +1,101 @@
+{
+  "id": "TCGXT7ySco8",
+  "title": "How I Built It: $12K/Month Micro SaaS",
+  "url": "https://www.youtube.com/watch?v=TCGXT7ySco8",
+  "business_name": "Screenshotone (Screenshot One)",
+  "founder_names": [
+    "Dmytro"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Developer tools / API",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$12,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Backend/server-side developer for most of his career, working in startups and companies before going solo",
+  "tools_used": [
+    "TypeScript",
+    "Puppeteer",
+    "Go",
+    "Cloudflare",
+    "Google Search Console",
+    "Google Keyword Planner",
+    "PostHog",
+    "Crisp",
+    "Twitter",
+    "Product Hunt",
+    "Zapier",
+    "Make"
+  ],
+  "summary": "Dmytro, a backend developer, built Screenshotone, an API that automates website screenshots for companies, growing it to 280 customers and ~$12,000 MRR as a solo founder. He chose the idea by narrowing to API products (his superpower) and validating a niche with paying competitors. Growth came from Twitter, Google/SEO, automation marketplaces (Zapier, Make), Product Hunt, and emerging YouTube tutorials.",
+  "idea_origin": "Reduced his idea space to something he could build well - API products, since as a backend developer building APIs was his 'super skill.' He chose screenshots over a (boring) email-validation API, and validated the niche by seeing many competitors on Google, signaling paying demand.",
+  "what_it_does": "An API that automates taking screenshots of websites for companies of all sizes; you subscribe and pay more for extra screenshots and features.",
+  "customer_acquisition": {
+    "cold_start": "Spent about a month promoting the product everywhere possible - Twitter, Reddit, Indie Hackers, every platform - until one person found it valuable and paid $7/month, his first dollar. Validation came once he had 10+ paying customers from outside his network who found and bought it on their own.",
+    "primary_channel": "Twitter and Google (SEO) are his current major channels",
+    "channels": [
+      {
+        "channel": "Twitter",
+        "what_they_did": "Built and launched in public on Twitter; tried many channels and found Twitter worked.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "Targets keywords via Google; uses Google Search Console to analyze keywords, CTR and positions, and Google Keyword Planner to predict search volumes before writing content. Notes Google sometimes shows YouTube videos for keywords, so video can rank too.",
+        "why_it_worked": "Organic search captures developers looking for screenshot tooling; YouTube videos can rank in Google for technical keywords that are hard to rank for with pages.",
+        "results": null,
+        "cost": "free (time investment)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Automation marketplaces (Zapier, Make)",
+        "what_they_did": "Put his product onto automation platforms like Zapier and Make where many businesses build automations.",
+        "why_it_worked": "Lots of businesses use these tools for automation, so listing there lets them discover and integrate the product.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Did a Product Hunt launch.",
+        "why_it_worked": "Provided awareness and a boost to his SEO via backlinks.",
+        "results": null,
+        "cost": "free",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "YouTube",
+        "what_they_did": "Noticed someone posted a tutorial on how to send cold emails using his product and saw paying customers come from it; plans to invest more in publishing his own tutorials for the technical product (which also helps SEO).",
+        "why_it_worked": "Tutorials for a technical product attract qualified users and can rank in both YouTube and Google search.",
+        "results": "Saw paying customers come from a third-party YouTube tutorial.",
+        "cost": "free (time investment)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "SEO content driven by keyword research (Google Keyword Planner, Search Console); plans to add YouTube tutorials for the technical product.",
+    "paid_vs_organic": "Entirely organic (Twitter, SEO, marketplaces, Product Hunt, YouTube); no mention of paid ads.",
+    "referral_virality": null,
+    "timeline": "First dollar after ~1 month of heavy promotion; reached ~$12K MRR with 280 customers over roughly two years since quitting his job.",
+    "what_failed": null,
+    "lessons": "Validate a niche by confirming competitors with paying customers and enough total users to hit your revenue goal. Ultimate product validation is 10+ paying customers from outside your network. Put your product where businesses already work (automation marketplaces). Reduce churn by talking to customers and fixing mismatched marketing copy."
+  },
+  "growth_tactics": "Multi-channel organic distribution (Twitter, SEO, Zapier/Make, Product Hunt, YouTube). Reduced churn from ~11%/month toward ~7% (goal <5%) by emailing churned customers with a single yes/no guess at their cancellation reason (near 100% response rate) and adjusting marketing copy (e.g. emphasizing it's for developers, not no-code). Raised prices and cut the free plan to attract serious users.",
+  "challenges": "High churn (~11%/month) reduced through customer conversations; thin margins at low $5-$7 pricing fixed by raising prices; choosing the right idea among millions.",
+  "outcome": "280 customers, ~$12,000 MRR (~$100K/year), solo founder, 40-60% profit margins; ~$4,500/month total expenses, mostly ~$3-4K/month on servers (renders ~2 million screenshots/month).",
+  "key_lessons": "Pick a niche with paying competitors and play to your strengths; talk to customers (especially churned ones) to build a mental model and improve copy; raise prices to attract committed users; don't outsource your decisions.",
+  "notable_quotes": [
+    "You need to be persistent enough to try anything to just get to this first dollar.",
+    "Having some niche with competitors is good.",
+    "Once you have at least 10 paying customers from outside network... that's for me like an ultimate validation."
+  ],
+  "domain": "Developer Tools",
+  "published": "2024-11-22",
+  "business_model_detail": "subscription (e.g. $17/month with paid add-ons for extra screenshots/features)"
+}

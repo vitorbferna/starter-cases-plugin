@@ -1,0 +1,82 @@
+{
+  "id": "akM6P97_0B8",
+  "title": "The Multipreneur: He Makes $10M/Year With 6 Businesses",
+  "url": "https://www.youtube.com/watch?v=akM6P97_0B8",
+  "business_name": "Late Checkout (holding company)",
+  "founder_names": [
+    "Greg Eisenberg"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Business / Agencies / Communities",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$10M",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Self-described internet nerd; started blogs and online communities as a teenager; former head of product at WeWork",
+  "tools_used": [
+    "redditlist.com",
+    "GummySearch",
+    "Framer",
+    "ConvertKit",
+    "vidIQ",
+    "Slack",
+    "Notion",
+    "Figma",
+    "Loom"
+  ],
+  "summary": "Greg Eisenberg runs Late Checkout, a personal holding company doing eight figures in revenue (over $10M/year, mid-seven-figures profit) across six community-based businesses. His core playbook is the ACP funnel — Audience, Community, Product — which he has used for 15 years to build profitable businesses from zero. His flagship innovation agency LCA charges ~$1.5M/year per client instead of typical agency monthly retainers.",
+  "idea_origin": "After his VC-funded employer (WeWork, valued at $47B) ran out of cash and collapsed, Greg vowed his next venture would be profitable from day one. He designed a model to marry personal freedom with the creativity of building multiple businesses — becoming a 'multipreneur.'",
+  "what_it_does": "Late Checkout is a holding company of six companies: LCA (innovation agency for clients like Nike, Dropbox, Shopify, TikTok), YouProbablyNeedARobot.com (large AI community), DesignScientist.com (design agency), Boring Holdings (which owns Boring Marketing — AI-assisted SEO, and Boring Ads — AI-assisted ads agency), and Multipreneur.com (a community for multipreneurs). Dispatch is a design subscription business.",
+  "customer_acquisition": {
+    "cold_start": "For LCA, his first clients came through his personal network and relationships he built in his community — he literally met some of his first clients at the 'orange wine disco parties' he hosted in Williamsburg basements, where he'd already built trust before pitching them on buying innovation.",
+    "primary_channel": "The ACP funnel: build a social media Audience, convert it into an owned Community, then sell a Product they want",
+    "channels": [
+      {
+        "channel": "Existing social following (Twitter / X audience)",
+        "what_they_did": "Built a Twitter account of over 10,000 followers around a topic (e.g., design inspiration for Dispatch, ad/SEO tips for Boring Marketer). Used the audience as the top of the ACP funnel to gauge demand and identify pain points before building product.",
+        "why_it_worked": "An audience gives signal on what to build and a warm pool of potential customers; 'anyone can get to 10,000 followers.'",
+        "results": "10,000+ Twitter followers (LCA); Dispatch Twitter account hit a couple thousand followers within a few weeks",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Communities (owned email / SMS / events)",
+        "what_they_did": "Converted audience members into an owned community where he owns their emails/SMS and can understand their pain points. Hosted in-person 'orange wine disco parties' in Williamsburg basements to deepen relationships and met first clients there.",
+        "why_it_worked": "Owning the relationship and building real trust meant clients said 'come into my office Monday' when he pitched a product. He believes community-based products outperform non-community-based products.",
+        "results": "Met first LCA clients at the parties",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold DM outreach",
+        "what_they_did": "Used cold DMs and finding email addresses to reach interesting people online — primarily described for hiring 'nerds in residence,' but reflects his general direct-outreach approach.",
+        "why_it_worked": "Direct, personal outreach to specifically chosen people.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Yes — repeatedly. His entire model starts with building a niche social audience (Twitter) first, then converting it to a community, then launching the product. He rebuilds this audience-first funnel for each new business.",
+    "content_strategy": "Tweeting consistently around a specific niche topic (design inspiration, boring ways to get customers, SEO/ads) to build a targeted Twitter audience that becomes the funnel for each business.",
+    "paid_vs_organic": "Primarily organic — audience building on Twitter and community building. No paid acquisition emphasized.",
+    "referral_virality": null,
+    "timeline": "LCA did $1.5M in revenue in year one (one big client + one half client), $5M+ in year two; Dispatch did seven figures revenue and $450,000 profit in year one; Boring Marketer did $350,000 profit year one, projected $2-3M profit year two.",
+    "what_failed": "Nice Break (nicebreak.fun) — they started 'direct with the product' instead of community-first; they closed it down and went back to the ACP funnel.",
+    "lessons": "Don't build product-first. The way to build a business now is community-first: start as a solopreneur, find a niche, build an audience, build a community, then build a product for them. Tie your product to the revenue your customer will make so it becomes associated with success."
+  },
+  "growth_tactics": "Find painful problems fast using redditlist.com (subreddit growth ranking) and GummySearch (biggest problems in a subreddit), then build solutions quickly. Price agency services on value (a fraction of the 9-10 figure revenue the new vision generates) rather than monthly retainer. Once a business hits $100K+ profit, install an operator and free yourself to start the next one. Hire experts ('nerds in residence') found through your communities.",
+  "challenges": "Earlier in his career, working VC-funded, unprofitable ventures 7am-2am, 7 days a week for 12-13 years; the collapse of WeWork from a $47B valuation when it ran out of cash.",
+  "outcome": "Late Checkout does eight figures (over $10M/year) in revenue and mid-seven-figures in profit (~$5M/year) across six businesses, with Greg working less than before.",
+  "key_lessons": "Multipreneurship diversifies risk (built-in insurance if one business or platform changes) and compounds via cheap, fast AI-enabled building. Build profitable from day one. Find your own 'truth' rather than chasing someone else's venture-backed dream.",
+  "notable_quotes": [
+    "instead of charging $1,500 a month we charge on average $1.5 million a year",
+    "The ACP funnel is the secret sauce that I've used for the last 15 years that I'm only now sharing with the world",
+    "the way to build a business nowadays is you start with the community first then you build the product"
+  ],
+  "domain": "Entrepreneurship & Media",
+  "published": "2024-06-08",
+  "business_model_detail": "agency retainers, subscriptions, community memberships, SaaS"
+}

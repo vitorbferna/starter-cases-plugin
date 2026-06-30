@@ -1,0 +1,81 @@
+{
+  "id": "VYT-ip21P08",
+  "title": "How I Used Twitter to Hit $10K/Month",
+  "url": "https://www.youtube.com/watch?v=VYT-ip21P08",
+  "business_name": "SuperX",
+  "founder_names": [
+    "Rob Hallum",
+    "Tibo"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Social Media Growth / Marketing",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$13,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "technical — computer science degree, former software engineer",
+  "tools_used": [
+    "Next.js",
+    "Node.js",
+    "Tailwind",
+    "SQLite",
+    "X API",
+    "OpenAI",
+    "Anthropic Claude Sonnet API",
+    "AWS",
+    "Zilliz Cloud",
+    "Claude Code",
+    "Screen Studio",
+    "Framer",
+    "Stripe",
+    "PostHog",
+    "Lemon Squeezy"
+  ],
+  "summary": "Rob Hallum, a laid-off software engineer, built SuperX (a tool to grow on X 'the right way') after years of failed products. He grew it from $1K to over $13K MRR in four months entirely through building in public on X, using SuperX to grow SuperX.",
+  "idea_origin": "After five failed products and a viral post about his failures led to a dev agency, Rob built a system using AI/data/analytics to systematically create viral content on X, then partnered with Tibo (former Tweet Hunter co-founder, who had acquired the SuperX Chrome extension) to build the SuperX web app.",
+  "what_it_does": "A platform that helps you grow on X/Twitter the right way — shows which posts went viral and why, and helps you create your own versions to go viral, plus scheduling and a 'SuperX Engage' reply feature.",
+  "customer_acquisition": {
+    "cold_start": "Years of building in public on X. A vulnerable post sharing all his failures got ~150,000 views, leading to a comment suggesting a dev agency; he announced one and landed his first $3,000 client inbound via DMs from that viral post. For SuperX itself, the launch post (screen recording + breakdown) got 32,000 views and 26 signups; a casual selfie follow-up post got 46,000+ views and drove even more signups, adding $1,000 MRR in 24 hours.",
+    "primary_channel": "Building in public on X (Twitter)",
+    "channels": [
+      {
+        "channel": "Building in public on X",
+        "what_they_did": "Posted every struggle, failure, and win consistently for 2.5 years, sharing his story vulnerably and authentically. Used a systematic content method: (1) Set foundation — profile photo (real smiling face), one-sentence bio, pinned post with elevator pitch/goal ('left my job, left my home to live on savings and try to build my dream SaaS to 10K a month'); (2) Pick one goal and document the journey daily; (3) Run a 'content loop' of four post types — entertaining (viral hook), educational/selling, inspirational (screenshots of wins from the heart), then repeat; (4) Systemize what works — analyze top-performing posts of profiles in his niche using the SuperX Chrome extension, extract the concept (not word-for-word) and remake in his own style; (5) Double down on winners, kill losers (even viral ones); (6) Build real connections via genuine, value-add replies to specific people in his niche; (7) Leverage what the platform pushes (currently video).",
+        "why_it_worked": "Vulnerability and authentic storytelling built trust and a community in the age of AI slop — 'people want to follow people.' Systemizing virality with data removed luck. Video got 10x the reach of text posts.",
+        "results": "0 to 34,000+ followers in just over a year; ~100,000 impressions a day; 95% of traffic and most users came from X; switching text to video gave 10x reach; first launch post 32K views/26 signups; selfie post 46K+ views; $1K MRR added in 24 hours after launch.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cold DM / inbound DMs",
+        "what_they_did": "Viral posts drove inbound DMs from prospective agency clients; closed his first $3,000 client this way during the agency phase.",
+        "why_it_worked": "Viral reach plus established trust converted attention into inbound deals.",
+        "results": "First $3,000 client; multiple agency clients all inbound via X DMs.",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built his own audience from zero to 34,000+ X followers over 2.5 years of building in public, then leveraged it to launch and grow SuperX.",
+    "content_strategy": "Daily posting on X following the entertaining → educational/selling → inspirational content loop; concept-mining viral posts via data; currently prioritizes video format.",
+    "paid_vs_organic": "100% organic via X. Says 'if you do this, you won't need paid ads.'",
+    "referral_virality": null,
+    "timeline": "2.5 years of posting / 5 failed products before breakthrough; SuperX launched in July; 0 to $13K+ MRR in four months, growing 25% month over month.",
+    "what_failed": "Five prior products that made $0 total. Notes spamming generic AI replies ('great post') under hundreds of posts builds no real connections. Killed the algorithm-simulator feature even though it went viral because few used it.",
+    "lessons": "Distribution matters; monetize from day one; build painkillers not vitamins. You don't need followers to start — you need consistency, a storyline, and a system. Build trust through vulnerable storytelling, systemize virality with data, and build real friendships. Do high volume with intention, not emotion."
+  },
+  "growth_tactics": "Used SuperX itself to grow SuperX; systematized viral content via data; doubled down on video; engaged authentically to build community; 25% month-over-month growth.",
+  "challenges": "Five failed products and over a year with no income; food poisoning hospitalizations in Guatemala and Colombia; X API changes causing SuperX stability/downtime issues; a problematic employee and a relationship breakdown.",
+  "outcome": "$13,000 MRR via ~450 active subscribers at $29/month, growing 25% MoM; ~30% trial rate, ~60 active trials, working to reduce ~30% churn.",
+  "key_lessons": "Build in public with authenticity and consistency; systemize virality with data; focus on real human connection and distribution. Do things with intention, not emotion; take care of yourself.",
+  "notable_quotes": [
+    "I built this entire business through sharing my story on X.",
+    "I went viral first and then got the followers second.",
+    "You don't need followers to start. You need consistency, a story line, and a system."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2025-12-28",
+  "business_model_detail": "subscription"
+}

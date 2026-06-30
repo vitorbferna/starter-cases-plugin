@@ -1,0 +1,89 @@
+{
+  "id": "hYF4fQYlrso",
+  "title": "I Make $16K/Month... Even In A \"Tiny\" Niche",
+  "url": "https://www.youtube.com/watch?v=hYF4fQYlrso",
+  "business_name": "BlockToPin",
+  "founder_names": [
+    "Nick"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Pinterest marketing automation",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$16,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Technical; software engineer since age 15, first dev job out of school",
+  "tools_used": [
+    "Vercel",
+    "Hetzner",
+    "Oxylabs",
+    "Gemini",
+    "Fal.ai",
+    "Sequence (email)",
+    "GitHub Copilot (initial)",
+    "Claude Code"
+  ],
+  "summary": "Nick, a founder from Ukraine, built BlockToPin, a Pinterest pin automation micro-SaaS, growing it to $16K MRR over 2 years. He built it in ~2 months to scratch his own itch (automating Pinterest pins for his cocktail blog) after several failed apps. Growth comes from word of mouth, affiliates, and SEO/LLM recommendations, fueled by deeply caring about each user.",
+  "idea_origin": "After several failed apps, he started an AI cocktail blog and tried every traffic method; Pinterest worked best. He hired someone to create Pinterest pins, realized he could automate the tedious 5-10 min/pin process, and built BlockToPin.",
+  "what_it_does": "A Pinterest automation tool that scans your website and auto-generates and schedules unique, SEO-optimized Pinterest pins (months in advance) to drive traffic back to your site.",
+  "customer_acquisition": {
+    "cold_start": "Launched with a lifetime deal (didn't expect anyone to buy), having ~1,000 Twitter followers; nothing happened at launch and he waited 10 days for his first paying customer. He then switched to a subscription model, improved the product, and slowly got first real customers over the next month.",
+    "primary_channel": "Word of mouth (plus affiliates and SEO/LLM recommendations)",
+    "channels": [
+      {
+        "channel": "Word of mouth",
+        "what_they_did": "Takes deep care of every user: reviews screen recordings when something goes wrong, adjusts their strategy, and builds requested features in hours/days. Users feel cared for and recommend it to friends, creating a snowball.",
+        "why_it_worked": "Genuine care and rapid feature/bug response turns users into fans who refer others.",
+        "results": "Became a snowball where people use the app and he has no idea who they are; one of his three best channels",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO / LLM recommendations",
+        "what_they_did": "Did a lot of upfront grind: created all the articles, reached out to influencers, posted a lot on Reddit, built backlinks. Over time customers come on autopilot and the app gets recommended by ChatGPT and other LLMs.",
+        "why_it_worked": "Asymmetric: heavy upfront effort, then customers arrive on autopilot; being mentioned in LLMs.",
+        "results": "Customers come and buy on autopilot; one of three best channels",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Affiliates",
+        "what_they_did": "Runs an affiliate program (one of his three best marketing channels).",
+        "why_it_worked": null,
+        "results": "One of three best channels",
+        "cost": "paid (commission)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Outreach (Reddit, X, email, YouTube)",
+        "what_they_did": "Advises finding your ICP wherever you can — Reddit, X, cold outreach, recording YouTube videos/TikToks/Reels, Facebook groups — to get the first real human users.",
+        "why_it_worked": "A well-fit ICP will try a product that's better, faster, cheaper than competitors.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "Had ~1,000 Twitter followers at launch but it generated nothing initially.",
+    "content_strategy": "Upfront SEO grind (articles, influencer outreach, Reddit posts, backlinks) that compounds; advises recording YouTube videos/TikToks and outreach.",
+    "paid_vs_organic": "Mostly organic (word of mouth, SEO, LLM mentions); affiliates is the paid-commission channel.",
+    "referral_virality": "Affiliate program plus organic word-of-mouth referrals from happy users.",
+    "timeline": "Got idea Dec 2023; built in ~2 months on nights/weekends (scrappy version in 7 days, mostly rewritten); waited 10 days for first paying customer; grew to $16K MRR over 2 years.",
+    "what_failed": "Several earlier apps all failed (zero revenue). The lifetime-deal launch generated nothing despite hoping to go viral like friends. Warns against hiding behind directory submissions, Product Hunt launches, or viral X launches.",
+    "lessons": "Don't hide behind Product Hunt/directory launches — find one real human who benefits and make them 100% satisfied; treat that first customer as your employer. Build for one painfully specific ICP; it'll be a disaster for everyone else but the best for that person. Asymmetric marketing: grind upfront, reap autopilot later."
+  },
+  "growth_tactics": "Deeply care about each user (review screen recordings, ship requested features in hours) to drive word of mouth; asymmetric SEO grind that compounds into autopilot traffic and LLM recommendations; affiliate program; pick one niche and own it.",
+  "challenges": "War in Ukraine in 2022 caused a long depression and reset his career path; multiple failed apps with zero revenue; ~10% monthly churn; ~10 days of waiting for the first paying customer.",
+  "outcome": "$16K+ MRR, 400+ active subscribers, ~10% churn, solo; built on Vercel/Hetzner/Gemini/Fal.ai.",
+  "key_lessons": "Build different things until you find your real idea; pick one niche, solve one specific pain point, stick with it months. Make it better, faster, cheaper than competition for one specific ICP. There's no growth hack — solve a real problem really well.",
+  "notable_quotes": [
+    "Your app should be the best one for one specific person.",
+    "There's no secret hack and that shows me that you're building a really really good business that solves a really really core problem",
+    "now Block to Pin does it better, faster, and cheaper"
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2026-02-05",
+  "business_model_detail": "subscription (SaaS; starter $39/month, agency, enterprise plans; earlier had lifetime deals)"
+}

@@ -1,0 +1,73 @@
+{
+  "id": "v6IF-lVuvbs",
+  "title": "The Solopreneur: He Makes $1.7M With 0 Employees",
+  "url": "https://www.youtube.com/watch?v=v6IF-lVuvbs",
+  "business_name": null,
+  "founder_names": [
+    "Justin"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Knowledge / Creator Education",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1.7M",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Non-technical; former VP of Sales at Zocdoc (tech background in sales leadership, scaled company to $50M recurring)",
+  "tools_used": [
+    "Kajabi",
+    "testimonial.to",
+    "Taplio",
+    "Hypefury",
+    "Notion",
+    "Trello",
+    "LinkedIn",
+    "Twitter"
+  ],
+  "summary": "Justin built a one-person 'knowledge entrepreneur' business doing $1.7M/year (projecting $2.5M) with zero employees, running on about $620/month in software. He sells two online courses (LinkedIn for business, content systems), a newsletter approaching 100,000 subscribers monetized via sponsorships, and a paid subscription copywriting email. His entire engine is daily content on LinkedIn and Twitter funneling readers to long-form content and then to affordable offers.",
+  "idea_origin": "After 10 years of high-stress tech work culminating in a severe panic attack in December 2018 that ended his tech career, Justin turned to building his own thing on social media around topics he was passionate about and competent in.",
+  "what_it_does": "A portfolio of knowledge/information products: (1) two online courses — using LinkedIn to build a business, and building a content system; (2) a newsletter approaching 100,000 subscribers, monetized by selling sponsorships to companies; (3) a monthly paid subscription email teaching copywriting techniques for social media.",
+  "customer_acquisition": {
+    "cold_start": null,
+    "primary_channel": "Daily organic content on LinkedIn and Twitter (discovery → trust → offer funnel)",
+    "channels": [
+      {
+        "channel": "Social media content (LinkedIn + Twitter)",
+        "what_they_did": "Shows up on both platforms every single day, two to three times a day, at the exact same time (8:15am Eastern). First goal is 'discovery' — getting found by brand-new people at the top of funnel. Engages with his audience for at least 45 minutes to an hour every morning. Sources ideas from aggregator newsletters, popular YouTube videos in his niche, podcasts, and walks, always putting his own spin on popular/challenging topics.",
+        "why_it_worked": "Consistency and volume build reach; daily engagement deepens relationships. 'It really becomes a numbers game' — with a large following, even 1-2% buying a few-hundred-dollar product yields large revenue.",
+        "results": "Reached millions to billions of impressions; hundreds of thousands of followers across LinkedIn and Twitter; newsletter approaching 100,000 subscribers",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email / newsletter (long-form for trust)",
+        "what_they_did": "Moves people daily from Twitter and LinkedIn onto his website, where his weekly newsletter and long-form guides/articles build trust, authority, and expertise by showing how his brain works. Then presents a soft, non-aggressive offer at the end of valuable long-form content.",
+        "why_it_worked": "Long-form content demonstrates expertise and builds trust; soft offers convert warm readers without urgency tactics.",
+        "results": "Newsletter approaching 100,000 subscribers; sold millions of dollars of courses",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "He built his audience from scratch starting in 2018, not from a pre-existing following. Now leverages hundreds of thousands of followers as the top of his funnel.",
+    "content_strategy": "Two to three posts per day on both LinkedIn and Twitter, published at the same time every morning (8:15am ET), plus a weekly newsletter and long-form website guides. Ideas sourced from aggregator newsletters, top YouTube videos, and podcasts, always with a personal spin.",
+    "paid_vs_organic": "100% organic — 'I do not spend any money on paid ads. I've never run a paid ad before.'",
+    "referral_virality": null,
+    "timeline": "Started in 2018 after his panic attack; built to $1.7M/year (projecting $2.5M).",
+    "what_failed": null,
+    "lessons": "Pick a topic you're passionate about and competent at, then write consistently every day across multiple platforms. Funnel: social media for discovery → long-form newsletter for trust/authority/expertise → soft offer. Be a hypothesis-driven creator — test things, double down on what works, eliminate what doesn't. 'The number one piece of advice I have for people is start.'"
+  },
+  "growth_tactics": "Hypothesis-driven creation: make a hypothesis, test it, and if it works do it 2-5x more; if not, eliminate it entirely. Lean software stack and systems/tools/processes so a single person can operate at scale. Regimented daily schedule with fixed publishing times and dedicated creative blocks.",
+  "challenges": "Severe burnout from 10 consecutive years of high-anxiety executive tech work, culminating in a massive panic attack (Dec 16, 2018) that ended his tech career.",
+  "outcome": "Solo business doing $1.7M last year, projecting ~$2.5M, with zero employees, run on ~$620/month in software, working about five hours of creative work a day.",
+  "key_lessons": "One person can make seven figures by building an audience around a passion and turning it into a numbers game with tools and systems. Keep software lean, avoid paid ads, and rarely use freelancers. Capture ideas everywhere. Most importantly: start, learn, and try — starting teaches you far more than consuming content.",
+  "notable_quotes": [
+    "Last year, my business did about 1.7 million. Uh, and this year I anticipate that it'll do around two and a half.",
+    "The total cost of my business is about 620 bucks a month.",
+    "Social media for discovery, longer form newsletter for trust, authority, and expertise, and then asking people to buy something. Pretty simple."
+  ],
+  "domain": "Education",
+  "published": "2023-04-24",
+  "business_model_detail": "online courses, newsletter sponsorships, paid subscription email"
+}

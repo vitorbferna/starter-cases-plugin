@@ -1,0 +1,74 @@
+{
+  "id": "9r0qPeSJGog",
+  "title": "I built a $14K/month SaaS using Discord",
+  "url": "https://www.youtube.com/watch?v=9r0qPeSJGog",
+  "business_name": "Algrow",
+  "founder_names": [
+    "Sam"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Content creation / Social media tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$14,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "non-technical; vibe-coded with AI (started in Notepad, then VS Code, then Cursor) with no coding background; university student",
+  "tools_used": [
+    "Cursor",
+    "Heroku",
+    "Nano Banana",
+    "Sora 2",
+    "MailerLite",
+    "Gemini",
+    "discboard.org",
+    "Discord",
+    "ChatGPT"
+  ],
+  "summary": "Sam, a university student with zero coding background, vibe-coded Algrow — a tool to research and replicate viral video formats — and grew it to over 10,000 users and ~$14K/month within six months. His standout strategy was tapping into Discord communities: he sat in a relevant server screen-sharing his tool silently until people asked about it, then funneled them to a waitlist. Word of mouth and free early access drove the rest.",
+  "idea_origin": "His friend Mason, doing YouTube automation, wished there were a way to find more shorts channels to run; Sam tried building it. The first MVP came from blurting his whole idea into ChatGPT voice mode and copying the code back into Notepad.",
+  "what_it_does": "Algrow helps creators research and replicate viral formats: it analyzes channels' subscriber counts and average views, surfaces trending formats in real time, lets you save channels, and includes an AI video generator to recreate and optimize videos for any platform.",
+  "customer_acquisition": {
+    "cold_start": "Got his first ~400 users on Discord. He used discboard.org to find a niche server ('Moneymind'), saw people repeatedly asking 'how do I find a niche,' validated the demand, then sat in the server's voice chat for about a week straight, muting his mic and silently screen-sharing himself using the tool until people asked 'Sam, what are you using?' He answered, built rapport, and posted a waitlist link in the server.",
+    "primary_channel": "Discord communities",
+    "channels": [
+      {
+        "channel": "Discord communities",
+        "what_they_did": "Found niche Discord servers via discboard.org; built rapport by actually helping members find channels with his tool instead of spamming; joined voice chats and silently screen-shared the tool until people asked about it; got the server owner to make an unpaid YouTube promo video; posted a waitlist link to convert interest; later created his own Discord server to funnel future customers and gave early users free access.",
+        "why_it_worked": "Building rapport (not spamming, despite no-self-promo rules) and demonstrating real value made members curious and trusting; the tool solved a big pain point so people self-promoted it; young users live on Discord (not email).",
+        "results": "First ~400 users from Discord; grew to 10,000+ users and ~$14K/month in 6 months; the unpaid server-owner promo video came free",
+        "cost": "free (time investment)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth / referrals",
+        "what_they_did": "Gave early users free access so they could show the paid tool to skeptical friends (who would have to pay); early users told their friends.",
+        "why_it_worked": "A big pain-point solution plus free-access early users who could demo it to friends turned users into advocates; word of mouth was the biggest early driver.",
+        "results": "Most asked users said 'my friend told me'; helped it 'blow up' early",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; built distribution by embedding in existing niche Discord communities and later his own server.",
+    "content_strategy": "Not traditional build-in-public; instead 'build your product with your users' inside Discord communities and your own server.",
+    "paid_vs_organic": "Entirely organic (Discord communities + word of mouth); no paid ads mentioned.",
+    "referral_virality": "Free access for early users let them demo the tool to friends who then paid; strong organic word of mouth.",
+    "timeline": "MVP coded in ~1 week; spent ~1 week screen-sharing in Discord to get first ~400 users; reached 10,000+ users / ~$14K/month in 6 months.",
+    "what_failed": "Generic spam-style self-promo in Discord servers (going in and saying 'Hi, I've got this tool, please use it') makes you look like spam and gets you banned.",
+    "lessons": "Find where your ICP lives (Discord servers via discboard.org); listen first (copy days of chat history into ChatGPT to list recurring pain points); validate via real DM conversations with a sped-up Loom; build with your users; create your own Discord server to funnel customers; turn early users into advocates with free access. Build rapport before promoting."
+  },
+  "growth_tactics": "Five-step Discord playbook: (1) find where your ICP lives via discboard.org, (2) listen before building (mine chat history for recurring pain points), (3) validate with real DM conversations and a sped-up Loom, (4) build in public with the community / make your own Discord server + waitlist, (5) turn early users into advocates via free access.",
+  "challenges": "No coding background (started literally in Notepad); shipped a broken MVP on Heroku that threw an application error but still worked enough to use; navigating Discord no-self-promo rules and spam risk.",
+  "outcome": "Algrow has 10,000+ users and made over $14,000 (≈£10,000) in the last 30 days with 480 new customers that month; expanded from faceless YouTubers to influencers and drop shippers.",
+  "key_lessons": "You can ship anything as long as the core problem it solves works, even with bugs. Discord is an untapped channel to find your first 100 customers — build rapport and provide value rather than spamming. Build your tool to accommodate scale from day one (tell Cursor to build for 100,000 users).",
+  "notable_quotes": [
+    "I got my first 400 users all on Discord.",
+    "I would mute my mic and literally just share my screen ... I was seeing Sam what are you using?",
+    "as long as what you're trying to solve works I think you can ship anything"
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2026-01-14",
+  "business_model_detail": "subscription"
+}

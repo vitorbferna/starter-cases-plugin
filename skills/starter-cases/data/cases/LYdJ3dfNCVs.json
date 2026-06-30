@@ -1,0 +1,79 @@
+{
+  "id": "LYdJ3dfNCVs",
+  "title": "My mobile app made $800K in 365 days",
+  "url": "https://www.youtube.com/watch?v=LYdJ3dfNCVs",
+  "business_name": "Glow Up",
+  "founder_names": [
+    "Louis"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Beauty / Makeup",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$15,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Technical; studied software engineering for ~2 years (dropped out), built a portfolio of mobile apps and worked for startups",
+  "tools_used": [
+    "FlutterFlow",
+    "Firebase",
+    "Google Cloud Functions",
+    "Superwall",
+    "Mixpanel",
+    "TikTok"
+  ],
+  "summary": "Louis built Glow Up, an AI makeup try-on app, after years of failed apps, by reversing his approach: he studied TikTok makeup comments first, made content to validate demand, then built a quick MVP. The app hit number one in the App Store's lifestyle category, grew from 0 to 100K users in ~3 days, and generated $800K total revenue while doing ~$15K/month with ~70,000 paying customers and 2 million users.",
+  "idea_origin": "He and his co-founder wanted to build a new app together and saw the makeup niche was huge. They studied TikTok makeup videos and their comment sections, made content around getting makeup looks and needed products, it went viral, and that validation told them the idea would work before they built it.",
+  "what_it_does": "A mobile app (iOS and Google Play) that lets women try makeup looks with AI, helping them find the best makeup look for them without buying and physically applying products. Long personalized onboarding (sensitive skin, wrinkles, skin tone, preferred looks), then AI-generated results with product recommendations and a makeup routine.",
+  "customer_acquisition": {
+    "cold_start": "Before building, they researched the makeup niche on TikTok by reading comment sections, then made content around the idea (getting your makeup look and the products you need). The content went viral, proving demand. They then built a super-MVP quickly, and TikTok content drove 0 to 100K users in about 3 days.",
+    "primary_channel": "Organic TikTok content (faceless, replicating trends) driving App Store downloads via anchor links",
+    "channels": [
+      {
+        "channel": "TikTok content",
+        "what_they_did": "Step-by-step playbook: (1) Warm up a new TikTok account in the USA using a new iPhone, USA SIM card, and a 24/7 US VPN if outside the US; watch, scroll, like, and comment in your niche 15-30 min/day for ~3 days so the algorithm sees you as a normal user. Research the biggest hashtags in the niche to confirm it's an open door. (2) Replicate a proven trend, put your app idea on it, post once a day; once you see traction, post 4-6 times a day; aim for trends that are easy to reproduce and faceless. (3) Add an anchor link (download-now button) to videos once they get good views (a few thousand to 100K+) so users tap straight to the App Store. (4) Create more accounts (2-3 per phone, more with extra phones) and repeat. At peak they ran ~7 accounts posting 8-12 times a day.",
+        "why_it_worked": "Faceless, replicable trend formats let them post at huge volume across many accounts; anchor links removed friction from video to App Store; warming up accounts kept reach high.",
+        "results": "0 to 100K users in ~3 days; 2 million total users; ~70,000 paying customers; reached #1 in Lifestyle and #4 in free apps; one video got ~48 million views and 2 million likes, driving ~$12,500 in sales in one day with 60K downloads",
+        "cost": "free (if posting yourself); marketing could be zero or more if using a VA, UGC, or influencers",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Referral / built-in invite loop",
+        "what_they_did": "In-app, users are told that if they invite three friends they get a free makeup look. Users would watch the viral video, download the app, see they could share a code, then return to the video and post/share codes in the comments, which massively boosted engagement on the video.",
+        "why_it_worked": "The invite reward turned the comment section into an engagement engine: people came back to rewatch and share codes, boosting the video and creating a download-try-pay-or-re-engage loop.",
+        "results": "Drove the comment-section explosion on the 48M-view video; part of the flow that yielded 60K downloads and $12,500 in a day",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "UGC / Influencer",
+        "what_they_did": "He notes UGC and influencer marketing also work very well; recommends trying UGC and influencers if you have money, otherwise make content yourself (faceless or with yourself).",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid (costs a lot)",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "No pre-built personal audience; they built reach from scratch via TikTok content and warmed-up accounts.",
+    "content_strategy": "Faceless TikTok content replicating proven makeup trends, posted 1x/day initially then 4-6x/day after traction, scaled across ~7 accounts at peak posting 8-12 times a day.",
+    "paid_vs_organic": "Started fully organic (free). Recommends UGC/influencers (paid) if you have budget, organic faceless content if you don't.",
+    "referral_virality": "In-app invite reward: invite 3 friends for a free makeup look, which drove users to share codes in TikTok comments and re-engage, boosting video reach.",
+    "timeline": "Content validated the idea before building; MVP built quickly; 0 to 100K users in ~3 days; $800K total over one year",
+    "what_failed": "His ~10 prior apps failed because he built first and marketed after, getting no views or users.",
+    "lessons": "Do content first to validate demand before building; find ideas and validate them through TikTok comment sections; use faceless, easily replicable trends; post at volume across multiple warmed-up accounts; add anchor links once videos gain traction."
+  },
+  "growth_tactics": "Content-first validation, faceless trend replication at high volume, multi-account/multi-phone scaling, anchor links, and a 3-friend referral reward that supercharged TikTok engagement.",
+  "challenges": "Built ~10 apps that all failed with no users before changing approach. As revenue grew he had to shift from builder to business-owner mindset (expenses, cash flow, taxes).",
+  "outcome": "App reached top of the App Store, 2M users, ~70K paying customers, $800K total revenue, ~$15K/month, ~90% profit margins. He is now building other apps and writing philosophy books.",
+  "key_lessons": "Move first and adjust later; never wait for the perfect time; take action before you feel ready; you don't have to be passionate about or an expert in your niche to build a profitable 'capitalistic endeavor.'",
+  "notable_quotes": [
+    "Instead of just building another app, I studied Tik Tok.",
+    "From this video alone, he made 12.5K in sales in one day.",
+    "It would be to move first and adjust later. Never wait for the perfect time because there's no perfect time."
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-12-17",
+  "business_model_detail": "subscription ($9.99/week or $39.99/year)"
+}

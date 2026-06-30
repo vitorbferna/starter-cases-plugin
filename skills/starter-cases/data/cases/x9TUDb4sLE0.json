@@ -1,0 +1,104 @@
+{
+  "id": "x9TUDb4sLE0",
+  "title": "I Built a $1M SaaS 100% with No Code (Bubble)",
+  "url": "https://www.youtube.com/watch?v=x9TUDb4sLE0",
+  "business_name": "Faceless Video (Faceless.video)",
+  "founder_names": [
+    "Jacob",
+    "Alex"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Content creation / Social media automation",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1 million",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "non-technical / self-taught; built 100% with no-code (Bubble) plus APIs; backgrounds in music/marketing and filmmaking",
+  "tools_used": [
+    "Bubble",
+    "APIs",
+    "Twitter / X",
+    "SEO",
+    "ads",
+    "influencers"
+  ],
+  "summary": "Jacob (a self-taught no-code developer with a music-marketing background) and co-founder Alex built Faceless Video, a SaaS that fully automates faceless social media channels, on Bubble. After six failed ideas, this seventh hit $1M ARR in about 10 months, fully bootstrapped, with 1.1M+ users. Growth came from getting the storytelling/messaging right across ads, influencers, SEO, and organic content — with virality kicking in once the product spoke for itself.",
+  "idea_origin": "Alex kept getting viral faceless videos on his TikTok feed and wanted to make them himself but found consistency/ideation hard; he realized tech advances could automate it and brought it to Jacob, who turned it into a SaaS instead of an internal tool.",
+  "what_it_does": "Faceless Video automates faceless social media channels — the user provides only a channel topic, and the platform writes the content, creates the video, and posts it on the user's behalf every day on autopilot, generating thousands of videos daily.",
+  "customer_acquisition": {
+    "cold_start": "Their first advertisement was a Twitter thread they spent ~$200 on that got hundreds of thousands of views and 'instantly went viral.'",
+    "primary_channel": "Viral organic/word-of-mouth driven by product + messaging (kicked off by a paid Twitter thread)",
+    "channels": [
+      {
+        "channel": "Twitter / X thread (paid promotion)",
+        "what_they_did": "Ran their first ad as a Twitter thread with ~$200 spend.",
+        "why_it_worked": "Right storytelling/messaging around a novel product tapping an emerging trend; being first to market got noticed.",
+        "results": "Hundreds of thousands of views; instantly went viral",
+        "cost": "paid (~$200)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Influencers",
+        "what_they_did": "Did paid influencer collaborations; their biggest growth came when influencers who'd seen their ads started promoting Faceless.video on their own, unprompted, believing their audiences would like it.",
+        "why_it_worked": "A genuinely original product solving a pain point around an emerging trend made influencers promote it organically.",
+        "results": "Biggest growth source; unprompted organic influencer promotion",
+        "cost": "paid (collabs) + free (organic)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth",
+        "what_they_did": "Let the product speak for itself; tracked attribution where customers type 'friend.'",
+        "why_it_worked": "An original product that genuinely solves a pain point gets recommended.",
+        "results": "Consistently a top-five attribution source",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "Standard SEO as part of the marketing mix.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "time / paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Ads",
+        "what_they_did": "Ran ads as part of the mix to kickstart telling the product's story.",
+        "why_it_worked": "Low CAC viability matters for B2C; ads laid the foundation while virality did the rest.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Organic content",
+        "what_they_did": "Produced organic content as part of the mix.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "Storytelling-driven messaging across all channels (Jacob/Alex come from music-marketing and filmmaking backgrounds); centered on showing how they're different and how to tap an existing trend in a new way.",
+    "paid_vs_organic": "Mix of both — lay the foundation with paid (ads, influencer collabs, the $200 Twitter thread), but virality and word of mouth carry it once the product speaks for itself; for a low-CAC B2C app you need viral potential rather than heavy ad spend.",
+    "referral_virality": "Strong word of mouth (top-five attribution) and unprompted influencer promotion; virality designed in via novel product + emerging trend + aligned incentives.",
+    "timeline": "Bootstrapped to $1M ARR in about 10 months; MVP was just text-to-video for the first month.",
+    "what_failed": "Six prior SaaS ideas failed before Faceless; founder notes heavy ad spend isn't viable for a low-CAC B2C app (needs virality instead).",
+    "lessons": "For a B2C app you need viral potential and a low CAC — don't rely on heavy ad spend. Crack storytelling/messaging to sell. Be first to market on an emerging trend so people notice; let the product speak for itself so virality and word of mouth take over."
+  },
+  "growth_tactics": "Storytelling-led marketing across SEO, ads, influencers, and organic content, kickstarted by a ~$200 viral Twitter thread; being first-to-market on the faceless-video trend so influencers and word of mouth amplified it organically.",
+  "challenges": "Six failed SaaS ideas before this one; needing the product to be viral/low-CAC as a B2C app; scaling on Bubble (hit one scalability issue, fixed by Bubble support).",
+  "outcome": "Faceless Video hit over $1M ARR in ~10 months, fully bootstrapped, with 1.1M+ users signed up and thousands of videos generated daily (some with 1M+ views), still running 100% on Bubble.",
+  "key_lessons": "You don't need to code — no-code (Bubble) translates programming into plain English and handles scalability/security, and not knowing how to code can be an advantage. Fail fast (don't get attached to ideas), stay bootstrapped to build lean, pursue something you love, and leverage your existing skills (storytelling/marketing) as a competitive edge.",
+  "notable_quotes": [
+    "After six failed SAS ideas, my seventh made millions.",
+    "Our first advertisement for Faceless Video was a Twitter thread that we spent ... like 200 bucks on and we got hundreds of thousands of views and kind of instantly went viral.",
+    "virality happens when the product kind of speaks for itself and you have the proper messaging and all of the incentives are lined up"
+  ],
+  "domain": "Content & Creator Tools",
+  "published": "2025-06-14",
+  "business_model_detail": "subscription"
+}

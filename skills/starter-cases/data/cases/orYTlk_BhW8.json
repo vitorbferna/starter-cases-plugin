@@ -1,0 +1,87 @@
+{
+  "id": "orYTlk_BhW8",
+  "title": "I vibe coded a $12K/month mobile app (Stoppr Breakdown)",
+  "url": "https://www.youtube.com/watch?v=orYTlk_BhW8",
+  "business_name": "Stoppr",
+  "founder_names": [
+    "David Adia"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Health / Wellness (sugar cravings)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$12,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "non-technical; vibe-coded with AI; former quant trader (8 years)",
+  "tools_used": [
+    "Cursor",
+    "Figma",
+    "Figma MCP",
+    "RevenueCat",
+    "Mixpanel",
+    "Firebase",
+    "top yappers.com",
+    "LinkedIn.ai",
+    "Meta Ads",
+    "TikTok Spark Ads",
+    "Sensor Tower",
+    "Google Trends",
+    "screen.design",
+    "mobbin.com"
+  ],
+  "summary": "David Adia, a former quant trader from France, vibe-coded Stoppr — a mobile app to help women stop sugar cravings — by cloning a successful app called Quitter and switching the niche. In 5 months he reached $12K/month, 60,000 downloads, and ~900 paying customers, working mainly with French influencers.",
+  "idea_origin": "Inspired by indie hackers (Peter Levels, Thibault from Outrank, Jack of Post Bridge), he watched a YouTube podcast with the three teenage founders of Quitter who made $200K/month after 3 months. Envious, he downloaded Quitter, loved its onboarding, and decided to clone it into the un-served 'quit sugar' niche for women in France.",
+  "what_it_does": "A mobile subscription app for women (mostly Gen Z, ~13-25) to stop their sugar cravings, with weekly/monthly/yearly subscription plans and a trial.",
+  "customer_acquisition": {
+    "cold_start": "Validated demand via Google Trends (rising 'stop sugar' searches over 5 years) and content research on TikTok/Instagram (many women influencers talking about quitting sugar), then launched and worked mainly with French influencers since no one in France was doing it.",
+    "primary_channel": "Influencer marketing (French influencers)",
+    "channels": [
+      {
+        "channel": "Influencer marketing",
+        "what_they_did": "Worked mainly with French influencers; used top yappers.com (scrapes TikTok/Instagram/YouTube) to find exact profiles of influencers who worked with other apps before, collected their emails, and fed them into LinkedIn.ai for outreach.",
+        "why_it_worked": "No one in France was helping women quit sugar, so French influencers were an untapped, well-matched channel; targeting influencers who already promoted similar apps improves fit.",
+        "results": "Part of reaching 60,000 downloads / ~900 paying customers in 5 months",
+        "cost": "paid / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "TikTok Spark Ads",
+        "what_they_did": "Started running TikTok Spark Ads (boosting existing real videos) and Meta ads in the last week to increase views on current real videos.",
+        "why_it_worked": "Spark ads amplify the view count of authentic-looking real videos.",
+        "results": "~$100/month spend on TikTok Spark ads",
+        "cost": "paid (~$100/month)",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Paid ads (Meta)",
+        "what_they_did": "Began running ads on Meta in the last week.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; leveraged French influencers' audiences instead.",
+    "content_strategy": "Relies on influencer/real-video content amplified via TikTok Spark Ads.",
+    "paid_vs_organic": "Mix of influencer marketing plus recently-started paid TikTok Spark ads and Meta ads (~$100/month each).",
+    "referral_virality": null,
+    "timeline": "Built the MVP (1-to-1 clone) in ~2.5 weeks plus 1 week for Apple approval; reached $12K/month and 60,000 downloads in 5 months.",
+    "what_failed": null,
+    "lessons": "The fastest way to make money is a one-to-one copy of a very successful app — copy each screen and word — but change the niche so you're not taking their customers; validate with Google Trends and TikTok/Instagram content research before building."
+  },
+  "growth_tactics": "Clone a proven app's design and onboarding 1-to-1, switch the niche/region; validate via Sensor Tower (revenue), Google Trends, and content research; use influencer outreach tooling; amplify with Spark ads.",
+  "challenges": "Building the clone took ~1 month (now ~2 weeks with Figma MCP); standard app-store approval wait.",
+  "outcome": "$12,000/month, 60,000 downloads, ~900 paying customers in 5 months as a solo founder with a 35% profit margin; first month (from cloning the original app) made $5,000.",
+  "key_lessons": "Cloning a proven app and switching the niche is the fastest path to early revenue; validate demand with keyword/content research first; AI coding tools (Figma MCP, Cursor) keep cutting build time dramatically.",
+  "notable_quotes": [
+    "I cloned a very successful app, and first month of revenue, I made $5,000",
+    "Fastest way to make some money right now is to do one-to-one copy of a very successful app ... I changed black by pink, I replaced ideal content by sugar, and then done",
+    "I validated by keyword research and by content research on TikTok and Instagram"
+  ],
+  "domain": "Health & Fitness",
+  "published": "2025-10-30",
+  "business_model_detail": "subscription (weekly, monthly, yearly with trial)"
+}

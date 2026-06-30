@@ -1,0 +1,75 @@
+{
+  "id": "5u9u8yzPEpA",
+  "title": "He Made $10M with 3 iPhone Apps",
+  "url": "https://www.youtube.com/watch?v=5u9u8yzPEpA",
+  "business_name": "RizzGPT, Umax, Cal AI (and Apex)",
+  "founder_names": [
+    "Blake Anderson"
+  ],
+  "product_type": "Mobile App",
+  "niche": "AI / Consumer Apps (Dating, Self-Improvement, Health)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$10M+",
+    "period": "total to date",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "non-technical originally; taught himself to code with ChatGPT in 2023",
+  "tools_used": [
+    "ChatGPT",
+    "Figma",
+    "Cursor",
+    "React Native",
+    "Expo",
+    "Node.js",
+    "CapCut",
+    "Superwall",
+    "Mercury",
+    "Upwork"
+  ],
+  "summary": "Blake Anderson taught himself to code with ChatGPT in 2023 and built three AI iPhone apps - RizzGPT (~$2.5M ARR), Umax (~$5M/year) and Cal AI (~$1M/month) - totaling nearly $20M/year and over $10M to date. His core engine is content marketing: cheap influencer promos and internal UGC on TikTok and Instagram to funnel millions of views to consumer apps monetized via subscriptions.",
+  "idea_origin": "RizzGPT came from observing a clear problem - friends in fraternity group chats asking what to say to girls on dating apps. Umax came opportunistically: a heavily monetized niche (attractiveness/skincare/looksmaxxing) had no software solution. He finds ideas by deep-diving niches on social media and becoming the target demographic.",
+  "what_it_does": "RizzGPT is an AI dating assistant that helps people respond to matches; Umax helps people become more attractive (glow-up); Cal AI is a calorie/nutrition tracking app. All are AI-powered consumer subscription apps.",
+  "customer_acquisition": {
+    "cold_start": "After launching RizzGPT in July 2023, the first promos did almost nothing (a few downloads, a few bucks). The breakthrough: he found two underground/undiscovered creators and paid them $50 each ($100 total) for promo. Overnight that drove 5-10 million views total and 45,000 downloads in the first big day.",
+    "primary_channel": "Influencer marketing on TikTok/Instagram (paid micro-influencer promos) plus internal UGC",
+    "channels": [
+      {
+        "channel": "Influencer marketing (TikTok/Instagram)",
+        "what_they_did": "Found small/undiscovered creators making the most profitable content and paid them small amounts to promote the app. To reach hard-to-contact young creators, he joined a creator's hidden Discord and messaged every 10 minutes until they responded, and even DM'd creators' moms to get a contact.",
+        "why_it_worked": "Platform algorithms now push lots of views to new accounts to incentivize creators; creative persistence in contacting creators beats sending 10 DMs and giving up; content/distribution wins over product.",
+        "results": "$100 in promos drove 5-10M views, 45,000 downloads day one, 200,000 downloads in the week, 500,000 in the month; RizzGPT hit $80K MRR almost immediately, scaled to ~$250K MRR then settled $150-200K MRR.",
+        "cost": "paid (cheap - $50/creator)",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Internal UGC (user-generated content)",
+        "what_they_did": "He or hired creators make content (slideshows, faceless videos, talking-to-camera) using CapCut, posted to accounts branded around the app; ruthless iteration, doubling down on what produces profitable returns.",
+        "why_it_worked": "In-house organic content yields high profit margins (~50-80%) versus paid ads (0-30%); constant iteration finds winners.",
+        "results": "Internal UGC margins ~50-80%; influencer marketing 25-70%; paid ads 0-30%.",
+        "cost": "free/time (in-house) ",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Did not rely on a personal pre-built audience; leveraged other people's audiences via paid influencer promos and built app-branded content accounts.",
+    "content_strategy": "Heavy TikTok/Instagram content via influencer promos and internal UGC (slideshows + faceless + talking-head, made in CapCut); validate ideas through content before building; ruthless iteration and doubling down on winners.",
+    "paid_vs_organic": "Mix: cheap paid influencer marketing (25-70% margins) plus in-house organic UGC (50-80% margins) recommended over paid ads (0-30% margins) to stay profitable.",
+    "referral_virality": "Lower price points chosen partly so more users tell their friends (word-of-mouth) and to get positive social sentiment.",
+    "timeline": "Taught himself to code May-June 2023, launched RizzGPT July 2023; first big day after the $100 promo brought 45K downloads; reached $80K MRR 'from the jump'.",
+    "what_failed": "RizzGPT's first version was bad (no notifications, no reviews, messy design, terrible paywall) and early promos did nothing until he found the right cheap creators. He notes founders fail by DMing 10 influencers, getting no response, and quitting.",
+    "lessons": "Product is far less important than distribution and attention - get excited about the content game and validate ideas through content before building. Be relentless and creative contacting influencers. Use Superwall to split-test offers/price points. Use lower price points for more users and word-of-mouth. Create a sense of urgency."
+  },
+  "growth_tactics": "Cheap micro-influencer promos that ride new-account algorithm boosts; in-house UGC content machines; ruthless iteration; subscription monetization with Superwall price/placement split-testing; finding niches already monetized by physical products as a signal they convert.",
+  "challenges": "Started broke at parents' house borrowing grocery money; first app version was poor; difficulty contacting young creators; co-founder conflict at RizzGPT led him to leave (kept equity); Apple's ~15-20% (up to 30-33%) cut.",
+  "outcome": "Three apps doing nearly $20M/year combined, $10M+ to date; Umax ~$100K profit/month, Cal AI a few hundred thousand profit/month; now building Apex, an all-in-one self-improvement ecosystem.",
+  "key_lessons": "Distribution and attention beat product. Validate via content first. Be relentless/creative in marketing and iterate ruthlessly. Find niches already monetized by physical products. Create urgency. Think from first principles instead of following the crowd.",
+  "notable_quotes": [
+    "I taught myself to code with chat GPT and my apps have made over $10 million to date",
+    "I pay them each $50 for promo so $100 total and overnight 5 10 million views total 45,000 downloads in that first big day",
+    "product is just not as important as distribution as distribution and attention wins the game"
+  ],
+  "domain": "Health & Fitness",
+  "published": "2024-12-29",
+  "business_model_detail": "subscription"
+}

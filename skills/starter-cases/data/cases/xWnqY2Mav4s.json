@@ -1,0 +1,90 @@
+{
+  "id": "xWnqY2Mav4s",
+  "title": "I Built Two Apps That Make $120K/Month",
+  "url": "https://www.youtube.com/watch?v=xWnqY2Mav4s",
+  "business_name": "CardStock (and Scanemon)",
+  "founder_names": [
+    "Kyle Fowler"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Hobbies / Collectibles (sports & Pokémon card scanning)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$120,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Technical; loved coding from a young age, did coding camps and an iOS course, learned via Stack Overflow. Built first app in Swift/SwiftUI; built second app largely with Cursor's AI agent.",
+  "tools_used": [
+    "Swift",
+    "SwiftUI",
+    "Core Data",
+    "RevenueCat",
+    "AWS EC2",
+    "Cursor",
+    "Codex (ChatGPT)",
+    "Notion",
+    "Slack",
+    "Framer",
+    "Claude",
+    "Supabase",
+    "Railway",
+    "Code Rabbit",
+    "WhisperFlow",
+    "Granola",
+    "Superwall"
+  ],
+  "summary": "Kyle Fowler built CardStock, a sports-card value scanner, and Scanemon, the same concept for Pokémon cards, both from his own hobby of collecting cards. Together the two apps make over $120K/month ($1.5M/year). His method is to build apps that solve his own personal problems and market them with TikTok slideshows.",
+  "idea_origin": "Kyle collected cards since childhood and wanted to catalog and sort his collection but realized he'd have no way to identify a card without physically holding it. He searched the App Store, found no app for it, and decided to build one to solve his own problem.",
+  "what_it_does": "CardStock lets collectors use their phone camera to identify a sports card, find its market value (including recent sales), add cards to a collection, and track value over time. Scanemon is the same product for Pokémon cards.",
+  "customer_acquisition": {
+    "cold_start": "Kyle finished building CardStock and posted a Reddit update post announcing he had completed it. He got his first downloads pretty much immediately from that post.",
+    "primary_channel": "TikTok slideshows (distributed at scale via creator platform 'noise')",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Posted an update on Reddit announcing CardStock was completed (after starting the build in winter 2019).",
+        "why_it_worked": "Reached an existing community of card collectors interested in the tool.",
+        "results": "Got first downloads 'pretty quick immediately'",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "TikTok content (slideshows)",
+        "what_they_did": "Create simple, repeatable TikTok slideshow content: come up with a format, find out what converts and what gets views, and balance the two to drive downloads. Can start with TikToks on your own account or a few accounts to validate before scaling.",
+        "why_it_worked": "Slideshows are very simple and repeatable; if it's the only marketing channel, attribution is easy.",
+        "results": "CardStock ~13,000 downloads/month; Scanemon ~16,000 new customers/month",
+        "cost": "time investment (organic) / paid via creator platform",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid creator distribution (noise platform)",
+        "what_they_did": "Use 'noise', a platform that distributes TikTok slideshows to creators — creators receive a template to post and you pay per the number of views they get.",
+        "why_it_worked": "Scales the proven slideshow format across many creator accounts.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": "TikTok slideshows with a repeatable format optimized for views and conversion, posted on own accounts and distributed via creators.",
+    "paid_vs_organic": "Recommends starting organic on your own TikTok account(s) to validate, then scaling via paid creator distribution (noise).",
+    "referral_virality": null,
+    "timeline": "CardStock: started building winter 2019, ~6 months idea to completion (with a 3-month gap), first downloads immediately after Reddit post. Scanemon: MVP built in a day with Cursor in 2025.",
+    "what_failed": null,
+    "lessons": "Pick one repeatable content format, find the balance of what converts and what gets views, and lean into it. People are usually happy to help and share information — don't be afraid to reach out."
+  },
+  "growth_tactics": "Build apps from personal hobbies/problems, monetize with Superwall or RevenueCat, and drive downloads with repeatable TikTok slideshows scaled through creator distribution.",
+  "challenges": "WhatsApp-style infra cost concerns were not an issue here; main challenge was that success is never guaranteed even with experience. Needed a back-end server (AWS EC2) for the card database.",
+  "outcome": "CardStock: ~15,000 active subscriptions, ~$75K MRR, ~13,000 downloads/month. Scanemon (launched 2024/2025): ~3,400 active subscriptions, ~$17K MRR, ~16,000 new customers/month. Combined >$120K/month, >$1M/year.",
+  "key_lessons": "Build for your own hobbies and problems — if you solve a problem for yourself, others likely have it too. Don't overthink it; AI makes building easy now. People love to share how they succeeded, so ask for help.",
+  "notable_quotes": [
+    "If you don't have problems in your life that you realize you're doing some slow arduous task that's repetitive, you are not paying attention.",
+    "We've had so much success with TikTok slideshows. They're very simple, they're very repeatable.",
+    "People are usually happy to help and share information."
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2026-06-07",
+  "business_model_detail": "subscription"
+}

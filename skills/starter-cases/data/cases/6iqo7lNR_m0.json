@@ -1,0 +1,85 @@
+{
+  "id": "6iqo7lNR_m0",
+  "title": "I Built This $5M/Year Business From A Van",
+  "url": "https://www.youtube.com/watch?v=6iqo7lNR_m0",
+  "business_name": "Van Man",
+  "founder_names": [
+    "Jeremy"
+  ],
+  "product_type": "E-commerce",
+  "niche": "Health / Personal Care (natural hygiene products)",
+  "business_model": "One-time / Product sales",
+  "revenue": {
+    "amount": "$5,000,000",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "non-technical; previously tried tech startups; generalist",
+  "tools_used": [
+    "Shopify",
+    "Twitter/X",
+    "Instagram",
+    "Email marketing"
+  ],
+  "summary": "Jeremy ('Van Man') built a natural-hygiene-products e-commerce business (toothpaste, tallow balms) to over $5M/year, starting while living in a $2,000 van. He grew an audience on Twitter by documenting his health/anti-fluoride journey, then launched products to that community — selling out the first tooth powder in ~20 minutes. His main growth engine is controversial/meme marketing on Instagram plus email and a high (~40%) repeat-customer rate.",
+  "idea_origin": "Down on his luck, Jeremy sold his belongings, quit his job, and bought a $2,000 van. Posting on his 'Van Man' Twitter about health and anti-fluoride, he swore off toothpaste and started brushing with baking soda, then adding ingredients to it — documenting it on Twitter where followers wanted to try it, revealing a product opportunity. A clip of Arnold Schwarzenegger inspired adding eggshell powder.",
+  "what_it_does": "Van Man sells natural alternatives to everyday hygiene products — handmade tallow honey balm, mint bone toothpaste/tooth powder, deodorant, mouthwash, hair oil, with soap and food products planned. Everything is handmade and shipped from a San Diego warehouse (~500-600 orders/day). Most products are under $20.",
+  "customer_acquisition": {
+    "cold_start": "He built an audience on his 'Van Man' Twitter by documenting his health/anti-fluoride journey and experiments (brushing with baking soda, adding ingredients). Followers said 'I'll try that', so when he launched the eggshell tooth powder on Shopify it sold ~100 units and was mostly sold out within ~20 minutes — selling to the existing animal-based/anti-fluoride community he was already part of.",
+    "primary_channel": "Controversial / meme marketing on Instagram (plus founder audience)",
+    "channels": [
+      {
+        "channel": "Existing Twitter/X audience & community",
+        "what_they_did": "Documented his journey and product experiments on his Van Man Twitter; the community (sharing the animal-based/anti-fluoride 'paradigm') effectively taught him the knowledge and then bought the products he made from it.",
+        "why_it_worked": "The audience already believed in the underlying worldview (e.g. 'of course eggshells are good for you'), so they were pre-sold; 'the customers taught me this knowledge and then I gave them this product.'",
+        "results": "First tooth powder: ~100 units, mostly sold out in ~20 minutes; first month ~$5,000",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Controversial / meme marketing (Instagram)",
+        "what_they_did": "Posts the most divisive content on Instagram to generate comments/traction, which gets shared and surfaced to everybody. Does meme marketing — e.g. a picture of Mel Gibson talking to Mark Wahlberg (tied to a fresh UFC fight) with his own voiceover text, taking current events and relating them back to a product. Stays perpetually online, browsing 3-4 days to find a good thing to post, then sits in the comments for hours after posting.",
+        "why_it_worked": "Divisive posts generate comments and traction that the Instagram algorithm surfaces and people share; recognizable faces/current events make memes relatable and shareable; being perpetually online catches trends while fresh.",
+        "results": "Sales 'go nuts' / spike within minutes of a good post; helped scale from $5,000/month to $500,000/month",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email marketing",
+        "what_they_did": "Used email marketing, which performed much better than he expected.",
+        "why_it_worked": null,
+        "results": "'a lot better than I thought'",
+        "cost": null,
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Word of mouth / organic sharing",
+        "what_they_did": "The hero tallow honey balm got rave reviews and customers kept sharing it organically for no money because they loved it.",
+        "why_it_worked": "A standout product that customers love drives free organic sharing.",
+        "results": "~40% of customers come back (high repeat rate)",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes — built the 'Van Man' Twitter audience/community (animal-based, anti-fluoride) by documenting his van life and health journey, then sold products into that aligned community.",
+    "content_strategy": "Perpetually online; divisive/controversial posts and meme marketing on Instagram tied to current events (e.g. UFC fights); spends days finding a good meme, then engages in comments for hours; also email marketing.",
+    "paid_vs_organic": "Primarily organic (audience, viral/meme posts, word of mouth, email); recommends testing ads when starting (advises beginners to test ads on Etsy products).",
+    "referral_virality": "Strong organic sharing — customers share the tallow honey balm for free because they love it; ~40% repeat-purchase rate.",
+    "timeline": "First month ~$5,000; first tooth powder sold out in ~20 minutes; reached a first million-dollar month; over $5M last year.",
+    "what_failed": null,
+    "lessons": "Get good at marketing and the sales 'just go nuts'. Meme/controversial marketing requires being perpetually online and tying fresh current events back to your product. Don't delegate community engagement — it's how you get the pulse of customers. For beginners: Etsy is the best place to start (browse for product ideas, put your spin on it, sell back on Etsy) and always be testing ads to find a winner."
+  },
+  "growth_tactics": "Build an aligned audience/community, then launch products to it; controversial/meme marketing on Instagram tied to current events; email marketing; expand product line within the bathroom/hygiene category to raise average order value and lifetime value; obsessive customer service driving ~40% repeat rate.",
+  "challenges": "Started broke and down on his luck living in a $2,000 van; grueling handmade production (12-hour days, hands sore from spooning tallow); low early margins because everything made slowly in small batches before buying in bulk and getting help.",
+  "outcome": "Over $5M in revenue last year (scaled from $5,000/month to $500,000/month), ~500-600 handmade orders/day shipped from a San Diego warehouse, ~40% repeat customers; vision to vertically integrate (own cows/bison/bee farm, sell meat/milk/eggs).",
+  "key_lessons": "Get good at marketing — the sales follow. Build for a community that shares your worldview. Raise average order value by expanding the product line. Never accept a mediocre life; keep testing and never give up after a few failures.",
+  "notable_quotes": [
+    "getting good good at marketing the sales just go nuts",
+    "the customers taught me this knowledge and then I gave them this product",
+    "I think Etsy is the best place to start you could browse on Etsy for product ideas put your own spin on it and sell it right back on Etsy"
+  ],
+  "domain": "Health & Fitness",
+  "published": "2024-03-23",
+  "business_model_detail": "e-commerce (physical product sales)"
+}

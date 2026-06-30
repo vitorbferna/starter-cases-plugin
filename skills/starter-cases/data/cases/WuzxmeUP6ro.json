@@ -1,0 +1,107 @@
+{
+  "id": "WuzxmeUP6ro",
+  "title": "How I Built It: $37K/Month Notion App",
+  "url": "https://www.youtube.com/watch?v=WuzxmeUP6ro",
+  "business_name": "NoteForms",
+  "founder_names": [
+    "Julian"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Productivity",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$37,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Technical — software engineer who worked at AWS, has coded with the same PHP/Laravel stack for ~10 years",
+  "tools_used": [
+    "Laravel",
+    "PHP",
+    "Vue/Nuxt",
+    "PostgreSQL",
+    "AWS",
+    "Amplitude",
+    "Crisp",
+    "Sentry",
+    "Featurebase",
+    "Cursor"
+  ],
+  "summary": "Julian, a software engineer, built NoteForms (a form builder for Notion users) as an MVP in 6 days after Notion released its API. He grew it to close to 100K registered users and ~$37K/month by spamming Notion communities and building a viral sharing loop, all while keeping his 9-to-5 at first.",
+  "idea_origin": "Julian had been a Notion user for 2-3 years. When Notion released its public API, he decided to copy a feature (forms) that competitor Airtable had, building it for the existing Notion community.",
+  "what_it_does": "NoteForms is a form builder for Notion users — you build forms, embed/share them, and responses sync to Notion. Close to 100K registered users.",
+  "customer_acquisition": {
+    "cold_start": "After publishing the MVP, Julian spammed all the Notion-related communities he could find online — primarily the Notion subreddit and Notion Facebook groups. Because the product was brand new and entirely free (no monetization), community members tolerated the self-promotion, which got him a lot of users quickly.",
+    "primary_channel": "Notion communities (Reddit + Facebook groups), reinforced by a built-in viral sharing loop",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Posted the new product in the Notion subreddit and other relevant subreddits dedicated to Notion fans.",
+        "why_it_worked": "The product was brand new and entirely free with no monetization, so communities that normally dislike promotional links were okay with it.",
+        "results": "Got quite a lot of users pretty fast",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Facebook groups",
+        "what_they_did": "Posted in the many active Facebook groups around Notion and related topics.",
+        "why_it_worked": "Facebook groups are super alive and exist for every niche; free new product was welcomed.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Twitter",
+        "what_they_did": "Tweeted about the product; to overcome the cold-start, found and genuinely interacted with people he related to/admired until they recognized him and engaged back.",
+        "why_it_worked": "Genuine interaction with relevant people over time builds recognition and followers.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Viral sharing loop",
+        "what_they_did": "Since the product is a form builder, users share their forms / embed them on websites, exposing the product to every form respondent via a link back to NoteForms.",
+        "why_it_worked": "The more users you have, the more people see your product, which gets you more users — a self-reinforcing loop baked into the core product.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Did a Product Hunt launch for NoteForms.",
+        "why_it_worked": null,
+        "results": "More eyes and a backlink, but he didn't get a single sale from the launch",
+        "cost": "free / time investment",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Paid ads (Google)",
+        "what_they_did": "Runs Google Ads (only channel he knows).",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "paid — ~$3K/month",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Leveraged Notion's existing huge community (subreddit, Facebook groups) rather than building his own audience — building on an existing platform meant he didn't have to build a community from scratch.",
+    "content_strategy": null,
+    "paid_vs_organic": "Primarily organic (community posting + viral loop) early on; later adds ~$3K/month in Google Ads.",
+    "referral_virality": "Strong built-in viral loop: every form built is shared/embedded with a link back to NoteForms, so growth compounds with the user base — similar to a Product Hunt 'badge'.",
+    "timeline": "MVP built in 6 days; got users fast via community spam; first paid subscriber came the night he flipped the switch on the subscription system (after reaching ~1,000 users).",
+    "what_failed": "Product Hunt launch — got traffic and a backlink but not a single sale, which he considers overrated.",
+    "lessons": "Build on an existing platform with a community so you don't have to build distribution from scratch. Spam relevant niche communities (Reddit, Facebook groups) — being free and new helps. Engineer a viral sharing loop into the product itself. Launch as early as possible and talk to as many people as you can."
+  },
+  "growth_tactics": "Built on top of Notion to inherit its community; viral form-sharing loop; iterating only on features users explicitly requested; experimenting with price increases and adding higher-tier plans.",
+  "challenges": "Twitter cold-start problem; doing all customer support alone for the first year (messages at night waking him up) before hiring help and adding an AI chatbot; pricing decisions.",
+  "outcome": "Close to 100K registered users and ~$37K/month; Julian is a solopreneur making a doctor's salary with a small team (3 full-time + 1 part-time).",
+  "key_lessons": "Bias for action — just start and launch a simple MVP rather than overthinking. Don't be shy; talk about your product to as many people as possible. Build features customers actually ask for. Recurring subscription revenue is easier and more valuable than one-time ($50/month is easier to sell than $500 once).",
+  "notable_quotes": [
+    "I just spent 6 days working on it creating like a small MVP and now we are close to 37k of monthly recurring revenue.",
+    "I published the projects and then I just spammed all the notion related communities I could find online.",
+    "selling something for $50 per month is much easier than selling one thing for $500 one time"
+  ],
+  "domain": "Productivity",
+  "published": "2024-11-07",
+  "business_model_detail": "subscription"
+}

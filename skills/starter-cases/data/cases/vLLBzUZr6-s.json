@@ -1,0 +1,70 @@
+{
+  "id": "vLLBzUZr6-s",
+  "title": "My Apps Make $4.5M/Year With $0 Marketing",
+  "url": "https://www.youtube.com/watch?v=vLLBzUZr6-s",
+  "business_name": "Kaching (Kaching Bundles and others)",
+  "founder_names": [
+    "Ericas"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "E-commerce / Shopify apps (discounts & upsells)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$4.5M",
+    "period": "year",
+    "type": "ARR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical; designer turned entrepreneur; builds with a developer co-founder",
+  "tools_used": [
+    "Slack",
+    "Intercom",
+    "features.vote",
+    "Linear",
+    "Mantle"
+  ],
+  "summary": "Ericas, a Lithuanian designer turned entrepreneur living in Paris, builds Shopify apps (Kaching Bundles and others) with a co-founder, reaching $4.5M ARR at 90% profitability since launching in 2022. Almost all growth comes from App Store organic ranking driven by five-star reviews — with $0 spent on marketing.",
+  "idea_origin": "While freelancing and building a landing page for a startup client, he stumbled on the Shopify Partners page and saw that top 25% Shopify app developers make almost $300K/year. With his Shopify experience, he decided to build apps in the ecosystem, targeting easy-to-build, broad-market, low-competition ideas.",
+  "what_it_does": "A suite of Shopify apps in the discount category to increase merchants' average order value: Kaching Bundles, Kaching Post Purchase Upsell, Kaching Pop-up Upsell, and Kaching Cart Drawer Upsell.",
+  "customer_acquisition": {
+    "cold_start": "Manually onboarded as many users as possible — went to all communities, his clients, and friends using Shopify and asked them to install and try the app. Made the app free to maximize installs, which drove reviews, which drove ranking and revenue.",
+    "primary_channel": "Shopify App Store organic ranking driven by five-star reviews",
+    "channels": [
+      {
+        "channel": "App Store organic / reviews engine",
+        "what_they_did": "Made the app free to reduce install friction and maximize installs -> more installs convert to more reviews -> reviews drive App Store ranking and revenue. Optimized all processes toward getting five-star reviews: in-product review asks, monthly emails showing how much revenue the app generated for the merchant (with a review ask), and especially top-notch 24/7 technical customer support (~95% of reviews come from support). Introduced a gamified bonus system for support agents (monthly leaderboard, raffles, 'persuader of the month' based on review-ask conversion rate).",
+        "why_it_worked": "On a marketplace there's a built-in customer base; five-star reviews drive organic ranking and trust, creating a self-reinforcing loop with zero ad spend. Technical support that fixes code earns reviews and prevents one-star reviews.",
+        "results": "$4.5M ARR / $400K+ MRR (Kaching Bundles ~400K MRR) with almost $0 marketing; 400M+ in additional revenue generated for merchants since Aug 2022.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Communities (validation + manual onboarding)",
+        "what_they_did": "Joined drop shipper Discord communities and e-commerce Facebook groups; posted a screenshot of his not-yet-published app design which got 100+ likes and comments asking where to download it. Used these communities and his client base to drive initial manual installs.",
+        "why_it_worked": "Validated demand before building and provided the first wave of installs/reviews to seed the ranking engine.",
+        "results": "A Facebook post of the unreleased app design got 100+ likes and many comments asking to download it.",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Leveraged his existing freelance client base (Shopify store owners) for initial installs; no large personal audience.",
+    "content_strategy": null,
+    "paid_vs_organic": "Essentially 100% organic — almost $0 on marketing; growth from App Store ranking and reviews.",
+    "referral_virality": "Reviews loop acts as a flywheel (installs -> reviews -> ranking -> installs); refunds with no questions asked to avoid one-star reviews.",
+    "timeline": "Launched August 2022; reached $4.5M ARR in about two years.",
+    "what_failed": null,
+    "lessons": "Build on a marketplace for a built-in customer base and free distribution. Launch free to maximize installs and reviews. Make customer support world-class and review-focused (gamify it) — most reviews come from support. Grandfather existing free users and monetize only new users when introducing pricing."
+  },
+  "growth_tactics": "Launch each new app free, then grandfather existing users and monetize only new ones; tiered usage-based pricing; full refunds no-questions-asked to protect ratings; gamified review system for support team; build on an emerging marketplace early (e.g., monday.com) for less competition.",
+  "challenges": "Started as a designer earning $2/hour; non-technical (needed a developer co-founder); Shopify ecosystem is now mature/competitive.",
+  "outcome": "$4.5M ARR, ~90% profit margin; 5 apps; 400M+ in merchant revenue generated; growing toward 10M.",
+  "key_lessons": "Build on platforms/marketplaces for built-in distribution and customers. Find a co-founder (selling them on your unfair advantages). Reviews + great support are the growth engine. Start with two people (designer + developer) doing support yourselves to learn customer pain.",
+  "notable_quotes": [
+    "My Shopify app, Kaching Bundles, is currently making me $4.5 million a year, and we spend almost zero dollars on marketing.",
+    "I think around 95% of our reviews for our apps come from customer support.",
+    "I always launch it for free because it reduces friction of installs and as soon as I start getting organic installs, I grandfather all of the users."
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2025-04-19",
+  "business_model_detail": "subscription (tiered, usage-based)"
+}

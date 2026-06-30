@@ -1,0 +1,88 @@
+{
+  "id": "GFnBp8lMIf4",
+  "title": "9 Things That Make Me $1.8M/Year",
+  "url": "https://www.youtube.com/watch?v=GFnBp8lMIf4",
+  "business_name": "Starter Story",
+  "founder_names": [
+    "Pat Walls"
+  ],
+  "product_type": "Content / Media",
+  "niche": "Entrepreneurship / Business Education",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$1.8M",
+    "period": "year",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "can code; built the business himself, started as a side hustle while working a 9-5",
+  "tools_used": [
+    "Loom",
+    "Stripe",
+    "Klaviyo",
+    "Reddit",
+    "YouTube",
+    "Deep Work (book)",
+    "MacBook Pro 16-inch"
+  ],
+  "summary": "Pat Walls, founder of Starter Story, walks through 9 tools and habits he uses to run his ~$1.8M/year content and education business. He highlights Loom, email marketing with Klaviyo, Reddit for first customers, and YouTube as the most essential growth lever. The video doubles as a personal/product tour rather than a single business origin story.",
+  "idea_origin": "Created Starter Story website expecting mass success but no one showed up; he then had to figure out how to get customers.",
+  "what_it_does": "Starter Story is a library of case studies, ideas and a community/academy that teaches people how to build businesses; it monetizes via subscriptions, an academy/community, newsletter sponsorships and YouTube.",
+  "customer_acquisition": {
+    "cold_start": "After launching the Starter Story website nobody showed up. After a few months of trying to figure out customer acquisition, he made one post on Reddit that went semi-viral (~400 upvotes), which led to about 1,000 people signing up for his email list, and that led to his first customers and first audience.",
+    "primary_channel": "YouTube (described as the most essential thing in Starter Story's business) plus Reddit for the original 0->1 and email marketing for monetization",
+    "channels": [
+      {
+        "channel": "Reddit",
+        "what_they_did": "Made a single post on Reddit that secretly showed off the startup; advice is to go to relevant subreddits, sort by top posts, and look for posts that subtly show off a startup, and to keep trying after early failures.",
+        "why_it_worked": "Reddit is one of the biggest platforms in the world and a good place for first customers; but redditors hate spam and can smell solicitation, so the post had to provide value rather than be promotional.",
+        "results": "One post got ~400 upvotes and led to ~1,000 email signups and the first customers/audience.",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "YouTube",
+        "what_they_did": "Built a YouTube channel that hit 100,000 subscribers in 2024; uses it as the primary distribution channel for the business.",
+        "why_it_worked": "Distribution beats product; real people watch and you build a relationship that can change your life; algorithm/platform reach.",
+        "results": "100,000 YouTube subscriber plaque in 2024.",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Email",
+        "what_they_did": "Uses Klaviyo for email and SMS marketing to a list of 250,000-300,000 people; runs welcome sequences (5 emails telling a story) and abandoned-checkout flows with reminders and discounts.",
+        "why_it_worked": "Email flows/sequences are underrated; all businesses that make a lot of money do this; cheap relative to revenue generated.",
+        "results": "List of 250k-300k; spends ~$4,000/month on Klaviyo; email generates roughly $80,000-$120,000/month.",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Loom (sales / pre-orders)",
+        "what_they_did": "Recorded a 5-minute Loom video walking through his Klaviyo email flows for Peter Levels; turned the recording into a product with a Stripe payment link sold online.",
+        "why_it_worked": "Packaged valuable expertise into a quick video product; existing reputation/network (Peter Levels).",
+        "results": "Made $220,000 in one day from pre-orders off a 5-minute Loom video.",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "By the time of this video he had a large pre-built audience (100k YouTube subs, 250k-300k email list) used to monetize products; the original audience was built from Reddit + email.",
+    "content_strategy": "YouTube videos as core distribution; email storytelling sequences; long-form content/case studies on the site.",
+    "paid_vs_organic": "Largely organic (Reddit, YouTube); paid spend is on email tooling (~$4k/mo Klaviyo) rather than ads.",
+    "referral_virality": null,
+    "timeline": "Built the business over 365 days while working a full-time job before quitting; Reddit post came after a few months of the site getting no traction.",
+    "what_failed": "Initial website launch got zero traction; no one showed up for months until the Reddit post.",
+    "lessons": "It doesn't matter how good your product is; it's about distribution. Get your first customers on Reddit by providing value (not spam) and keep trying. Implement an email marketing strategy with welcome and abandoned-cart flows. YouTube is one of the best distribution channels."
+  },
+  "growth_tactics": "Distribution-first mindset: YouTube channel growth, Reddit for first customers, email flows for retention/monetization, packaging expertise into quick-to-sell products (Loom + Stripe).",
+  "challenges": "Initial product launch failed to get any traction; personal struggles with caffeine and nicotine addiction; building while holding a 9-5.",
+  "outcome": "Starter Story makes over $1M/year (~$1.8M referenced in title); 100k+ YouTube subscribers; large email list generating $80k-$120k/month.",
+  "key_lessons": "Distribution matters more than product. Use deep work to build a business while employed. Implement email marketing. Reddit and YouTube are top channels for getting customers.",
+  "notable_quotes": [
+    "it doesn't matter what product you build it doesn't matter how good your product is it is about the distribution of your product",
+    "I created the strip payment link we put it online and it made $220,000 in one day just from pre-orders",
+    "one of the best ways to get the first customers for your startup"
+  ],
+  "domain": "Education",
+  "published": "2024-10-21",
+  "business_model_detail": "subscription / community / newsletter sponsorship"
+}

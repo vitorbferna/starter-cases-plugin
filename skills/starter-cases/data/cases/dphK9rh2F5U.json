@@ -1,0 +1,92 @@
+{
+  "id": "dphK9rh2F5U",
+  "title": "I Make $1M/Month From Bed",
+  "url": "https://www.youtube.com/watch?v=dphK9rh2F5U",
+  "business_name": "Sheets & Giggles",
+  "founder_names": [
+    "Colin"
+  ],
+  "product_type": "E-commerce",
+  "niche": "Home goods / Bedding (eucalyptus bed sheets)",
+  "business_model": "One-time / Product sales",
+  "revenue": {
+    "amount": "$1.2M",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "team",
+  "technical_background": "Non-technical founder; prior experience at a DTC company and a wearable tech Kickstarter; writes own copy",
+  "tools_used": [
+    "Shopify",
+    "Amazon",
+    "Google Analytics",
+    "Google AdWords",
+    "Rebuy",
+    "AfterSell",
+    "Okendo",
+    "SiteGPT",
+    "Stock IM",
+    "DALL-E",
+    "ChatGPT"
+  ],
+  "summary": "Colin founded Sheets & Giggles, a direct-to-consumer brand selling eucalyptus bed sheets and bedding. Starting with a Kickstarter campaign that raised $284,000, the company hit its first $1.2M month about 25 months after shipping its first box.",
+  "idea_origin": "After being fired twice and laid off once, Colin wanted to build a DTC brand. He wrote his business model before knowing the product, choosing 'founder market fit' (a business fitting his existing skills) over chasing a specific problem, and landed on bed sheets as a big-space product he could be proud of.",
+  "what_it_does": "Sells bed sheets, comforters, duvet covers, pillowcases, throw blankets, pillows, crib sheets, mattress protectors, and mattresses, mostly through sheetsgiggles.com (Shopify) and Amazon, roughly 80-90% Shopify vs 10-20% Amazon.",
+  "customer_acquisition": {
+    "cold_start": "Validated by selling before building: captured 11,000 emails (46% email-capture rate) via a signup form promising the best launch price ($69 vs $100 retail). Surveyed those subscribers on colors and pricing to make them emotionally invested co-builders, then converted them in a Kickstarter/crowdfunding launch.",
+    "primary_channel": "Crowdfunding launch fueled by a pre-built email list, then sustained by paid ads and podcast/YouTube sponsorships",
+    "channels": [
+      {
+        "channel": "Email list + Crowdfunding launch",
+        "what_they_did": "Built a pre-launch email list of 11,000 (46% capture) by selling a wireframe/idea with a locked-in launch discount; sent surveys to involve subscribers; engineered a crowdfunding campaign aiming for 30% of goal on day one. Wrote highly differentiated, personal email copy himself.",
+        "why_it_worked": "Email list converted at 45% (vs assumed 3%) because the content was 'so different than any email they'd ever gotten'; getting people emotionally invested made them buy and share",
+        "results": "11,000 emails at 46% capture; 450 customers at ~$100 AOV; $45,000 on day one; snowballed into a $284,000 campaign",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads (Facebook, Instagram, Google, Amazon)",
+        "what_they_did": "Runs Facebook, Instagram, Google, and Amazon ads as ongoing acquisition.",
+        "why_it_worked": "These channels 'have worked for years and continue to work'",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Podcast & YouTube sponsorships",
+        "what_they_did": "Sponsors podcasts and YouTube channels that Colin personally loves and watches, then builds brand-voice landing pages with inside jokes tailored to that audience.",
+        "why_it_worked": "If the founder loves a podcast/YouTuber, the audience is likely like the founder and resonates with the brand; tailored landing pages convert at insanely high rates vs other pages",
+        "results": "Conversion rate on tailored landing pages 'is insane versus every other page on our website'",
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Personal engagement / Word of mouth",
+        "what_they_did": "Answered every social media comment, customer-care email, and wrote every word of copy personally for years; used friends as models to convey authentic chemistry; deliberately polarizing brand voice.",
+        "why_it_worked": "One-on-one connection with thousands of people built loyalty and shareability; you can't fake friendship/chemistry",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Built an 11,000-person email list before launch and leveraged it for a $284,000 crowdfunding campaign",
+    "content_strategy": "Highly personal, differentiated email copy and brand-voice content; founder wrote all copy for years; used friends as models for authentic feel",
+    "paid_vs_organic": "Mix of paid (Facebook, Instagram, Google, Amazon ads, podcast/YouTube sponsorships) anchored by an organic pre-launch email list; recommends sponsoring media you personally love",
+    "referral_virality": "Made subscribers emotionally invested so they'd share the product; SiteGPT chatbot offers a discount code (AI) during good conversations as a sales/referral mechanism",
+    "timeline": "Incorporated Oct 2017, shipped first box Oct 2018, first $1.2M month ~25 months later (Nov 2020)",
+    "what_failed": null,
+    "lessons": "Sell before you build (sell a wireframe, idea, or signup form). Engineer crowdfunding math: aim for ~30% of goal on day one, which needs ~10,000 emails. Engage personally and granularly with customers. Pick founder market fit over a problem; build business model first, product second."
+  },
+  "growth_tactics": "Crowdfunding launch math (30% of goal day one); upsells via Rebuy (in-cart) and AfterSell (post-purchase); reviews via Okendo; SiteGPT AI chatbot cut customer-care tickets ~30% and offers discount codes; strong brand-name rules (spellable/sharable/memorable, denotes the product, good SEO, .com).",
+  "challenges": "Bedding is a crowded and boring space; founder had been fired twice and laid off once before starting; blank-page problem in copywriting (has ADHD).",
+  "outcome": "First $1.2M month in Nov 2020; expanded to 7 sizes, 17 colors, hundreds of SKUs, shipping 100+ mattresses every day; ~40 people touch the business daily.",
+  "key_lessons": "Find founder market fit (business that fits your skills) over a problem. Build business model first, product second. Sell before you build. Engage with customers extremely personally. Differentiate by being polarizing - be something for someone rather than everything for everyone.",
+  "notable_quotes": [
+    "My advice to everyone is to sell before you build.",
+    "Instead of finding a problem find what I call founder market fit which is the business that fits the best within your existing skill sets.",
+    "If you're not pissing like at least 20% of people off you're probably not doing it right."
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2024-05-12",
+  "business_model_detail": "one-time (direct-to-consumer product sales)"
+}

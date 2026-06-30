@@ -1,0 +1,78 @@
+{
+  "id": "47QXbPGyzBI",
+  "title": "I Made $500K From 8 Different Income Streams",
+  "url": "https://www.youtube.com/watch?v=47QXbPGyzBI",
+  "business_name": null,
+  "founder_names": [
+    "Florin Pop"
+  ],
+  "product_type": "Other",
+  "niche": "Developer tools / education (audience: developers)",
+  "business_model": "Mixed / Multiple streams",
+  "revenue": {
+    "amount": "$500,000",
+    "period": "6 years",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "Developer; learned to code in high school, freelanced, worked as a developer for 2 years",
+  "tools_used": [
+    "Next.js",
+    "Supabase",
+    "Vercel",
+    "Beehiiv",
+    "ChatGPT"
+  ],
+  "summary": "Florin Pop is a developer and content creator who built a portfolio of online projects that together made over $500,000 in 6 years. Instead of betting on one big idea, he stacked smaller wins (a $180K+ course, a SaaS sold for $50K, $100K+ YouTube, freelancing, an ebook, consulting) all serving the developer niche. His advice centers on a build-ship-feedback-monetize-decide loop.",
+  "idea_origin": "After burning out chasing one perfect, fast-money idea repeatedly, he shifted to a portfolio mindset of building multiple smaller projects that support each other within one niche.",
+  "what_it_does": "A diversified portfolio of online products and content all targeting developers: a coding course, SaaS tools, a YouTube channel, freelancing services, an ebook, and consulting.",
+  "customer_acquisition": {
+    "cold_start": "Made his first dollar online through freelancing (learned coding in high school). Later started creating content for developers on LinkedIn/Twitter/YouTube, which built the audience that fed his products.",
+    "primary_channel": "Content creation across social platforms (building an audience in the developer niche)",
+    "channels": [
+      {
+        "channel": "Content / social media (Twitter, YouTube, Reddit, TikTok)",
+        "what_they_did": "Ship projects publicly and post them wherever potential clients hang out; he's described as 'putting himself out into the world all day every day' on social media.",
+        "why_it_worked": "Content got attention, attention made products easier to sell, products created leverage; serving one niche enabled cross-selling.",
+        "results": "YouTube generated over $100,000 from ads and sponsorships",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Freelancing",
+        "what_they_did": "Freelanced from high school through college as a developer to make first income.",
+        "why_it_worked": null,
+        "results": "Brought in tens of thousands of dollars",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Cross-selling within niche",
+        "what_they_did": "Built multiple products (course, ebook, SaaS, platform) all for developers so a customer of one becomes a customer of others.",
+        "why_it_worked": "Same customer served different ways enables cross-selling; someone who takes the course also signs up for the SaaS.",
+        "results": "Course made over $180,000; combined portfolio over $500,000",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Yes. He built a developer audience by writing/posting consistently online, then monetized it with products targeting that same audience.",
+    "content_strategy": "Consistently shipping and sharing projects publicly on Twitter, YouTube, Reddit, TikTok, and other social platforms.",
+    "paid_vs_organic": "All organic content-driven; no paid acquisition mentioned.",
+    "referral_virality": null,
+    "timeline": "Portfolio built over 6 years; quit corporate job in 2019 to go all in.",
+    "what_failed": "Chasing one big fast-money idea repeatedly led to burnout. Building projects in different/unrelated niches (e.g., a fitness app then B2B SaaS for creators) is the wrong way.",
+    "lessons": "Shipping is non-negotiable; most projects fail because nobody heard of them, not because they're bad. Add a paid tier early to validate. Build a portfolio around ONE niche you know well, one project at a time."
+  },
+  "growth_tactics": "Build-ship-feedback-monetize-decide-repeat loop. Build something small but useful in days/weeks, ship publicly, get feedback, add monetization early to validate, then double down or move on. Once a project is stable, automate and remove yourself so it runs passively and can be sold.",
+  "challenges": "Repeated burnout from betting everything emotionally and financially on one idea; feeling like a failure when projects didn't work fast enough.",
+  "outcome": "Diversified portfolio of income streams totaling over $500,000; sold his first successful SaaS for $50,000; course brings in passive revenue.",
+  "key_lessons": "Treat income like an investment portfolio (diversify like index funds). Build one project at a time within a single niche, grow it to self-sustaining, then move to the next. Stop comparing your level 3 to someone's level 20.",
+  "notable_quotes": [
+    "Most projects don't fail because they're bad. They fail because nobody ever heard of them.",
+    "I started building an income portfolio. Smaller projects which comes with less pressure.",
+    "Stop comparing your level three with someone's level 20."
+  ],
+  "domain": "Developer Tools",
+  "published": "2026-02-01",
+  "business_model_detail": "Portfolio of income streams: course sales, SaaS, YouTube ads/sponsorships, freelancing, ebook, consulting, small products"
+}

@@ -1,0 +1,65 @@
+{
+  "id": "rCV-TVCnF6Q",
+  "title": "How We Built It: $30K/month Mobile App",
+  "url": "https://www.youtube.com/watch?v=rCV-TVCnF6Q",
+  "business_name": "Prop GPT",
+  "founder_names": [
+    "Eyal",
+    "Yali"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Sports Betting / Analytics",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$30,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "technical — college students who built ML algorithms",
+  "tools_used": [
+    "React Native",
+    "TypeScript",
+    "Python",
+    "Neon",
+    "RevenueCat",
+    "Superwall",
+    "PostHog"
+  ],
+  "summary": "Eyal and Yali, two college students, built Prop GPT, a sports betting analytics app with an ML model that picks bets. Despite cracking distribution early via influencer marketing, the app stalled at $1-2K MRR due to a poor product; after a 4-month rebuild it hit $30K MRR in 10 weeks.",
+  "idea_origin": "Built a sports-betting analytics platform using their own machine learning algorithm; initially the product made users input and check bets themselves, but they realized users just wanted the right answers handed to them.",
+  "what_it_does": "A sports betting analytics platform using a machine learning algorithm to identify the best picks; users access the models, analyze their own picks, or browse pre-analyzed bets scanned daily.",
+  "customer_acquisition": {
+    "cold_start": "Got it on the App Store and used influencer marketing from day one — spent a few thousand dollars on influencer marketing to test downloads-per-dollar, getting ~20 downloads/day that converted to ~5-10 free trials/day. But the app stalled at $1-2K MRR because the product was poor.",
+    "primary_channel": "Influencer marketing (organic short-form social)",
+    "channels": [
+      {
+        "channel": "Influencer marketing",
+        "what_they_did": "Leveraged relationships with successful app founders and the influencer-marketing hype; spent a few thousand dollars paying influencers to drive downloads. After rebuilding the product, went all-in again for the NBA playoffs. Their ~70th video hit 600,000 views, raising ARR from ~8K to 38K in about 3 days.",
+        "why_it_worked": "Influencer followers engage deeply and convert faster seeing someone they admire use the product; organic social offers a chance to go viral — one video can change the business.",
+        "results": "First phase: ~20 downloads/day, 5-10 trials/day, but stuck at $1-2K MRR (bad product). After rebuild: 50%+ conversion to paid; peak 40K MRR and 2,000 downloads in a single day; a viral 600K-view video raised ARR from ~8K to 38K in 3 days. Overall 40,000+ downloads, 3,000+ paying customers, ~$3.30 revenue per download.",
+        "cost": "paid (~$10,000/month marketing)",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "One co-founder had prior relationships with successful app founders and experience with the early influencer-marketing wave.",
+    "content_strategy": "Organic short-form influencer videos at scale; one in ~70 went viral (600K views).",
+    "paid_vs_organic": "Primarily paid influencer marketing (~$10,000/month), driving roughly 50% margins.",
+    "referral_virality": "Organic virality via influencer videos — one video reaching 600K views materially moved revenue.",
+    "timeline": "Launched ~a year ago (mid-NFL season); stuck at $1-2K MRR; 4-month rebuild; $30K MRR within 10 weeks of relaunch (April 15 relaunch, peak 40K MRR ~2.5 months later).",
+    "what_failed": "Distribution worked but the original product was too complex/poor — high download-to-trial but terrible trial-to-paid (45% to trial, only 13% to paid); almost nobody stayed after the trial. They had to scrap and rebuild.",
+    "lessons": "Distribution does not matter if your product sucks. Be humble and scientific about whether your product is actually good. Use analytics (PostHog) and talk to users to spot behavior that doesn't align with the design. Influencer marketing is the smartest way to scale once the product is right."
+  },
+  "growth_tactics": "After fixing the product, went all-in on influencer marketing for the NBA playoffs; rode organic virality (a 600K-view video); obsessive analytics tracking to optimize funnel.",
+  "challenges": "Original product was too complex; stuck at $1-2K MRR with terrible trial-to-paid conversion; had to shut down all marketing and rebuild for 4 months.",
+  "outcome": "$30K MRR (~50% margins), 40,000+ downloads, 3,000+ paying customers, 48% conversion to trial, $3.30 revenue per download, peak of 40K MRR.",
+  "key_lessons": "You need both distribution AND a great product. Have a humble, scientific attitude about your product. Obsess over analytics; use data to find where users fall off. Have a co-founder you can lean on. Prove demand to yourself before others.",
+  "notable_quotes": [
+    "We shut down all marketing and spent 4 months completely rebuilding from the scratch.",
+    "Distribution does not matter if your product sucks.",
+    "Probably our 70th video to ever come out hit 600,000 views, and that raised our ARR from around 8K to 38K in about 3 days."
+  ],
+  "domain": "Finance",
+  "published": "2025-11-18",
+  "business_model_detail": "subscription"
+}

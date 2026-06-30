@@ -1,0 +1,92 @@
+{
+  "id": "p3xa6mpxvOY",
+  "title": "I Became A Venture Capitalist With Only $1,000",
+  "url": "https://www.youtube.com/watch?v=p3xa6mpxvOY",
+  "business_name": null,
+  "founder_names": [
+    "Alex Pattis"
+  ],
+  "product_type": "Service / Agency",
+  "niche": "Finance / Venture Capital",
+  "business_model": "Service / Agency",
+  "revenue": {
+    "amount": "$60 million",
+    "period": null,
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "non-technical; background in medical device sales (J&J) and early-stage startup operating",
+  "tools_used": [
+    "AngelList",
+    "Sidecar",
+    "Carta"
+  ],
+  "summary": "Alex runs a venture syndicate that lets everyday accredited investors invest in private startups for as little as $1,000 via SPVs. Operating part-time as a side hustle (70% day job, 30% VC), he has backed roughly 275 companies and deployed about $60 million in total capital. He makes money on carried interest and sources deals through a network built on a 'pay it forward' deal-sharing reputation.",
+  "idea_origin": "While working as the first employee at a startup (Market Access Transformation), Alex felt his net worth was tied up in one company; to diversify he discovered syndicates/SPVs, started by backing Jason Calacanis's syndicate, then launched his own.",
+  "what_it_does": "A syndicate / SPV operation that secures allocations in venture rounds led by tier-one institutional funds and bundles small investor checks (minimum $1,000) so regular accredited investors can get on startup cap tables.",
+  "customer_acquisition": {
+    "cold_start": "First deal: he found a company through an early-stage VC fund relationship that was raising $2M at a $6M valuation; he had the chance to invest $150K as the final tranche, investing as little as $1,000 himself, and shared it with his investor network. (That company later raised at a $500M valuation.)",
+    "primary_channel": "Networking / relationship-building with VCs and founders (deal-flow 'hustle guy' brand)",
+    "channels": [
+      {
+        "channel": "Co-syndicating with other syndicate leads",
+        "what_they_did": "Teamed up with other syndicate leads who had larger allocations than they could fill; combined deal flow and investor bases to get more deals done.",
+        "why_it_worked": "Pooling allocations and LP bases gives access to bigger/more competitive deals than either could fill alone.",
+        "results": null,
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Relationships with other VC funds",
+        "what_they_did": "Spent years building a 'deal-flow hustle guy' brand, sharing many deals with VCs (sometimes 10-20 deals before they participated); eventually got access to deals alongside them when they led/set terms.",
+        "why_it_worked": "Pay-it-forward mentality; sourcing quality deals for VCs changed the relationship so they kept him top of mind and shared their leading deals.",
+        "results": "Sent some VCs 10-20 deals before the ~20th led to participation; now gets unique first looks",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Portfolio founder referrals",
+        "what_they_did": "By being helpful and easy to work with, portfolio founders refer their founder friends to him.",
+        "why_it_worked": "Positive reputation with existing founders creates warm, high-trust intros.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Other angel investors",
+        "what_they_did": "Built relationships with very early-stage angels who take small slivers of rounds and are non-competitive; sourced deals their way and they share their deals back.",
+        "why_it_worked": "Angels are non-competitive and reciprocate deal sharing.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Leveraging investor base (LPs)",
+        "what_they_did": "His own investors are often founders, CEOs, heads of product/engineering/sales who surface deals to him.",
+        "why_it_worked": "His LP base doubles as a deal-sourcing network.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built public audience; leverage came from a network of VCs, angels, founders, and his own LP base built over 4-5 years.",
+    "content_strategy": null,
+    "paid_vs_organic": null,
+    "referral_virality": "Portfolio founders refer other founders; LPs refer deals — a referral flywheel built over 4-5 years.",
+    "timeline": "Started backing others' syndicates ~2019, co-syndicated by end of 2020; the past ~3.5 years is where it took off to 275 companies / $60M.",
+    "what_failed": null,
+    "lessons": "Build a network of people with unique access to deals; have a 'pay it forward' mentality — share high-quality deals or source a deal a VC ends up doing, and the relationship changes. Most VCs ignore small checks until you bring them value."
+  },
+  "growth_tactics": "Built a deal-flow flywheel via five sourcing channels (co-syndication, VC relationships, portfolio founder referrals, angels, LP base) and a reputation as a reliable deal scout to access competitive rounds alongside tier-one funds.",
+  "challenges": "Has a small check size that makes him 'insignificant' to most VCs; doing it all part-time around a full-time job; no AUM or management fees to do institutional-level diligence.",
+  "outcome": "Backed ~275 companies and deployed ~$60 million in total capital, all as a part-time side hustle while keeping his full-time job.",
+  "key_lessons": "Start building a network of people with unique deal access early; build a track record/portfolio that opens doors to continuing the syndicate, raising a fund, or joining a VC. Venture is high-risk/high-reward — diversify across many deals to find the one big winner.",
+  "notable_quotes": [
+    "most PES that I meet aren't going to give a about me right my check is small I'm insignificant to that but if you're able to share high quality deals or you actually Source a deal that they end up doing you'll see the relationship change quite a bit",
+    "when I say big winner I mean you know 50 100 250X Roi in your investment",
+    "in short I only make money if I return Capital to my limited partners"
+  ],
+  "domain": "Developer Tools",
+  "published": "2023-11-15",
+  "business_model_detail": "carried interest (20% carry on returns via SPVs / syndicate)"
+}

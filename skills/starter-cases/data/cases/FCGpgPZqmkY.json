@@ -1,0 +1,64 @@
+{
+  "id": "FCGpgPZqmkY",
+  "title": "How I built my first SaaS without an audience ($25K/month)",
+  "url": "https://www.youtube.com/watch?v=FCGpgPZqmkY",
+  "business_name": "Launch Fast",
+  "founder_names": [
+    "Hassam"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "E-commerce / Amazon Seller Tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$21,800",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Non-technical — corporate job + ran two Amazon brands; learned to build with Cursor/AI after discovering them via Twitter",
+  "tools_used": [
+    "Cursor",
+    "Vercel",
+    "Supabase",
+    "Resend",
+    "Apify",
+    "TypeScript",
+    "Next.js"
+  ],
+  "summary": "Hassam, a non-technical Amazon seller, built Launch Fast — an AI Amazon product-research tool — with Cursor in 48 hours. Instead of building an audience, he pitched a coaching company (Legacy X) that already had thousands of Amazon sellers for instant distribution, and hit ~$21.8K MRR within 90 days.",
+  "idea_origin": "Out of frustration spending 20-30 hours researching each Amazon product and copy-pasting data into Google Sheets, with existing tools failing to tackle the real bottlenecks. His niche Amazon domain knowledge (which most developers lack) was the differentiator after 10-12 failed projects.",
+  "what_it_does": "Launch Fast is an AI-powered Amazon product-research tool for private-label sellers that helps find, validate, and source products in minutes instead of weeks; includes a Chrome extension.",
+  "customer_acquisition": {
+    "cold_start": "Recognizing he had zero audience and thus zero distribution, Hassam remembered a coaching program he'd bought 2 years earlier, Legacy X, which already had thousands of active Amazon sellers. He reached out offering to build them a better product-research tool than anything on the market, said 'give me 48 hours, no strings attached,' built the MVP in 48 hours with Cursor, recorded a demo, and sent it. They called the next day to partner full-time — giving instant distribution and a built-in paying customer base in exchange for equity.",
+    "primary_channel": "Distribution partnership (coaching company with existing audience)",
+    "channels": [
+      {
+        "channel": "Partnerships (distribution partner)",
+        "what_they_did": "Pitched Legacy X coaching company that already had thousands of Amazon sellers; built a tailored MVP in 48 hours, sent a demo, and partnered (giving up equity) for instant access to their audience. Offered Legacy X's coaching customers a $50/month price.",
+        "why_it_worked": "Building an audience can take years; partnering with someone who already has the exact target customers gives instant distribution and validation. '50% of 20K MRR is better than 50% of zero MRR.'",
+        "results": "Day 0 launch via partnership; 10K MRR by day 30; 17-18K by day 60; ~21.8K MRR by day 90; all users paying; Chrome extension with 330 active users",
+        "cost": "equity (~50%)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Had no audience of his own — explicitly solved the distribution problem by borrowing someone else's pre-built audience via partnership.",
+    "content_strategy": null,
+    "paid_vs_organic": null,
+    "referral_virality": null,
+    "timeline": "MVP built in 48 hours; partnership closed next day; 10K MRR in 30 days; ~21.8K MRR in 90 days.",
+    "what_failed": "10-12 previous projects (e.g., lyric/AI video generators, automating job applications) failed because he lacked domain knowledge of the end users.",
+    "lessons": "Don't try to build an audience from scratch — find who already has access to your target customers (coaching companies, communities, influencers), send them a demo, and offer a partnership. Pick a niche where you have deep domain knowledge. Trade equity for instant distribution: 50% of something beats 100% of nothing."
+  },
+  "growth_tactics": "48-hour AI-built MVP with strong branding; tiered pricing ($50/month for partner's customers, $199/month for the public); shipping at least one improvement daily for 30 days based on user feedback.",
+  "challenges": "Being non-technical; having zero audience/distribution; a graveyard of 10-12 failed projects before this one.",
+  "outcome": "~$21.8K MRR within 90 days, all users paying, Chrome extension with 330 active users.",
+  "key_lessons": "You no longer need to be an engineer to build production software — with domain knowledge, ~1,000 hours, and AI you can succeed. Build in a niche you know. Borrow distribution via partnerships. Stop planning and just ship something this weekend to 10 people, then iterate.",
+  "notable_quotes": [
+    "I built it with Cursor in 48 hours. I pitched it to a coaching company with a massive audience, and now we're earning 20K plus MRR.",
+    "zero audience means zero distribution",
+    "50% of 20K MRR is better than 50% of zero MRR"
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2026-01-04",
+  "business_model_detail": "subscription"
+}

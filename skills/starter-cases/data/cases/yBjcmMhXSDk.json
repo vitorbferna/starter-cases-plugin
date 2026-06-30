@@ -1,0 +1,92 @@
+{
+  "id": "yBjcmMhXSDk",
+  "title": "I Built a $20K/Month Mobile App: Here's My Entire Playbook",
+  "url": "https://www.youtube.com/watch?v=yBjcmMhXSDk",
+  "business_name": "Prayer Lock",
+  "founder_names": [
+    "Mal Baron"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Religion / Faith (Christian)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$21,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "non-technical (finance major); self-taught AI/coding since 2022",
+  "tools_used": [
+    "Cursor",
+    "ChatGPT",
+    "Codex CLI",
+    "PostHog",
+    "Superwall",
+    "Singular",
+    "AWS",
+    "Google Gemini Flash 2.5",
+    "Sensor Tower",
+    "Canva",
+    "Screens Design"
+  ],
+  "summary": "Mal Baron, a non-technical solo founder, built Prayer Lock — a Christian app that blocks your phone until you pray — in 3 days with AI, growing it to $21K/month within 6 months. He grew first via high-volume organic UGC (girl reaction videos on TikTok/Instagram, recorded by his then-girlfriend/now-wife), then scaled hard with TikTok Spark Ads on top creators after fixing his onboarding. He accumulated 58K downloads, 6.7K reviews and a 4.9 rating.",
+  "idea_origin": "After building (and feeling disgusted by) an adult-content AI app, Mal pivoted to the Christian space to reconnect with his faith. After ~3 months of apps nobody wanted, he found a competitor app ('Prayscreen') that blocks your phone until you pray and decided he could execute the design, features, and distribution better.",
+  "what_it_does": "Prayer Lock blocks selected apps on your phone until you pray. When you try to open a blocked app, it asks two questions (relationship with God, how you're feeling) and generates an AI prayer to recite; after reciting you press 'I've prayed today', set the next block schedule, get a streak and a Bible verse. Subscription: $49.99/year or $9.99/week. No authentication or database (data saved on device).",
+  "customer_acquisition": {
+    "cold_start": "Didn't know what worked, so tried many formats — posting ~40 times a day across 12 accounts. The winning format was the 'GC girl reaction video' with a demo on it (copied from a top competitor). Broke, so had his girlfriend record reactions herself. After ~40 posts he found a hook that worked; that single account at ~10K views/day got him to his first $1K/month.",
+    "primary_channel": "Paid ads (TikTok Spark Ads) — scaled; organic UGC (TikTok/Instagram) — initial",
+    "channels": [
+      {
+        "channel": "Organic UGC (TikTok / Instagram Reels)",
+        "what_they_did": "Posted ~40x/day across 12 accounts testing formats; landed on 'girl reaction video + demo' format (copied from a competitor). Had his girlfriend record reactions (couldn't afford creators), posting twice a day. After ~40 posts found a working hook and spammed it. Later hired another UGC creator; after 14 days cracked a video that organically hit ~20K views.",
+        "why_it_worked": "Volume plus a single proven format optimized for downloads; only need one platform and one repeatable format.",
+        "results": "~10K views/day on one account = ~200-300 downloads/day; got to first $1K/month; $1.5K July, $2.4K August",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Influencer (one-off)",
+        "what_they_did": "Hired an influencer to scale.",
+        "why_it_worked": null,
+        "results": "flopped / didn't go well",
+        "cost": "paid",
+        "verdict": "failed"
+      },
+      {
+        "channel": "Paid ads (Meta)",
+        "what_they_did": "Started Meta ads at $20/day after improving onboarding; initially failed by optimizing for downloads instead of trials with bad onboarding.",
+        "why_it_worked": "Decent once onboarding was fixed, but TikTok outperformed.",
+        "results": "~$10 per trial started",
+        "cost": "paid",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Paid ads (TikTok ads + Spark Ads)",
+        "what_they_did": "Created a super-broad TikTok campaign with no audience controls, location US only, inserting his top UGC girl-reaction videos. Started at $20/day; results were insane. Then put all his savings (~$4K) in. Found a 'cracked' 15-year-old UGC creator (Matthew), ran Spark Ads on his organic videos, added ~$6K, then increased spend weekly.",
+        "why_it_worked": "TikTok Spark Ads on proven organic UGC videos delivered very low cost-per-trial; broad targeting let TikTok's algorithm optimize.",
+        "results": "$4 per trial started (vs $50 yearly sub) on UGC reaction videos; $3 per trial on Matthew's videos; closed October $10K, November $15K, December $20K, expecting January $40K; current cost per trial $1.88",
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; built organic traction via UGC content across many fresh accounts.",
+    "content_strategy": "High-volume short-form UGC: 'girl reaction video + demo' format, posting up to 40x/day across 12 accounts early on, then 20+/day; one platform (TikTok/Reels), one proven format repeated heavily.",
+    "paid_vs_organic": "Started organic UGC to reach ~$2-3K/month, then scaled with paid ads — strongly recommends TikTok Spark Ads on organic videos doing >10K views over Meta.",
+    "referral_virality": null,
+    "timeline": "Built in 3 days; ~1 week+ for App Store approval; first $1K/month from organic; $10K October, $15K November, $20K December — all within ~6 months of launch.",
+    "what_failed": "Hiring an influencer flopped. First paid-ads attempt failed (optimized for downloads not trials; onboarding was 'trash'). Meta ads were only mediocre compared to TikTok.",
+    "lessons": "Pick niches with apps doing >50K/month (verify via Sensor Tower), find an app you like and improve it substantially, code in <2 weeks, then don't touch the app and obsess over distribution. Copy working formats in your niche and post 20+/day. Iterate onboarding like a maniac to ≥10% download-to-trial conversion before paid ads. Run ad spend on organic videos doing >10K views, preferably via TikTok Spark Ads."
+  },
+  "growth_tactics": "Clone-and-improve a proven competitor; high-volume UGC across many accounts; find one winning format and spam it; extend onboarding from 5 to 15 minutes (3x'd conversion); broad TikTok campaigns + Spark Ads on top-performing organic UGC; reinvest profits, scaling ad spend weekly.",
+  "challenges": "Was broke (couldn't pay for creators or clips early on); wasted years building apps nobody wanted; first paid ads and an influencer hire failed; had to drastically improve onboarding.",
+  "outcome": "$21K in December (10K Oct, 15K Nov), growing >50%/month, 58K downloads, 6.7K ratings, 4.9 stars, 43% conversion rate, ~$1.88 cost per trial; expecting ~$40K/month in January.",
+  "key_lessons": "Don't waste time building the app of your dreams first; improve an already-successful app, add your personality, copy others' distribution. Only after gaining experience with apps and distribution should you attempt more ambitious things.",
+  "notable_quotes": [
+    "It basically just blocks your phone until you pray.",
+    "Do not touch your app. Obsess over distribution. I haven't touched my app in over 3 months now.",
+    "I was getting $4 per trial started when my yearly subscription cost 50. And I said, you know what? Let's go all in."
+  ],
+  "domain": "Consumer & Lifestyle",
+  "published": "2026-01-18",
+  "business_model_detail": "subscription"
+}

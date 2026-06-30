@@ -1,0 +1,80 @@
+{
+  "id": "IZsQqarWXtY",
+  "title": "I Built a $1M AI App [No Code]",
+  "url": "https://www.youtube.com/watch?v=IZsQqarWXtY",
+  "business_name": "Formula Bot (formerly Excel Formula Bot)",
+  "founder_names": [
+    "David Bruckner"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Productivity / Data & spreadsheets",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$226,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "non-technical (not a coder); built 100% no-code with Bubble.io, self-taught via YouTube",
+  "tools_used": [
+    "Bubble.io",
+    "OpenAI API",
+    "Stripe",
+    "Google Ads",
+    "GoDaddy",
+    "Reddit",
+    "YouTube (learning)"
+  ],
+  "summary": "David Bruckner, a non-coder with a full-time job, built Formula Bot (originally Excel Formula Bot) in a couple of weeks using Bubble.io while on paternity leave. It went viral on Reddit, reaching ~750,000 users with ~5,000 paying for unlimited access and ~$226,000 MRR. He scrappily monetized through donations, ads, and eventually a paywall, and continually evolved the product to stay ahead of ChatGPT and Microsoft.",
+  "idea_origin": "Scratch your own itch: as a senior employee, junior analysts kept knocking on his door for Excel help. He asked OpenAI for app name ideas, got 'Excel Formula Bot', found the domain available on GoDaddy, scoured the internet for hours, found no one had built it, and knew he was onto something.",
+  "what_it_does": "Formula Bot is an AI data tool with three main products: AI in spreadsheets (ChatGPT-like inside Excel and Google Sheets), a formula generator that translates text into formulas, and a 'data analyzer' (Zapier-like) where you upload data and get answers, analysis, charts, and modeling via natural language.",
+  "customer_acquisition": {
+    "cold_start": "First told coworkers at his full-time job (who were amazed). Then posted to the Excel subreddit with the title 'AI Excel formula generator,' mentioning it was free, with just the link as the description — minutes later it became the top post of the day, then the week.",
+    "primary_channel": "Reddit (viral organic posts)",
+    "channels": [
+      {
+        "channel": "Reddit (organic viral posts)",
+        "what_they_did": "Posted to the Excel subreddit ('AI Excel formula generator', free, link only) which became the top post of day/week; a commenter suggested posting to r/InternetIsBeautiful, which he did, getting ~10,000 upvotes and thousands of comments, sending thousands of visitors and making the app go viral for months.",
+        "why_it_worked": "A genuinely novel free tool posted to highly relevant subreddits (Excel, InternetIsBeautiful) hit the front and spread; r/InternetIsBeautiful was the tipping point.",
+        "results": "Top post of day/week in r/Excel; ~10,000 upvotes and thousands of comments in r/InternetIsBeautiful; thousands of visitors; viral for months",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Sponsorship / PR (ESPN Excel esports beta ad)",
+        "what_they_did": "The host of an ESPN Excel competition ('extreme sports for Excel') reached out to run a beta ad during the broadcast; David made the creative and ran it ~a week.",
+        "why_it_worked": "Inbound interest from his viral peak; tied to the Excel community.",
+        "results": "Drove a ton of clicks during the ~1-week ESPN run",
+        "cost": "free (inbound sponsorship)",
+        "verdict": "mixed"
+      },
+      {
+        "channel": "Paid ads (Google Ads)",
+        "what_they_did": "Ran some Google ads to make money in the interim before subscriptions.",
+        "why_it_worked": null,
+        "results": "Made a few bucks here and there; 'definitely wasn't worth the hassle'",
+        "cost": "paid",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; leverage came from highly relevant Reddit communities and word of mouth.",
+    "content_strategy": null,
+    "paid_vs_organic": "Primarily organic (Reddit virality); paid Google ads were tried but not worth the hassle.",
+    "referral_virality": "Built-in virality via Reddit upvotes/sharing and the novelty of a free tool; community spread organically.",
+    "timeline": "Built MVP in a couple of weeks; first customers (coworkers) immediately; Reddit virality within days; app has been around ~1.5 years reaching ~750K users.",
+    "what_failed": "Google ads made only a few bucks and weren't worth the hassle; competitors copied the app (name, function, front end) creating a race to the bottom on price.",
+    "lessons": "Post a genuinely novel free tool to the most relevant niche communities (subreddits). Be scrappy about monetization early (donations, ads) to keep the lights on, then add a paywall. To survive copycats and big platforms, evolve beyond a simple input-output box into something defensible."
+  },
+  "growth_tactics": "Reddit virality (r/Excel then r/InternetIsBeautiful), scrappy interim monetization (Stripe donation link, ESPN sponsorship, Google ads), then paywall/logins; continually expanded from a formula generator into a full data-analytics platform to differentiate.",
+  "challenges": "Blew through ~$5,000 in OpenAI API costs in days and had to decide whether to shut down or keep going; a flood of copycat competitors (Excel Formula Generator, Excel Formulator) racing to the bottom on price; Microsoft offering to build it into their add-on store then partnering with OpenAI; ChatGPT being free for unlimited use causing ~10% of churn; balancing full-time job and new baby.",
+  "outcome": "Formula Bot has ~750,000 users, ~5,000 paying for unlimited access, and ~$226,000 MRR; Microsoft gave him a 'CES-ist' (recognition) a few months prior; he raised price from $3 to as high as $9 (and tiers up to $699).",
+  "key_lessons": "Scratch your own itch and validate the name/domain/competition fast. No-code (Bubble + YouTube University) lets non-coders ship in weeks. Be scrappy with early monetization. Build something defensible that 'cannot be replicated' by ChatGPT or Microsoft — move beyond a simple input-output tool.",
+  "notable_quotes": [
+    "really took me just a couple weeks",
+    "I blew through like $5,000 in open AI API costs in days I had a decision to make right it's either shut it down or keep going",
+    "my vision moving forward is to build something that cannot be replicated both in chat gbt as well as Microsoft"
+  ],
+  "domain": "Productivity",
+  "published": "2024-02-11",
+  "business_model_detail": "subscription (was donations/ads early, then paywall)"
+}

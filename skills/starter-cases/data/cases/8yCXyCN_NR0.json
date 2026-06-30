@@ -1,0 +1,86 @@
+{
+  "id": "8yCXyCN_NR0",
+  "title": "I Turned $150 into $2M/Year",
+  "url": "https://www.youtube.com/watch?v=8yCXyCN_NR0",
+  "business_name": "StealthGPT",
+  "founder_names": [
+    "Joseph"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI / Writing tools",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$190,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "self-taught coder (Harvard CS50, YouTube tutorials); barely knew how to code at start",
+  "tools_used": [
+    "Next.js",
+    "React",
+    "Vercel",
+    "Supabase",
+    "Discord",
+    "Buffer",
+    "Zendesk",
+    "Google Sheets",
+    "Google Docs",
+    "GitHub",
+    "Google Ads",
+    "TikTok",
+    "Instagram"
+  ],
+  "summary": "Joseph spent $150 on a domain and built StealthGPT, a SaaS that makes AI-generated text undetectable, growing it to ~$190K MRR in about 15 months. Despite barely knowing how to code (and recovering from a $400K crypto-company government settlement), he built it solo at first, then a team of 6-7, scaling primarily through Google Ads.",
+  "idea_origin": "After ChatGPT launched (2022), he predicted a backlash against AI content and people wanting to know if content was human or AI. TikTok served him a video about an AI detector (GPTZero) that scans with ~99% accuracy; he reverse-engineered it over a few days until every response passed as human, sparking the StealthGPT idea in January.",
+  "what_it_does": "A web app (SaaS) that generates AI text that is undetectable, or takes text from Claude/ChatGPT/Gemini and makes it undetectable to AI detectors.",
+  "customer_acquisition": {
+    "cold_start": "Listed the website on Futurepedia (an AI tools directory) and offered 10 free tries before a paid subscription. A TikTok creator named Phil ('Bill') who obsessively covers new products found it via Futurepedia and made a video about it — that's how the first customers found him.",
+    "primary_channel": "Google Ads",
+    "channels": [
+      {
+        "channel": "Directory listing (Futurepedia)",
+        "what_they_did": "Listed the website on Futurepedia after seeing people talk about it; offered 10 free tries then 3 pricing tiers ($4.99-$15).",
+        "why_it_worked": "A product-tracking TikTok creator monitors Futurepedia and made a video, surfacing the app to its first customers.",
+        "results": "Got first two customers",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "TikTok / UGC content",
+        "what_they_did": "Ran a UGC-style strategy on TikTok and Instagram explaining the service — heavy on market education since nothing like it existed before, intriguing people into trying it.",
+        "why_it_worked": "Because the product was novel, education-focused content drove awareness and curiosity.",
+        "results": "First customers came from a TikTok creator's video about it",
+        "cost": "time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Google Ads (paid)",
+        "what_they_did": "After the summer, leaned heavily into Google Ads, investigating and scaling them; reinvested incoming revenue into more ads ('putting gasoline on a fire').",
+        "why_it_worked": "Extremely low cost per conversion in the early days ($10-$20) made scaling very profitable.",
+        "results": "Cost per conversion $10/$15/$20 in early days; helped scale to ~$190K MRR; spends ~$100K/month on marketing",
+        "cost": "paid",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No pre-built audience; relied on directories and a third-party creator initially. Scrolls Twitter to learn from indie hackers/founders.",
+    "content_strategy": "UGC-style explainer content on TikTok and Instagram focused on market education about what StealthGPT is and why people need it.",
+    "paid_vs_organic": "Started organic (directory + UGC), then shifted heavily to paid Google Ads as the primary scaling engine; most money reinvested into customer acquisition.",
+    "referral_virality": null,
+    "timeline": "Idea January, bought domain February ($150 for 2 years), first website and first customers in March; ~$190K MRR in about 15 months.",
+    "what_failed": null,
+    "lessons": "Marketing/distribution is as important or more important than the product — 'if you cannot get eyeballs on what you're building you're toast'; just post your stuff, you never know what will happen."
+  },
+  "growth_tactics": "Reinvest heavily (~$100K/month) into customer acquisition, especially profitable Google Ads; build a broad solution to a broad problem; keep the product one-click simple; hire developers via Twitter posts (no pedigree).",
+  "challenges": "Barely knew how to code at start; a prior crypto company (J Squared Invest) collapsed in 2018 and led to a ~$400K CFTC settlement (still paying it off), $50K in legal costs, and having to borrow from his parents.",
+  "outcome": "~$190K MRR (recently $200K), ~$10-30K/month profit after expenses, 400,000 signups, ~15-20K total subscribers, ~8,500 active subscribers, team of 6-7 (hiring more); reached this in ~15 months.",
+  "key_lessons": "Marketing/distribution may matter more than the product; build broad solutions and keep them one-click simple; pick problems that bother you or that you're passionate about; honestly critique whether people will actually buy; there's never been a better time to build with AI and free tiers.",
+  "notable_quotes": [
+    "in February I bought the domain ... for $150 watch a bunch of YouTube tutorials and we got our first customers in March",
+    "it was just like putting gasoline on a fire just kind of kept going and going and going",
+    "the marketing really is just important if not more important than the product itself ... if you cannot get distribution ... you're toast"
+  ],
+  "domain": "Education",
+  "published": "2024-07-28",
+  "business_model_detail": "subscription (tiered, $4.99-$15+/month)"
+}

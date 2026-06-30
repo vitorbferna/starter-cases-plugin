@@ -1,0 +1,70 @@
+{
+  "id": "T5zMsTw8GWQ",
+  "title": "How I built a $30K/month mobile app",
+  "url": "https://www.youtube.com/watch?v=T5zMsTw8GWQ",
+  "business_name": "Moovit-style app called Mumigo (Movigo)",
+  "founder_names": [
+    "John Makavoy"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Transit / Navigation",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$30,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "solo",
+  "technical_background": "Started in graphic design, self-taught developer with no prior smartphone app development experience",
+  "tools_used": [
+    "Swift",
+    "Flutter",
+    "Xamarin/.NET (early versions)",
+    "Laravel PHP",
+    "Adobe Creative Suite",
+    "After Effects",
+    "Lottie",
+    "App Figures",
+    "RevenueCat",
+    "Mixpanel",
+    "Cloudflare",
+    "ChatGPT",
+    "Apple Search Ads"
+  ],
+  "summary": "John Makavoy, a self-taught developer from Scotland, solo-built a bus and train tracking app covering 160+ cities that has been downloaded over 5.2 million times since 2017 and now makes ~$30,000/month. Almost all growth came from free App Store Optimization (ASO). Pivoting from ads to subscriptions and aggressively A/B testing paywalls took it from ~$8K to over $30K per month.",
+  "idea_origin": "While working for a bus company in Edinburgh, John wanted to see where his bus was on a map (inspired by Uber showing taxis approaching) so he could finish his coffee instead of standing at a stop in the rain. He built the app to solve his own problem.",
+  "what_it_does": "A bus and train tracking app covering 160+ cities that shows real-time vehicle locations on a map; with 'trip assist' it tracks your journey and uses server-side machine learning to warn of delays/missed connections and offer alternative routes.",
+  "customer_acquisition": {
+    "cold_start": "Built and launched the app in 2017 after self-teaching mobile development; early downloads grew organically as more users found it, monetized initially with banner ads (~$8,000/month before the pandemic).",
+    "primary_channel": "App Store Optimization (ASO) - free organic app store search",
+    "channels": [
+      {
+        "channel": "App Store organic (ASO)",
+        "what_they_did": "Three-step ASO playbook: (1) Find location-specific keywords (e.g. 'New York subway', 'Chicago train') using each city's exact terminology (MTA subway, CTA L train) and add them to the app title, subtitle, and keyword list; create location-specific screenshots per localization; exploit other localizations (adding keywords in Mexican Spanish also indexes for the US App Store with the same weight as US English). (2) Find more converting keywords via Apple Search Ads testing or by typing first characters into App Store search to see autocomplete suggestions and target high-impact, very specific low-popularity keywords to easily reach top 5. (3) Ask for ratings inside the app at 'golden moments' (e.g. when a user sees a bus/train moving live on the map).",
+        "why_it_worked": "Very specific location keywords have low competition, making it easy to rank top 5; localized screenshots/keywords hone in on the user's exact city; steady ratings push the app organically to #1 for targeted keywords.",
+        "results": "Over 5.2 million downloads, ~400,000 monthly active users, ~75,000 ratings, all essentially free.",
+        "cost": "free (Apple Search Ads optionally used for keyword testing)",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": null,
+    "paid_vs_organic": "Overwhelmingly organic via ASO; only minimal paid use of Apple Search Ads to test keywords.",
+    "referral_virality": null,
+    "timeline": "Downloads grew over the first couple of years; ad revenue ~$8K/month by ~2019; subscription update August 2020; major growth from paywall A/B testing in 2021 lifting conversion from 0.5% to 8% and revenue from ~$8K to over $30K/month.",
+    "what_failed": "Relying on banner ads - ad revenue disappeared overnight when the pandemic hit, forcing the pivot to subscriptions. Early reliance on vanity metrics (monthly active users) didn't move the needle.",
+    "lessons": "ASO is mostly research and patience and can get millions of downloads for $0. Use event-based analytics and A/B test paywalls/onboarding to find what actually converts; ask for ratings at the user's success moment."
+  },
+  "growth_tactics": "Pivoted from banner ads to subscriptions (Aug 2020) with premium features; ran ~10 paywall A/B experiments over 2-3 months in 2021 to lift conversion from 0.5% to 8%; added a 'reverse trial' (tap close to get 7 days of Pro free) and social proof in onboarding; switched from vanity metrics to event-based analytics (Mixpanel).",
+  "challenges": "Self-teaching mobile development was tough (months of building, failing, tweaking; rebuilt in native Swift/Flutter); ad revenue collapsing during the pandemic forced a rapid pivot.",
+  "outcome": "~$30,000 MRR, 5.2M+ downloads, ~400,000 MAU, run solo. Costs: ~20 dedicated servers ~$2,500/mo, third-party APIs (mapping) ~$1,000/mo, Cloudflare ~$90/mo, ChatGPT ~$20/mo.",
+  "key_lessons": "Solve a problem you actually have so you stay motivated through the hard nights/weekends; trust event-based analytics and A/B testing over vanity metrics.",
+  "notable_quotes": [
+    "App Store optimization, it's really just about research and patience.",
+    "Any idea you have has to be something that you a problem that you yourself have.",
+    "I was able to increase the conversion rate from 0.5% all the way up to 8%."
+  ],
+  "domain": "Consumer & Lifestyle",
+  "published": "2025-10-23",
+  "business_model_detail": "subscription (yearly with 7-day free trial, weekly, and lifetime), formerly banner ads"
+}

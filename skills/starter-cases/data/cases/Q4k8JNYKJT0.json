@@ -1,0 +1,86 @@
+{
+  "id": "Q4k8JNYKJT0",
+  "title": "The First App I Ever Built Makes $25K/Month",
+  "url": "https://www.youtube.com/watch?v=Q4k8JNYKJT0",
+  "business_name": "Tone Up (Tone Adapt / Tone Detect)",
+  "founder_names": [
+    "Kian"
+  ],
+  "product_type": "Mobile App",
+  "niche": "Music / Guitar",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$25,000",
+    "period": "month",
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "CS student at San Diego State University; non-technical builder who vibe-coded the entire project (\"not a single line of code has been written myself\")",
+  "tools_used": [
+    "Cursor",
+    "Claude Code",
+    "Supabase",
+    "Vercel",
+    "Mailgun",
+    "Stripe",
+    "OpenAI API",
+    "Tavily web search API",
+    "RevenueCat",
+    "Superwall",
+    "Swift",
+    "Meta ads",
+    "TikTok ads"
+  ],
+  "summary": "Kian, a 21-year-old college student, built Tone Up, a web and mobile app that tells guitarists exactly how to set up their gear to sound like any song in under 30 seconds. It was his first ever build, vibe-coded in about a week, and reached over 100,000 users and $25,000/month in under 5 months. Growth came almost entirely from posting short-form content 3x per day across every platform.",
+  "idea_origin": "Kian had been playing guitar daily for over a year and was using ChatGPT to figure out guitar tones, but it wasn't accurate. He talked to other guitarists on Reddit and Instagram comment sections who had the same problem and found no real solution existed. He originally wanted a project for his resume after struggling to land internships.",
+  "what_it_does": "Web and mobile app for guitarists. The user inputs their guitar, amp, and any pedals/effects (1,500+ guitars and 2,000+ amps in the database), then searches a song. In under 30 seconds it returns the original artist's gear and estimated amp settings, then adapts those settings to the user's specific gear — recommending presets, pickup choice, amp setup, and signal chain to match the song's tone.",
+  "customer_acquisition": {
+    "cold_start": "The very first video he ever posted about Tone Adapt went viral overnight, immediately bringing in users. He had a background doing UGC content for brands, which taught him how to make viral content.",
+    "primary_channel": "Short-form social media content posted relentlessly (3x/day across all platforms)",
+    "channels": [
+      {
+        "channel": "Short-form content (TikTok / Instagram / YouTube / Facebook)",
+        "what_they_did": "Posted media three times a day, every single day, reposting the same clips across as many platforms as possible (Instagram, TikTok, YouTube, Facebook). Put his face behind the brand from day one to build trust and make users feel they were joining the journey. Showed the product solving a problem in real time. Once a content format converted, he found his winning template, remade it ~50 times with tiny variations, and scaled aggressively.",
+        "why_it_worked": "He already had UGC experience and knew how to make viral content that gets attention. Posting volume and consistency let him stand out in a sea of guitar tone apps; putting his face on it built trust.",
+        "results": "First video went viral overnight; over 100,000 users in under 5 months; 1,400 new subscribers in past 3 months; 397 active subscribers on mobile in first month",
+        "cost": "free (organic) plus time investment of 3 posts/day",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Paid ads / UGC scaling (Meta + TikTok ads)",
+        "what_they_did": "Once a content format converted, he hired UGC creators to copy that exact format ~60 times a month and put money behind the winning format on Meta ads and TikTok ads — \"ride it until it dies.\"",
+        "why_it_worked": "Pouring spend on a proven, already-converting creative format de-risks paid acquisition.",
+        "results": null,
+        "cost": "paid",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "App Store organic",
+        "what_they_did": "App ranks number two for the keyword 'guitar tone' (after sponsored results) in the App Store.",
+        "why_it_worked": "Pat attributes the ranking partly to the heavy social sharing driving downloads and visibility.",
+        "results": "#2 for keyword 'guitar tone' (after sponsored results)",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "He did not have a large pre-built audience, but he had prior skill from doing UGC content for brands, which taught him how to create viral content and gave him the content skill set that powered his launch.",
+    "content_strategy": "Short-form clips, 3 times per day, every day, reposted across Instagram, TikTok, YouTube, and Facebook. Show the product solving something in real time. Once a format converts, treat it as a template and remake it ~50 times with small variations.",
+    "paid_vs_organic": "Started 100% organic with daily posting; once a format converted, layered in paid (Meta and TikTok ads) and hired UGC creators to replicate the winning format. Recommendation: find an organic winner first, then pour gasoline (paid + UGC) on it.",
+    "referral_virality": null,
+    "timeline": "First video viral overnight; launched web first, then mobile; reached $25K/month and 100,000+ users in under 5 months",
+    "what_failed": null,
+    "lessons": "Ship V1 on the web today and charge money immediately — don't polish the logo. Post about it 3x every single day for at least a month and you will make money and get users. \"If you aren't posting your product for people to see, then nothing else here matters.\" Any content is better than no content. Once you find a piece of content that converts, that's your template — remake it 50 times, hire UGC creators to copy it, put paid spend behind it, and ride it until it dies. Get over the embarrassment of the first video."
+  },
+  "growth_tactics": "Launched web first to get revenue and feedback fast, then built a native Swift mobile app. Find one winning content format and scale it aggressively via UGC creators and paid ads. Build around a hobby you already do daily so you are your own customer.",
+  "challenges": "Standing out among a flood of guitar tone/tuner apps; overcoming the embarrassment of putting his face on camera in his first videos (friends made fun of him).",
+  "outcome": "Over 100,000 users and $25,000/month combined (web + mobile) in under 5 months while still in college. Web did ~$11,500 in last 4 weeks; mobile did ~$14,000 with 397 active subscribers in first month; $45,000 on the website over 3 months.",
+  "key_lessons": "Build around a hobby or niche you already know so you understand the pain points without market research — you are your own customer. Tiny, simple problems are real businesses because thousands of others share them. Don't obsess over perfection; ship fast, charge from day one, and the real differentiator is relentless content.",
+  "notable_quotes": [
+    "I used Cursor to build the entire project. Took me about a week to build everything.",
+    "If you have a tiny little problem, there are at least thousands, if not tens of thousands of people out there with the exact same problem that you have.",
+    "You need to post relentlessly, so you have one winner, take that one winner, and pour gasoline on it until it doesn't work anymore, and then repeat."
+  ],
+  "domain": "Other",
+  "published": "2026-06-14",
+  "business_model_detail": "subscription"
+}

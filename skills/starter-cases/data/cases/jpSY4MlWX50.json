@@ -1,0 +1,66 @@
+{
+  "id": "jpSY4MlWX50",
+  "title": "I Built an App with Cursor, Made $30K, and Quit My Job.",
+  "url": "https://www.youtube.com/watch?v=jpSY4MlWX50",
+  "business_name": "Creator Hunter",
+  "founder_names": [
+    "Polus"
+  ],
+  "product_type": "Marketplace",
+  "niche": "Influencer Marketing (creator-brand matching)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$30,000",
+    "period": null,
+    "type": "total"
+  },
+  "team": "solo",
+  "technical_background": "non-technical / generalist (web design, copywriting, sales funnels; couldn't code, AI does the coding)",
+  "tools_used": [
+    "Bolt",
+    "Cursor",
+    "Framer",
+    "Perplexity",
+    "Supabase",
+    "Clerk",
+    "Vercel",
+    "shadcn/ui",
+    "Figma"
+  ],
+  "summary": "Polus built Creator Hunter, an app/database that matches startups with influencers, entirely with AI tools (Bolt, Cursor, Framer) on his daily commute — making $30K with 1,000+ users (350+ paid) within ~7 months. He validated by building something he'd use himself, then drove growth almost entirely through building in public on X, especially one post that hit ~500K impressions by tapping into a trending debate. He quit his job to work on it full time.",
+  "idea_origin": "Frustrated after trying many business models without escaping a 9-to-5, Polus was pursuing creator-led services and the idea of a database came to mind. He started building it because it was something he'd use himself, figuring AI could turn it into a full SaaS if enough people wanted it.",
+  "what_it_does": "Creator Hunter is an app/database that matches startups with influencers (helps brands find and hire influencers, e.g. TikTok influencers). Over 1,000 users with 350+ paid users.",
+  "customer_acquisition": {
+    "cold_start": "Built the database for months, then launched it; the first night he watched 'sale after sale', doing about 20-30 sales that night while at dinner with his girlfriend — validating it as a real product.",
+    "primary_channel": "X / Twitter (build in public)",
+    "channels": [
+      {
+        "channel": "X / Twitter (build in public)",
+        "what_they_did": "Built in public and shipped often (not one big VC-style release). Tapped into trends/bigger conversations in the space — e.g. one post with a simple visual demo and a raw human reaction that tapped the live debate 'is AI coding actually good enough to build a full SaaS'. Drew inspiration from formats others (e.g. Mark Lou) were posting and converted them into posts for Creator Hunter.",
+        "why_it_worked": "Joining the bigger conversation/trend where attention already is gets far more reach than isolated build-in-public posts; human attention is limited so go where focus already is.",
+        "results": "Best post got close to 500K impressions; ~20-30 sales the launch night; $30K total, 1,000+ users, 350+ paid",
+        "cost": "free",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "No large pre-built audience cited; grew via build-in-public on X by attaching to trending conversations.",
+    "content_strategy": "Build in public on X, shipping often; attach posts to trending debates/conversations in the space; simple visual demos with raw reactions.",
+    "paid_vs_organic": "Organic via X build-in-public; no paid ads mentioned.",
+    "referral_virality": null,
+    "timeline": "Built/launched ~7 months ago; saw ~20-30 sales the first night; quit his job December 24 to go full-time.",
+    "what_failed": "Notes that many competitors/copycats copying the exact same thing never take off because people 'see right through that' — you need an edge that can't be easily copied with AI tools (cautionary, observed in others).",
+    "lessons": "Build in public and ship often; join the bigger trending conversation instead of posting in isolation; you need an edge competitors can't easily copy. Put a buy button on a scrappy idea and share it scrappily on Twitter/TikTok — people will buy. Don't underestimate the domain knowledge you already have for ideas."
+  },
+  "growth_tactics": "Build in public on X with frequent shipping; ride trending debates (e.g. AI-coding-good-enough) for reach; simple demo posts; rapid scrappy launch with a buy button.",
+  "challenges": "Couldn't code himself (AI does the heavy lifting); many copycats/competitors emerged (but fail without a real edge).",
+  "outcome": "$30K made, 1,000+ users with 350+ paid; quit his 9-to-5 to work on Creator Hunter full time, ~90% margins.",
+  "key_lessons": "Never underestimate how much you can do solo — AI as your CTO is a superpower; take advantage of this period. Whatever idea you have, you can probably execute it in a weekend; ship the scrappiest version and add a buy button.",
+  "notable_quotes": [
+    "I prompted my way to $30,000 without writing a single line of code.",
+    "It's 100 times easier to just bring your ideas to where the focus is already happening.",
+    "Never underestimate how much you can do solo. AI as your CTO is like a superpower."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2025-05-24",
+  "business_model_detail": "subscription / paid access (database)"
+}

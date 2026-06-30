@@ -1,0 +1,74 @@
+{
+  "id": "L_FY6aW9cJ4",
+  "title": "How to Use AI to Find a $1M Idea [Reddit, Claude]",
+  "url": "https://www.youtube.com/watch?v=L_FY6aW9cJ4",
+  "business_name": null,
+  "founder_names": [
+    "Steph France"
+  ],
+  "product_type": "Other",
+  "niche": "Marketing / Idea Validation",
+  "business_model": "Other / Unspecified",
+  "revenue": {
+    "amount": null,
+    "period": null,
+    "type": "unknown"
+  },
+  "team": null,
+  "technical_background": "non-technical (marketer; builds with no-code/AI tools)",
+  "tools_used": [
+    "Claude",
+    "Gemini",
+    "Keywords Everywhere",
+    "Google",
+    "Google Trends",
+    "Ahrefs",
+    "Reddit",
+    "Lovable",
+    "ChatGPT"
+  ],
+  "summary": "Steph France, a marketer, demonstrates his 'gold mining framework' — using six tools and five AI prompts in about 45 minutes to go from nothing to a validated million-dollar business idea plus a complete landing page, with no code or copywriting. This is a methodology walkthrough rather than a single business case study.",
+  "idea_origin": "A framework for systematically finding business ideas by mining Reddit pain points with AI, built to outsource ideation to AI and remove ego, bias, and overthinking.",
+  "what_it_does": "A step-by-step AI framework: (1) pick a market within health/wealth/relationships using a 'market idea expander' prompt; (2) validate demand with Keywords Everywhere and Google Trends; (3) gather Reddit threads via advanced Google search queries; (4) process data with prompts that extract pain points, generate market gaps, and create a landing-page prompt; (5) build the landing page in Lovable. Validate further with a quiz-based waitlist.",
+  "customer_acquisition": {
+    "cold_start": null,
+    "primary_channel": null,
+    "channels": [
+      {
+        "channel": "Reddit (as a research/pain-point mining source)",
+        "what_they_did": "Used advanced Google search queries to surface Reddit threads where people express specific pain points about a niche, then fed those threads into Claude to extract and categorize pain points with supporting quotes.",
+        "why_it_worked": "Reddit's anonymity and long conversations make it a 'gold mine' of real customer pain points in their own language.",
+        "results": null,
+        "cost": "free",
+        "verdict": "unknown"
+      },
+      {
+        "channel": "Quiz-based waitlist (validation/list-building)",
+        "what_they_did": "Recommends adding a popup quiz to the landing page asking visitors about their current problem and whether they want to be notified at launch, then posting the page everywhere to grow a waitlist; build the app once ~100 people are on the list.",
+        "why_it_worked": "Validates demand and builds an email list before investing time in building.",
+        "results": null,
+        "cost": "free / time investment",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": null,
+    "content_strategy": null,
+    "paid_vs_organic": null,
+    "referral_virality": null,
+    "timeline": "Idea-to-landing-page in about an hour / 45 minutes.",
+    "what_failed": null,
+    "lessons": "Validate demand before building: use Google Trends to confirm a stable/growing market (favor human-needs trends over volatile AI fads), mine Reddit for pain points, and build a quiz-based waitlist; only build the app once you have ~100 sign-ups, or build first if you're fast with the tools."
+  },
+  "growth_tactics": "Post the validated landing page everywhere to grow a quiz-based waitlist, then email the list at launch.",
+  "challenges": "Going from a landing page to a real, running app is still a lot of work even with AI tools like Cursor.",
+  "outcome": "Demonstrated a full idea-to-landing-page workflow (co-parenting 'Transition Garden' example) built in about an hour; no business revenue (methodology video).",
+  "key_lessons": "Outsource ideation to AI to remove ego/bias. Start in proven markets (health, wealth, relationships). Validate trends and Reddit pain points before building. Use Markdown when prompting LLMs. Validate with a quiz-based waitlist before heavy time investment.",
+  "notable_quotes": [
+    "The human brain is not wired to come up with a good business idea.",
+    "Reddit is literally the place on the internet where the world is talking and the world is sharing their problem.",
+    "Six tools, five prompts, 45 minutes. We'll go from nothing to a potential million-dollar business idea and a complete landing page."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2025-06-04",
+  "business_model_detail": ""
+}

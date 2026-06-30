@@ -1,0 +1,81 @@
+{
+  "id": "d8PdJJcEtE0",
+  "title": "I Turned This Spreadsheet Into a $30K/Month Micro-SaaS",
+  "url": "https://www.youtube.com/watch?v=d8PdJJcEtE0",
+  "business_name": "Profit AI",
+  "founder_names": [
+    "Jack"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "E-commerce tools / Analytics",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$30,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "non-technical; built with AI (Cursor/Codex/Claude Code) without knowing how to code; former e-commerce founder and marketing consultant",
+  "tools_used": [
+    "Claude Code",
+    "Cursor",
+    "Codex",
+    "Instantly",
+    "Framer",
+    "Google Sheets",
+    "Shopify",
+    "Slack"
+  ],
+  "summary": "Jack built Profit AI, a profit analytics and marketing automation app for Shopify, by turning a client spreadsheet into an app using AI coding tools despite being non-technical. Launched December, it reached $30K MRR for the app (~$40K MRR including services), $147K total, mostly via word of mouth.",
+  "idea_origin": "After running a high-margin e-commerce brand (software/sample packs for music producers) and then consulting for agencies, he built easy-to-access spreadsheets that helped founders make better decisions. He decided to turn the spreadsheet itself into an app since 'the best ideas come from work you are already doing'.",
+  "what_it_does": "A Shopify app that shows store owners their profit in seconds — spend per channel, attributed sales, and profit after all costs including marketing. Includes forecasting for enterprise stores, AI-driven ad/email/landing-page tools, P&L generation, and deployment from Slack via a Claude-powered bot.",
+  "customer_acquisition": {
+    "cold_start": "Launched on Shopify in December (approved Christmas Day) with no customers for the first couple of weeks — just a handful of brands he already knew beta testing with free access.",
+    "primary_channel": "Word of mouth",
+    "channels": [
+      {
+        "channel": "Word of mouth",
+        "what_they_did": "Grew mostly through word of mouth among brands and agencies he knew/worked with; has not yet 'hard launched' marketing.",
+        "why_it_worked": "Existing relationships from his consulting/agency work and a genuinely useful product spread organically.",
+        "results": "$30K MRR app (~$40K incl. services), $147K total, 122 users (~38-39 paying)",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Beta testers / personal network",
+        "what_they_did": "Gave free access to a handful of brands he already knew as beta testers at launch.",
+        "why_it_worked": "Known brands validated and seeded the product.",
+        "results": null,
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Shopify App Store",
+        "what_they_did": "Listed the app on the Shopify App Store (approved Christmas Day) for store owners to download.",
+        "why_it_worked": "Native distribution to Shopify merchants.",
+        "results": "47 installs / 43 uninstalls to date",
+        "cost": "free",
+        "verdict": "mixed"
+      }
+    ],
+    "audience_leverage": "Leveraged his existing network of brands and agencies from years of e-commerce consulting.",
+    "content_strategy": null,
+    "paid_vs_organic": "Almost entirely organic (word of mouth); a big paid marketing launch is planned but not yet done.",
+    "referral_virality": "Word-of-mouth driven among connected e-commerce brands/agencies.",
+    "timeline": "Launched December (approved Christmas Day); zero to $30K MRR by May (~5 months).",
+    "what_failed": "Original $5,000/month paid plan only had a couple takers (existing clients), so he dropped it to $800/month; high churn early (43 uninstalls vs 47 installs).",
+    "lessons": "Find boring repetitive tasks/spreadsheets in work you already do and turn them into simple products; just ask Claude if it can build the thing."
+  },
+  "growth_tactics": "Turn a proven client spreadsheet into an app with AI; freemium with a 30-day paid trial to get everyone using it; price-correct ($5K to $800/month); planned hard marketing launch.",
+  "challenges": "High early churn (churning nearly as many as they bring in); initial $5K/month price had few takers; building took 3.5-4 months in Cursor with hundreds of hours fixing AI mistakes.",
+  "outcome": "$30K MRR for the app (~$40K MRR including ~$40K services), $147K total since December launch, 122 users (~38-39 paying); planning a big marketing launch.",
+  "key_lessons": "The best SaaS ideas come from boring repetitive work you already do (spreadsheets to apps); don't aim for laziness — you'll get replaced; just ask Claude to build it and stick at it.",
+  "notable_quotes": [
+    "it's literally downloading the spreadsheet as a CSV, uploading it to cursor, and saying build it",
+    "Most of our growth came from like word of mouth. We haven't hard launched the marketing yet at all",
+    "Don't aim for laziness ... My two cents would be is just ask Claude if it can do the thing"
+  ],
+  "domain": "E-commerce & Retail",
+  "published": "2026-06-24",
+  "business_model_detail": "subscription (freemium: free plan with 30-day paid trial, paid plan $800/month) + services"
+}

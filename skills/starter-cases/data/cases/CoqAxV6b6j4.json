@@ -1,0 +1,80 @@
+{
+  "id": "CoqAxV6b6j4",
+  "title": "I Make $100K/Year From 2 AI Side Projects",
+  "url": "https://www.youtube.com/watch?v=CoqAxV6b6j4",
+  "business_name": "SuperMeme.ai and Question.ai",
+  "founder_names": [
+    "Ramsri"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "AI tools (meme generation, quiz/question generation)",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$8,500",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Technical; AI/ML background from extensive online courses (2015-2018), self-taught full-stack",
+  "tools_used": [
+    "Next.js",
+    "Supabase",
+    "Typedream",
+    "Windsurf",
+    "Cursor",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "summary": "Ramsri, an app builder from India, runs two profitable AI SaaS products (SuperMeme.ai and Question.ai) generating ~$8,500/month (~$100K ARR) while keeping his full-time job and spending only ~2 hours a week on them. He got over 1.5 million users with zero marketing spend by building distribution (content) before the product. He partnered with a full-stack developer and a marketer for SuperMeme.",
+  "idea_origin": "Framework: find manual tasks people currently pay for that could be significantly enhanced or replaced by existing or imminent generative AI. For Question.ai (2020), he saw tech and publishing companies doing lots of manual quiz creation and foresaw AI could automate it.",
+  "what_it_does": "SuperMeme.ai is an AI meme generator; Question.ai generates quizzes/questions from text using AI.",
+  "customer_acquisition": {
+    "cold_start": "Before building the products, he wrote blogs about quiz generation, made YouTube videos, and posted daily on LinkedIn and Twitter about what he was working on, building in public. His first users (and co-founders) came from this social media founder content.",
+    "primary_channel": "Social media founder content sharing / building in public",
+    "channels": [
+      {
+        "channel": "Building in public / social media content (LinkedIn, Twitter, YouTube, blogs)",
+        "what_they_did": "Wrote blogs about quiz generation and made YouTube videos before the product existed; posted every single day on LinkedIn about what he was working on for both apps, even before any virality.",
+        "why_it_worked": "Consistency built an audience that became first users and even co-founders; distribution existed before the product.",
+        "results": "Sometimes 10 likes, sometimes 100, sometimes 400 likes; found co-founders through posts; got all first users this way",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Launched on Product Hunt with the initial set of social-media users as champions who helped; the AI meme generator's virality factor pushed it up.",
+        "why_it_worked": "Existing champion users plus the inherent virality of an AI meme generator drove ranking.",
+        "results": "Reached #1 on Product Hunt on launch day for SuperMeme",
+        "cost": "free",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "SEO",
+        "what_they_did": "Used Typedream to build no-code landing pages and make quick rapid SEO changes.",
+        "why_it_worked": null,
+        "results": null,
+        "cost": "time investment",
+        "verdict": "unknown"
+      }
+    ],
+    "audience_leverage": "Yes. Built an audience by writing online daily before products launched; that audience supplied first users and co-founders.",
+    "content_strategy": "Daily posting on LinkedIn/Twitter, plus blogs and YouTube videos about the topics he was building (quiz generation, etc.).",
+    "paid_vs_organic": "Got millions of users spending zero dollars on marketing; entirely organic.",
+    "referral_virality": "The AI meme generator had an inherent virality factor that helped it reach #1 on Product Hunt.",
+    "timeline": "Question.ai conceived 2020; first no-code version 2021-2022; ported to modern stack over 6 months; SuperMeme built with partners.",
+    "what_failed": null,
+    "lessons": "Build distribution before building the product: write about what interests you / what you're working on. Consistency matters more than any single viral hit."
+  },
+  "growth_tactics": "Build distribution (audience) before the product through consistent content. Iterate on initial MVPs, then launch on Product Hunt with existing champion users. Treat apps as autopilot once stable.",
+  "challenges": "Learning all SaaS components (payments, auth, databases, marketing, SEO) took years; knew the pain of growing a solo startup so partnered for SuperMeme.",
+  "outcome": "Two apps at ~$8,500/month combined (~$100K ARR); SuperMeme ~$130K lifetime revenue with 1.5M+ users and 400 paying customers; Question ~$100K lifetime with 150K+ users and 18-200 paying; 70-75% profit margin; runs on ~2 hours/week.",
+  "key_lessons": "Think like a builder from day one and ship quick MVPs with AI/no-code tools. Solve problems by chaining existing tools rather than months of R&D. Keep a lifestyle business rather than taking VC or hiring a team.",
+  "notable_quotes": [
+    "Build distribution before building a product.",
+    "the biggest thing was social media founder content sharing. That's how we got all of our first users.",
+    "get manual tasks that people currently pay for, which could be significantly enhanced or substituted by existing or imminent generative AI"
+  ],
+  "domain": "AI Tools",
+  "published": "2025-06-18",
+  "business_model_detail": "subscription (SaaS, freemium with paying customers)"
+}

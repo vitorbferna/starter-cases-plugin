@@ -1,0 +1,84 @@
+{
+  "id": "BNr1JOQdSN0",
+  "title": "How I Made $65K in 3 Days",
+  "url": "https://www.youtube.com/watch?v=BNr1JOQdSN0",
+  "business_name": "Supergrow",
+  "founder_names": [
+    "Devin"
+  ],
+  "product_type": "SaaS / Web App",
+  "niche": "Marketing / Personal Branding",
+  "business_model": "Subscription",
+  "revenue": {
+    "amount": "$19,000",
+    "period": "month",
+    "type": "MRR"
+  },
+  "team": "team",
+  "technical_background": "Technical — co-founder/indie hacker who built the app (Rails/React)",
+  "tools_used": [
+    "Rails",
+    "React",
+    "Tailwind",
+    "PostgreSQL",
+    "Supabase",
+    "Railway",
+    "Framer",
+    "Intercom",
+    "Mixpanel",
+    "Stripe",
+    "Microsoft Clarity"
+  ],
+  "summary": "Devin, an indie hacker from India who failed at multiple startups, built Supergrow — a SaaS that helps professionals build their personal brand on LinkedIn. With only ~600 Twitter and ~500 LinkedIn followers, a lifetime-deal launch via RocketHub generated $65,000 in 3 days, kickstarting a now $230K/year subscription business.",
+  "idea_origin": "After his previous product shut down, Devin looked for a validated market rather than creating a new category. He found LinkedIn tools doing well but was unhappy with their content-creation piece; with GPT-3 newly launched (great at mimicking writing style), he built an MVP over a weekend that turned his raw thoughts into LinkedIn-worthy posts.",
+  "what_it_does": "Supergrow is a SaaS that helps professionals build their personal brand on LinkedIn (AI content creation). Three subscription tiers; 800+ recurring customers; ~15,000 landing-page visits/month.",
+  "customer_acquisition": {
+    "cold_start": "Devin had only ~600 Twitter and ~500 LinkedIn followers and just 2-3 customers, with no idea how to build distribution. Charlie, co-founder of RocketHub (an LTD platform), saw their journey on LinkedIn and reached out offering to launch Supergrow as a lifetime deal. RocketHub handled all marketing (emailing their list of hundreds of thousands of LTD-ready buyers, creating Instagram/Facebook ads, and all marketing assets); Devin just built the product and did support. The 3-day LTD generated $65,000.",
+    "primary_channel": "Lifetime deal launch via LTD platform (RocketHub)",
+    "channels": [
+      {
+        "channel": "Lifetime deal platform (RocketHub)",
+        "what_they_did": "Launched a 3-day, 3-tier LTD ($79 basic, $199 pro, $299 agency) limited to 300 users. RocketHub emailed their large buyer list, ran Instagram/Facebook ads, and produced all marketing assets (screenshots, videos).",
+        "why_it_worked": "The platform had a list of hundreds of thousands of buyers ready to purchase LTDs; the deal created FOMO/urgency (limited time, special pricing nobody gets later) and gave instant cash, validation, and brutal early feedback.",
+        "results": "$65,000 in 3 days (RocketHub took 40% = ~$40,000); 250+ LTD customers",
+        "cost": "paid — 40% platform cut",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Product Hunt",
+        "what_they_did": "Launched on Product Hunt; 10-15 happy LTD customers evangelized the product on LinkedIn, Twitter, Product Hunt, and WhatsApp groups, helping become Product of the Week.",
+        "why_it_worked": "LTD customers became ambassadors who amplified the launch, so Devin wasn't the only one talking about it.",
+        "results": "Product of the Week; ~50 customers",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      },
+      {
+        "channel": "Upselling LTD customers",
+        "what_they_did": "Upsold LTD customers to the subscription business and obsessively supported them (1-2 hours/day on Intercom).",
+        "why_it_worked": "Engaged, paying LTD customers were willing to upgrade and gave feedback that shaped the roadmap.",
+        "results": "Helped build the subscription business toward $19K+/month",
+        "cost": "free / time investment",
+        "verdict": "worked well"
+      }
+    ],
+    "audience_leverage": "Minimal personal audience (~600 Twitter, ~500 LinkedIn followers); deliberately borrowed RocketHub's audience of hundreds of thousands of LTD buyers, and later turned happy LTD customers into ambassadors.",
+    "content_strategy": null,
+    "paid_vs_organic": "LTD launch was driven by the platform's paid promotion (ads + email); Product Hunt and customer evangelism were organic.",
+    "referral_virality": "LTD customers became 10-15 ambassadors who shared the product on LinkedIn, Twitter, Product Hunt, and WhatsApp, powering the Product Hunt win.",
+    "timeline": "MVP built over a weekend; $65K in the 3-day LTD; transitioned to subscription over the following months to ~$19K+/month and $230K/year.",
+    "what_failed": "Offering the product for free doesn't validate it — free users just consume and ghost. Cheap annual plans wouldn't attract attention or generate comparable revenue to the LTD.",
+    "lessons": "Lifetime deals are a cheat code for cash, validation, and brutal early feedback when you have no distribution. Limit the LTD's time frame (3 days) and user count (300) to avoid overselling. Obsess over LTD customers and convert their workflows into features; upsell them later. Paying customers give real feedback; free users don't."
+  },
+  "growth_tactics": "LTD launch for cash and ambassadors; obsessive customer support converted into features; Clarity + Mixpanel to see which features customers use; Product Hunt launch amplified by LTD ambassadors; upselling LTD customers into subscriptions.",
+  "challenges": "Multiple prior failed startups; not knowing how to build distribution; 40% platform cut on the LTD; angry/cheap LTD customers and the perception risk that comes with them; ~10% of LTD customers actually use the product long-term.",
+  "outcome": "$230,000/year (~$19,000+/month), 800+ recurring customers, ~15,000 monthly landing-page visits, 60-70% profit margin.",
+  "key_lessons": "Don't work in an unvalidated market or try to create a unique category — build a better version of an existing product that's already getting traction. As an indie hacker it's very hard to educate users on a new problem.",
+  "notable_quotes": [
+    "I launched my app and made $65,000 in 3 days with zero audience.",
+    "Lifetime deals are a cheat code because it gives you... cash infusion validation and early feedback.",
+    "free users don't actually validate your product. They will just consume it and if something doesn't work, they will just ghost you."
+  ],
+  "domain": "SEO & Marketing",
+  "published": "2025-09-10",
+  "business_model_detail": "subscription"
+}
